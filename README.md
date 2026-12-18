@@ -34,12 +34,12 @@
 - **半开档（灰区 · 一问定档）**：中等交互或局部重构 → 开工前用 1 句话确认走轻量还是拉满；
 - **暴气档（主命门 · 满血五步）**：仅命中「核心视觉门面 / 资金权限并发 / 疑难根因排障 / 用户显式点名」时自动全开五步。
 
-### 五步执行顺序（暴气档）
+### 五步执行顺序（暴气档 · V1.5 递归脱壳）
 1. **认清敌人**：先锁头号命门，反查并剥离拉低审美的拖拽词；
-2. **激发潜力**：彻底脱壳极化，用高门槛受众与视觉原胚先立高底子；
+2. **激发潜力（深度脱壳 · 递归解耦）**：**最终交付必须知道的信息 ≠ 原胚创作阶段必须知道的信息**。不仅删掉表面业务词，更要切断地下“产品范式根系”（含“不要XX风”等否定词）；通过**反向盲测检验**确认不知情的 AI 无法轻易猜出原行业/受众，在全新空白窗口立住高标底子；
 3. **递上神兵**：显式挂载专业美术库、动效词汇与物理结构；
 4. **收底防浪**：用硬护栏锁死边界、格式与代码克制；
-5. **回壳转换**：高底子成型后再单点接回真实业务，绝不揉回一团重来。
+5. **回壳转换**：高底子成型后再单点恢复真实业务，绝不揉回一团重来。
 
 ### 实战对比：场边硬调 vs 心法激活（Before vs After）
 
@@ -85,10 +85,9 @@ Going full-power on every trivial edit leads to "using a cannon to swat a mosqui
 - **Grey Zone (1-Line Check)** — Medium refactors or ambiguous scope → asks one quick line before over-building.
 - **Full Power (Core Bottlenecks Only)** — Automatically engages all 5 steps only on flagship visual surfaces, high-risk systems (money/auth/concurrency), deep root-cause debugging, or explicit user request.
 
-### The 5-Step Execution Protocol (Full Power)
-
+### The 5-Step Execution Protocol (Full Power · V1.5 Recursive Decoupling)
 1. **Identify the Core Bottleneck** — Lock 80% effort onto the primary pillar and strip low-taste anchor words.
-2. **Polarize & Prototype** — Empty low-craft defaults, establish a high-bar visual/architectural prototype first.
+2. **Deep Shell-Stripping (Recursive Decoupling)** — **What the final product must know ≠ what the prototype stage should know.** Cut not only surface terms, but also hidden paradigm roots (including negative phrasing like *"avoid X style"*); run a **Reverse Blind Check** to ensure an uninformed AI cannot easily guess the original industry/audience, then prototype in a clean new context.
 3. **Mount Specialized Assets** — Explicitly attach design systems, motion terms, and domain references.
 4. **Lock Hard Guardrails** — Enforce craft floors, schema invariants, and anti-bloat rules.
 5. **Modular Re-entry** — Re-integrate business/localization details cleanly without breaking the high-craft foundation.
