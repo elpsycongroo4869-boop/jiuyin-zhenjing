@@ -24,6 +24,13 @@
 4. **收底防浪**：用硬护栏锁死边界、格式与代码克制；
 5. **回壳转换**：高底子成型后再单点接回真实业务，绝不揉回一团重来。
 
+### 实战对比：场边硬调 vs 心法激活（Before vs After）
+
+| 传统“场边硬调”花大力气优化后的旧版 | 启用《九阴真经》心法后（尚未最终精修） |
+|---|---|
+| ![Before](assets/before_sideline.jpg) | ![After](assets/after_jiuyin.jpg) |
+| 不断在场边要求“用组件库、加按钮、调圆角”，结果依然是卡片套卡片、信息过载、重心散乱。 | 先用**心法**定下 Apple Liquid Glass 与纯白画板的高标底子，未做最终精修已自然通透、留白从容。 |
+
 ### 快速使用
 将本仓库中的 `SKILL.md` 放入你的 Agent Skills 目录（如 `~/.gemini/config/skills/jiuyin-zhenjing/SKILL.md` 或对应平台的自定义指令/Skill 目录），在对话中提及 **「九阴真经」** 或 **「因果重构」** 即可激活。
 
@@ -47,6 +54,13 @@ Once you polarize the AI with a real, high-bar **Why** (the true audience, the u
 3. **Mount Specialized Assets** — Explicitly attach design systems, motion terms, and domain references.
 4. **Lock Hard Guardrails** — Enforce craft floors, schema invariants, and anti-bloat rules.
 5. **Modular Re-entry** — Re-integrate business/localization details cleanly without breaking the high-craft foundation.
+
+### Real-World Comparison: Sideline Coaching vs. Cause-Driven Craft
+
+| Old Version (Heavily Tweaked from the Sidelines) | New Version (JiuYin ZhenJing Activated, Pre-Polish) |
+|---|---|
+| ![Before](assets/before_sideline.jpg) | ![After](assets/after_jiuyin.jpg) |
+| Repeatedly micromanaged with *"use design libraries, add buttons, tweak corners"*, yet still cluttered with nested cards and visual noise. | Polarized first with a high-bar **Cause** (Apple Liquid Glass + pure drafting canvas); effortlessly clean and balanced even before final polish. |
 
 ### Usage
 Drop `SKILL.md` into your Agent's skills directory and invoke it with `九阴真经` or `因果重构` on high-craft tasks.
