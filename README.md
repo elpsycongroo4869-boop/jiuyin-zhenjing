@@ -9,9 +9,15 @@
 ## 中文
 
 ### 为什么需要《九阴真经》？
-平时让 AI 做复杂 UI、产品或文案时，哪怕反复强调“高级一点、用美术库”，结果往往还是充满廉价卡片、模板味与堆砌感。原因在于：**只给了结果要求，没给它“审美坐标系”与“执行顺序”**。
+> **场边喊招数，不如唤醒悟饭心中的大自然。**
 
-《九阴真经》通过 **“气场开关 + 五步执行顺序 + 五病灶体检”**：
+平时让 AI 做复杂 UI、产品或文案时，绝大多数人就像站在擂台场边一样，不停地对 AI 喊：*“你得跳起来、你得打它头、你得闪躲、再加个圆角、再加点阴影、请用美术库！”*——但 AI 往往越教越僵硬，做出来的东西还是充满廉价模板味。
+
+**真正的问题在于：AI 不仅需要“招式”的灌输，更需要唤醒潜能的“心法”。**  
+就像对孙悟饭说一句：**“请保护好我最喜欢的大自然。”**  
+当你用高维的“为什么”（真实的高门槛受众、顶级审美标尺、不可妥协的核心体验）把 AI 的潜能激活之后，很多时候你甚至不需要再一条条教它具体的招数——**它自己就会主动去调用最顶级的工艺与细节。**
+
+《九阴真经》正是基于 **「心法驭招（Cause Drives Craft）」** 打造的五步执行协议：
 1. **认清敌人**：先锁头号命门，反查并剥离拉低审美的拖拽词；
 2. **激发潜力**：彻底脱壳极化，用高门槛受众与视觉原胚先立高底子；
 3. **递上神兵**：显式挂载专业美术库、动效词汇与物理结构；
@@ -26,7 +32,15 @@
 ## English
 
 ### What is JiuYin ZhenJing?
-When prompting AI for high-craft UI, architecture, or creative work, simply asking for *"premium design"* rarely works—models fall back to generic template aesthetics. **JiuYin ZhenJing** fixes this by separating **Cause (intent & taste)**, **Craft (domain techniques)**, and **Guardrails (deterministic constraints)** into a strict 5-step execution protocol:
+> **Stop coaching every punch from the sidelines—awaken Gohan's love for nature.**
+
+Most people prompt AI like a coach yelling from the ringside: *"Jump! Hit its head! Dodge! Use rounded corners! Add drop shadows! Use the design library!"*—yet the output still feels stiff, soulless, and full of template clichés.
+
+**AI doesn't just need a checklist of moves; it needs a Cause that unlocks its latent potential.**  
+Like telling Gohan: *"Please protect the nature I love."*  
+Once you polarize the AI with a real, high-bar **Why** (the true audience, the uncompromising craft standard, the core emotional experience), you often don't even need to micromanage every technique—**the model will naturally reach for its best craft on its own.**
+
+**JiuYin ZhenJing** turns this philosophy (**Cause Drives Craft**) into a strict 5-step execution protocol:
 
 1. **Identify the Core Bottleneck** — Lock 80% effort onto the primary pillar and strip low-taste anchor words.
 2. **Polarize & Prototype** — Empty low-craft defaults, establish a high-bar visual/architectural prototype first.
