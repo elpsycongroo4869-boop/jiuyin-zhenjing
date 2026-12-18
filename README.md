@@ -20,7 +20,21 @@
 
 **《九阴真经》正是为此而生**：它能帮 AI 在动工前**精准定位用户真正想要的核心体验、主动识别并剥离语言中的降维陷阱**，先立起高标底子，再把专业招式与硬护栏稳稳接回真实业务。
 
-《九阴真经》通过 **“气场开关 + 五步执行顺序 + 五病灶体检”**：
+《九阴真经》通过 **“自适应气场开关 + 五步执行顺序 + 五病灶体检”** 落地：
+
+### 适用场景（能用在哪？）
+1. **高审美 UI 与前端交互**：打破“AI 模板味 / 卡片墙”，稳定产出苹果级留白、材质与物理动效；
+2. **高危代码架构与疑难排障**：涉及资金、权限、并发竞争、核心 Schema 定型或反复修不好的根因 Bug 时，阻止 AI 表面打补丁；
+3. **高密度创作与产品策划**：写长文、世界观/人设设定、深度方案时，清除假大空套话与复读机腔；
+4. **Prompt / Skill 重构**：把旧的“场边喊招数”指令改造成“心法驭招”。
+
+### V1.4 自适应气场开关（防“大炮打蚊子”）
+实战中我们发现：写代码时如果**逢活必暴气**，反而容易把简单小需求写得过度复杂。因此 V1.4 内置三档自适应收放：
+- **收气档（默认 · 轻活直出）**：单文件小改、简单 CRUD、明确小脚本、常规问答 → **直接跳过五步大仪式**，复用标准库、最少行数交活，严禁过度工程化；
+- **半开档（灰区 · 一问定档）**：中等交互或局部重构 → 开工前用 1 句话确认走轻量还是拉满；
+- **暴气档（主命门 · 满血五步）**：仅命中「核心视觉门面 / 资金权限并发 / 疑难根因排障 / 用户显式点名」时自动全开五步。
+
+### 五步执行顺序（暴气档）
 1. **认清敌人**：先锁头号命门，反查并剥离拉低审美的拖拽词；
 2. **激发潜力**：彻底脱壳极化，用高门槛受众与视觉原胚先立高底子；
 3. **递上神兵**：显式挂载专业美术库、动效词汇与物理结构；
@@ -57,7 +71,21 @@ At the same time, most people prompt AI like a coach yelling from the ringside (
 
 **JiuYin ZhenJing** solves this by helping the AI **lock onto what the user truly wants, strip out aesthetic-dragging language traps, polarize to a high-craft baseline first, and then cleanly re-integrate real business requirements.**
 
-It turns **Cause Drives Craft** into a strict 5-step execution protocol:
+It turns **Cause Drives Craft** into an **Adaptive Throttle + 5-Step Execution Protocol**:
+
+### Where It Shines
+1. **High-Craft UI & Interactive Frontends** — Breaks generic template aesthetics and nested-card clutter.
+2. **Critical Architecture & Deep Debugging** — Prevents surface-level band-aids on payments, auth, concurrency, core schemas, and stubborn root-cause bugs.
+3. **High-Density Product & Creative Writing** — Eliminates hollow AI clichés and repetitive filler.
+4. **Prompt & Skill Refactoring** — Upgrades ringside checklists into cause-driven protocols.
+
+### V1.4 Adaptive Throttle (Preventing Over-Engineering)
+Going full-power on every trivial edit leads to "using a cannon to swat a mosquito." V1.4 introduces a 3-tier automatic throttle:
+- **Calm Mode (Default for Small Tasks)** — Single-file tweaks, simple CRUD, small scripts → **skips the 5-step ceremony**, reuses standard libraries, ships minimal clean code.
+- **Grey Zone (1-Line Check)** — Medium refactors or ambiguous scope → asks one quick line before over-building.
+- **Full Power (Core Bottlenecks Only)** — Automatically engages all 5 steps only on flagship visual surfaces, high-risk systems (money/auth/concurrency), deep root-cause debugging, or explicit user request.
+
+### The 5-Step Execution Protocol (Full Power)
 
 1. **Identify the Core Bottleneck** — Lock 80% effort onto the primary pillar and strip low-taste anchor words.
 2. **Polarize & Prototype** — Empty low-craft defaults, establish a high-bar visual/architectural prototype first.
