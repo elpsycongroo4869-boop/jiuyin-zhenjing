@@ -16,7 +16,7 @@
 > 比如你想做一个**「贵州初中数学教学软件」**。在这个前提下，无论你再怎么对 AI 喊“要高级、要苹果风、要极简”，AI 都很难做到。  
 > 因为在它底层的注意力与语料分布里，**“贵州”“初中”“数学”“教学软件”**这几个词，会天然把它拽向“地方教辅网站 / 廉价题库”的低审美语料池，直接把顶级美术资源拉垮。
 
-与此同时，绝大多数人用 AI 还停留在“场边喊招数”——不停地喊 *“跳起来、打它头、闪躲、加圆角、加阴影！”*——结果 AI 越教越僵硬。**AI 不仅需要“招式”的灌输，更需要唤醒潜能的“心法”**，就像对孙悟饭说一句：**“请保护好我最喜欢的大自然。”**
+与此同时，绝大多数人用 AI 还停留在“场边喊招数”——不停地喊 *“跳起来、打它头、闪躲、加圆角、加阴影！”*——结果 AI 越教越僵硬。**AI 不仅需要“招式”的灌输，更需要唤醒潜能的“心法”**，就像《龙珠》沙鲁篇里，人造人 16 号在最后关头对孙悟饭说：**“请保护好我最喜欢的大自然。”**——正是这一句直击内心的“因”，瞬间点燃了悟饭突破极限、变身超级赛亚人 2 的潜能；放到 AI 上也是一样，给它一个高维的信念与标尺，就是把 AI 推向更高级、甚至“变身”状态的关键。
 
 **《九阴真经》正是为此而生**：它能帮 AI 在动工前**精准定位用户真正想要的核心体验、主动识别并剥离语言中的降维陷阱**，先立起高标底子，再把专业招式与硬护栏稳稳接回真实业务。
 
@@ -53,7 +53,7 @@ While building real products with AI, the author noticed a frustrating pattern: 
 
 > Suppose you ask an AI to build a **"Guizhou middle-school math teaching app"**. Under that framing, no matter how loudly you demand *"make it premium, make it Apple-level"*, the model struggles—because words like **"Guizhou"**, **"middle-school"**, **"math"**, and **"teaching app"** silently pull its attention toward generic, low-craft template aesthetics.
 
-At the same time, most people prompt AI like a coach yelling from the ringside (*"Jump! Hit its head! Dodge! Add rounded corners! Use the design library!"*), which only makes the output stiffer. **AI needs both Craft (moves) and a Cause (inner drive)**—like telling Gohan: *"Please protect the nature I love."*
+At the same time, most people prompt AI like a coach yelling from the ringside (*"Jump! Hit its head! Dodge! Add rounded corners! Use the design library!"*), which only makes the output stiffer. **AI needs both Craft (moves) and a Cause (inner drive)**—like Android 16 telling Gohan during the Cell Games in *Dragon Ball Z*: *"Please protect the nature I love."* That single emotional **Cause** is what pushed Gohan past his limits into Super Saiyan 2—and with AI, giving it a high-bar purpose and standard is what unlocks its own "transformed" tier of capability.
 
 **JiuYin ZhenJing** solves this by helping the AI **lock onto what the user truly wants, strip out aesthetic-dragging language traps, polarize to a high-craft baseline first, and then cleanly re-integrate real business requirements.**
 
