@@ -28,13 +28,13 @@
 3. **高密度创作与产品策划**：写长文、世界观/人设设定、深度方案时，清除假大空套话与复读机腔；
 4. **Prompt / Skill 重构**：把旧的“场边喊招数”指令改造成“心法驭招”。
 
-### V1.4 自适应气场开关（防“大炮打蚊子”）
-实战中我们发现：写代码时如果**逢活必暴气**，反而容易把简单小需求写得过度复杂。因此 V1.4 内置三档自适应收放：
+### V1.5.7 自适应气场开关（防“大炮打蚊子”）
+实战中我们发现：写代码时如果**逢活必暴气**，反而容易把简单小需求写得过度复杂。因此 V1.5.7 内置三档自适应收放：
 - **收气档（默认 · 轻活直出）**：单文件小改、简单 CRUD、明确小脚本、常规问答 → **直接跳过五步大仪式**，复用标准库、最少行数交活，严禁过度工程化；
 - **半开档（灰区 · 一问定档）**：中等交互或局部重构 → 开工前用 1 句话确认走轻量还是拉满；
 - **暴气档（主命门 · 满血五步）**：仅命中「核心视觉门面 / 资金权限并发 / 疑难根因排障 / 用户显式点名」时自动全开五步。
 
-### 五步执行顺序（暴气档 · V1.5 递归脱壳）
+### 五步执行顺序（暴气档 · V1.5.7 递归脱壳）
 1. **认清敌人**：先锁头号命门，反查并剥离拉低审美的拖拽词；
 2. **激发潜力（深度脱壳 · 递归解耦）**：**最终交付必须知道的信息 ≠ 原胚创作阶段必须知道的信息**。遵循**「原胚优先 · 品质不可逆」**（高底子回壳的局部瑕疵可单点修，低底子耦合的平庸难以局部跃迁），绝不为图省事在原胚期提前引入业务/语境/历史兼容；切断地下“产品范式根系”（含“不要XX风”等否定词），通过**反向盲测检验**后在全新空白窗口立住高标底子；
 3. **递上神兵**：显式挂载专业美术库、动效词汇与物理结构；
@@ -79,13 +79,13 @@ It turns **Cause Drives Craft** into an **Adaptive Throttle + 5-Step Execution P
 3. **High-Density Product & Creative Writing** — Eliminates hollow AI clichés and repetitive filler.
 4. **Prompt & Skill Refactoring** — Upgrades ringside checklists into cause-driven protocols.
 
-### V1.4 Adaptive Throttle (Preventing Over-Engineering)
-Going full-power on every trivial edit leads to "using a cannon to swat a mosquito." V1.4 introduces a 3-tier automatic throttle:
+### V1.5.7 Adaptive Throttle (Preventing Over-Engineering)
+Going full-power on every trivial edit leads to "using a cannon to swat a mosquito." V1.5.7 introduces a 3-tier automatic throttle:
 - **Calm Mode (Default for Small Tasks)** — Single-file tweaks, simple CRUD, small scripts → **skips the 5-step ceremony**, reuses standard libraries, ships minimal clean code.
 - **Grey Zone (1-Line Check)** — Medium refactors or ambiguous scope → asks one quick line before over-building.
 - **Full Power (Core Bottlenecks Only)** — Automatically engages all 5 steps only on flagship visual surfaces, high-risk systems (money/auth/concurrency), deep root-cause debugging, or explicit user request.
 
-### The 5-Step Execution Protocol (Full Power · V1.5 Recursive Decoupling)
+### The 5-Step Execution Protocol (Full Power · V1.5.7 Recursive Decoupling)
 1. **Identify the Core Bottleneck** — Lock 80% effort onto the primary pillar and strip low-taste anchor words.
 2. **Deep Shell-Stripping (Prototype-First & Recursive Decoupling)** — **What the final product must know ≠ what the prototype stage should know.** Because quality is asymmetric and irreversible (local flaws on a high-craft prototype are easy to patch, while coupled mediocrity on a weak base rarely leaps), never leak business context or legacy constraints early just to "save rework later." Cut hidden paradigm roots (including negative phrasing), pass a **Reverse Blind Check**, and prototype in a clean context;
 3. **Mount Specialized Assets** — Explicitly attach design systems, motion terms, and domain references.
