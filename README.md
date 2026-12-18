@@ -36,7 +36,7 @@
 
 ### 五步执行顺序（暴气档 · V1.5 递归脱壳）
 1. **认清敌人**：先锁头号命门，反查并剥离拉低审美的拖拽词；
-2. **激发潜力（深度脱壳 · 递归解耦）**：**最终交付必须知道的信息 ≠ 原胚创作阶段必须知道的信息**。不仅删掉表面业务词，更要切断地下“产品范式根系”（含“不要XX风”等否定词）；通过**反向盲测检验**确认不知情的 AI 无法轻易猜出原行业/受众，在全新空白窗口立住高标底子；
+2. **激发潜力（深度脱壳 · 递归解耦）**：**最终交付必须知道的信息 ≠ 原胚创作阶段必须知道的信息**。遵循**「原胚优先 · 品质不可逆」**（高底子回壳的局部瑕疵可单点修，低底子耦合的平庸难以局部跃迁），绝不为图省事在原胚期提前引入业务/语境/历史兼容；切断地下“产品范式根系”（含“不要XX风”等否定词），通过**反向盲测检验**后在全新空白窗口立住高标底子；
 3. **递上神兵**：显式挂载专业美术库、动效词汇与物理结构；
 4. **收底防浪**：用硬护栏锁死边界、格式与代码克制；
 5. **回壳转换**：高底子成型后再单点恢复真实业务，绝不揉回一团重来。
@@ -87,7 +87,7 @@ Going full-power on every trivial edit leads to "using a cannon to swat a mosqui
 
 ### The 5-Step Execution Protocol (Full Power · V1.5 Recursive Decoupling)
 1. **Identify the Core Bottleneck** — Lock 80% effort onto the primary pillar and strip low-taste anchor words.
-2. **Deep Shell-Stripping (Recursive Decoupling)** — **What the final product must know ≠ what the prototype stage should know.** Cut not only surface terms, but also hidden paradigm roots (including negative phrasing like *"avoid X style"*); run a **Reverse Blind Check** to ensure an uninformed AI cannot easily guess the original industry/audience, then prototype in a clean new context.
+2. **Deep Shell-Stripping (Prototype-First & Recursive Decoupling)** — **What the final product must know ≠ what the prototype stage should know.** Because quality is asymmetric and irreversible (local flaws on a high-craft prototype are easy to patch, while coupled mediocrity on a weak base rarely leaps), never leak business context or legacy constraints early just to "save rework later." Cut hidden paradigm roots (including negative phrasing), pass a **Reverse Blind Check**, and prototype in a clean context;
 3. **Mount Specialized Assets** — Explicitly attach design systems, motion terms, and domain references.
 4. **Lock Hard Guardrails** — Enforce craft floors, schema invariants, and anti-bloat rules.
 5. **Modular Re-entry** — Re-integrate business/localization details cleanly without breaking the high-craft foundation.
