@@ -9,15 +9,18 @@
 ## 中文
 
 ### 为什么需要《九阴真经》？
-> **场边喊招数，不如唤醒悟饭心中的大自然。**
+> **这不仅是一套提示词，而是一套让 AI 把做产品的能力发挥到极致的「心法 + 招数」。**
 
-平时让 AI 做复杂 UI、产品或文案时，绝大多数人就像站在擂台场边一样，不停地对 AI 喊：*“你得跳起来、你得打它头、你得闪躲、再加个圆角、再加点阴影、请用美术库！”*——但 AI 往往越教越僵硬，做出来的东西还是充满廉价模板味。
+作者在长期用 AI 做产品的过程中发现：有时候哪怕你给 AI 喂了再多顶级的美术资源和设计规范，它做出来的东西依然很糟糕。经过与 AI 的深度复盘，终于找到了根因——**自然语言里的“隐性降维陷阱”**：
 
-**真正的问题在于：AI 不仅需要“招式”的灌输，更需要唤醒潜能的“心法”。**  
-就像对孙悟饭说一句：**“请保护好我最喜欢的大自然。”**  
-当你用高维的“为什么”（真实的高门槛受众、顶级审美标尺、不可妥协的核心体验）把 AI 的潜能激活之后，很多时候你甚至不需要再一条条教它具体的招数——**它自己就会主动去调用最顶级的工艺与细节。**
+> 比如你想做一个**「贵州初中数学教学软件」**。在这个前提下，无论你再怎么对 AI 喊“要高级、要苹果风、要极简”，AI 都很难做到。  
+> 因为在它底层的注意力与语料分布里，**“贵州”“初中”“数学”“教学软件”**这几个词，会天然把它拽向“地方教辅网站 / 廉价题库”的低审美语料池，直接把顶级美术资源拉垮。
 
-《九阴真经》正是基于 **「心法驭招（Cause Drives Craft）」** 打造的五步执行协议：
+与此同时，绝大多数人用 AI 还停留在“场边喊招数”——不停地喊 *“跳起来、打它头、闪躲、加圆角、加阴影！”*——结果 AI 越教越僵硬。**AI 不仅需要“招式”的灌输，更需要唤醒潜能的“心法”**，就像对孙悟饭说一句：**“请保护好我最喜欢的大自然。”**
+
+**《九阴真经》正是为此而生**：它能帮 AI 在动工前**精准定位用户真正想要的核心体验、主动识别并剥离语言中的降维陷阱**，先立起高标底子，再把专业招式与硬护栏稳稳接回真实业务。
+
+《九阴真经》通过 **“气场开关 + 五步执行顺序 + 五病灶体检”**：
 1. **认清敌人**：先锁头号命门，反查并剥离拉低审美的拖拽词；
 2. **激发潜力**：彻底脱壳极化，用高门槛受众与视觉原胚先立高底子；
 3. **递上神兵**：显式挂载专业美术库、动效词汇与物理结构；
@@ -39,15 +42,17 @@
 ## English
 
 ### What is JiuYin ZhenJing?
-> **Stop coaching every punch from the sidelines—awaken Gohan's love for nature.**
+> **A "Cause + Craft" execution protocol built to unlock an AI's full product-building potential.**
 
-Most people prompt AI like a coach yelling from the ringside: *"Jump! Hit its head! Dodge! Use rounded corners! Add drop shadows! Use the design library!"*—yet the output still feels stiff, soulless, and full of template clichés.
+While building real products with AI, the author noticed a frustrating pattern: even when you feed the model top-tier design libraries and visual references, the output can still look terrible. After digging into how models actually respond, the root cause became clear—**hidden "anchor traps" in everyday language**:
 
-**AI doesn't just need a checklist of moves; it needs a Cause that unlocks its latent potential.**  
-Like telling Gohan: *"Please protect the nature I love."*  
-Once you polarize the AI with a real, high-bar **Why** (the true audience, the uncompromising craft standard, the core emotional experience), you often don't even need to micromanage every technique—**the model will naturally reach for its best craft on its own.**
+> Suppose you ask an AI to build a **"Guizhou middle-school math teaching app"**. Under that framing, no matter how loudly you demand *"make it premium, make it Apple-level"*, the model struggles—because words like **"Guizhou"**, **"middle-school"**, **"math"**, and **"teaching app"** silently pull its attention toward generic, low-craft template aesthetics.
 
-**JiuYin ZhenJing** turns this philosophy (**Cause Drives Craft**) into a strict 5-step execution protocol:
+At the same time, most people prompt AI like a coach yelling from the ringside (*"Jump! Hit its head! Dodge! Add rounded corners! Use the design library!"*), which only makes the output stiffer. **AI needs both Craft (moves) and a Cause (inner drive)**—like telling Gohan: *"Please protect the nature I love."*
+
+**JiuYin ZhenJing** solves this by helping the AI **lock onto what the user truly wants, strip out aesthetic-dragging language traps, polarize to a high-craft baseline first, and then cleanly re-integrate real business requirements.**
+
+It turns **Cause Drives Craft** into a strict 5-step execution protocol:
 
 1. **Identify the Core Bottleneck** — Lock 80% effort onto the primary pillar and strip low-taste anchor words.
 2. **Polarize & Prototype** — Empty low-craft defaults, establish a high-bar visual/architectural prototype first.
