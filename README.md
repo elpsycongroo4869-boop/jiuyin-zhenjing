@@ -20,7 +20,9 @@
 
 **《九阴真经》正是为此而生**：它能帮 AI 在动工前**精准定位用户真正想要的核心体验、主动识别并剥离语言中的降维陷阱**，先立起高标底子，再把专业招式与硬护栏稳稳接回真实业务。
 
-《九阴真经》通过 **“自适应气场开关 + 五步执行顺序 + 五病灶体检”** 落地：
+> **当前推荐版本：V2.3** — *「只定不可替代之处。缺理由，给因。缺章法，给招。条件已足，放手。容不得错的地方，亲自验。」*
+
+《九阴真经》V2.3 通过 **“分清本轮交付 + 定核与取舍 + 专业交稿 + 执行定稿交付（含按需脱壳） + 复核与执行”** 五部分落地：
 
 ### 适用场景（能用在哪？）
 1. **高审美 UI 与前端交互**：打破“AI 模板味 / 卡片墙”，稳定产出苹果级留白、材质与物理动效；
@@ -28,18 +30,14 @@
 3. **高密度创作与产品策划**：写长文、世界观/人设设定、深度方案时，清除假大空套话与复读机腔；
 4. **Prompt / Skill 重构**：把旧的“场边喊招数”指令改造成“心法驭招”。
 
-### V1.5.7 自适应气场开关（防“大炮打蚊子”）
-实战中我们发现：写代码时如果**逢活必暴气**，反而容易把简单小需求写得过度复杂。因此 V1.5.7 内置三档自适应收放：
-- **收气档（默认 · 轻活直出）**：单文件小改、简单 CRUD、明确小脚本、常规问答 → **直接跳过五步大仪式**，复用标准库、最少行数交活，严禁过度工程化；
-- **半开档（灰区 · 一问定档）**：中等交互或局部重构 → 开工前用 1 句话确认走轻量还是拉满；
-- **暴气档（主命门 · 满血五步）**：仅命中「核心视觉门面 / 资金权限并发 / 疑难根因排障 / 用户显式点名」时自动全开五步。
+### V2.3 核心结构（当前默认发布版）
+- **一、分清本轮交付**：区分 `策划`（默认两轮，先交可独立执行的完整提示词）/ `修改` / `执行` / `直出` 四类意图，保留灵活度，避免一刀切流程阻力；
+- **二、定核与取舍**：先立单一重心 `Point`，对每个具体决定按需选择 **放手 / 给因 / 给招 / 定细节**；
+- **三、专业交稿**：独立难题才设岗，灯光独立于摄影与美术，交稿前做「复原检查」防缩水成空洞形容词；
+- **四、把定稿交给用户**：单一连续可复制执行稿 + 末尾 `〔执行定稿 V2.3〕`；彻底脱壳须经用户选定；界面稿按「现场 → 美术 → 交付官」三段组织；
+- **五、复核与执行**：分别核验审美（结构/颜色去色测试）、界面（对比度 ≥4.5:1 / 适老强光 ≥7:1 / 触控 ≥56 CSS px）与工程（原值、极值、容错与单文件原胚 ≤320 行）。
 
-### 五步执行顺序（暴气档 · V1.5.7 递归脱壳）
-1. **认清敌人**：先锁头号命门，反查并剥离拉低审美的拖拽词；
-2. **激发潜力（深度脱壳 · 递归解耦）**：**最终交付必须知道的信息 ≠ 原胚创作阶段必须知道的信息**。遵循**「原胚优先 · 品质不可逆」**（高底子回壳的局部瑕疵可单点修，低底子耦合的平庸难以局部跃迁），绝不为图省事在原胚期提前引入业务/语境/历史兼容；切断地下“产品范式根系”（含“不要XX风”等否定词），通过**反向盲测检验**后在全新空白窗口立住高标底子；
-3. **递上神兵**：显式挂载专业美术库、动效词汇与物理结构；
-4. **收底防浪**：用硬护栏锁死边界、格式与代码克制；
-5. **回壳转换**：高底子成型后再单点恢复真实业务，绝不揉回一团重来。
+> 历史演进细节见下方 [迭代实录与踩坑复盘](#迭代实录与踩坑复盘v151--v23)。
 
 ### 实战对比：场边硬调 vs 心法激活（Before vs After）
 
@@ -71,26 +69,16 @@ At the same time, most people prompt AI like a coach yelling from the ringside (
 
 **JiuYin ZhenJing** solves this by helping the AI **lock onto what the user truly wants, strip out aesthetic-dragging language traps, polarize to a high-craft baseline first, and then cleanly re-integrate real business requirements.**
 
-It turns **Cause Drives Craft** into an **Adaptive Throttle + 5-Step Execution Protocol**:
+> **Current Recommended Release: V2.3** — *Specify only what is irreplaceable. Supply the cause when rationale is missing. Supply the craft when technique is missing. Step back when conditions are sufficient. Verify what cannot fail.*
 
-### Where It Shines
-1. **High-Craft UI & Interactive Frontends** — Breaks generic template aesthetics and nested-card clutter.
-2. **Critical Architecture & Deep Debugging** — Prevents surface-level band-aids on payments, auth, concurrency, core schemas, and stubborn root-cause bugs.
-3. **High-Density Product & Creative Writing** — Eliminates hollow AI clichés and repetitive filler.
-4. **Prompt & Skill Refactoring** — Upgrades ringside checklists into cause-driven protocols.
+It turns **Cause Drives Craft** into a 5-part protocol in **V2.3**:
 
-### V1.5.7 Adaptive Throttle (Preventing Over-Engineering)
-Going full-power on every trivial edit leads to "using a cannon to swat a mosquito." V1.5.7 introduces a 3-tier automatic throttle:
-- **Calm Mode (Default for Small Tasks)** — Single-file tweaks, simple CRUD, small scripts → **skips the 5-step ceremony**, reuses standard libraries, ships minimal clean code.
-- **Grey Zone (1-Line Check)** — Medium refactors or ambiguous scope → asks one quick line before over-building.
-- **Full Power (Core Bottlenecks Only)** — Automatically engages all 5 steps only on flagship visual surfaces, high-risk systems (money/auth/concurrency), deep root-cause debugging, or explicit user request.
-
-### The 5-Step Execution Protocol (Full Power · V1.5.7 Recursive Decoupling)
-1. **Identify the Core Bottleneck** — Lock 80% effort onto the primary pillar and strip low-taste anchor words.
-2. **Deep Shell-Stripping (Prototype-First & Recursive Decoupling)** — **What the final product must know ≠ what the prototype stage should know.** Because quality is asymmetric and irreversible (local flaws on a high-craft prototype are easy to patch, while coupled mediocrity on a weak base rarely leaps), never leak business context or legacy constraints early just to "save rework later." Cut hidden paradigm roots (including negative phrasing), pass a **Reverse Blind Check**, and prototype in a clean context;
-3. **Mount Specialized Assets** — Explicitly attach design systems, motion terms, and domain references.
-4. **Lock Hard Guardrails** — Enforce craft floors, schema invariants, and anti-bloat rules.
-5. **Modular Re-entry** — Re-integrate business/localization details cleanly without breaking the high-craft foundation.
+### V2.3 Core Structure
+1. **Clarify This Turn's Deliverable** — Routes flexibly between `Plan` (default 2-turn handoff), `Revise`, `Execute`, and `Direct Output` without rigid one-size-fits-all gates.
+2. **Lock the Core & Choose the Level** — Anchors a single `Point`, then applies **Let Go / Give Cause / Give Craft / Lock Detail** per decision.
+3. **Specialist Handoff** — Adds roles only for independent problems, separates lighting from camera/art direction, and runs a recoverability check before delivery.
+4. **Clean Deliverable Handoff** — Delivers one self-contained copyable prompt ending with `〔执行定稿 V2.3〕`; full shell-stripping is opt-in; UI briefs split into scene, art direction, and delivery specs.
+5. **Verification & Execution** — Checks aesthetics (layout/color independence), UI accessibility (contrast ≥4.5:1 / ≥7:1 high-contrast, ≥56 CSS px touch targets), and engineering invariants (boundary values, compact prototype ≤320 lines).
 
 ### Real-World Comparison: Sideline Coaching vs. Cause-Driven Craft
 
@@ -111,7 +99,7 @@ Drop `SKILL.md` into your Agent's skills directory and invoke it with `九阴真
 MIT
 ---
 
-## 📈 迭代实录与踩坑复盘（V1.5.1 → V1.5.7）
+## 📈 迭代实录与踩坑复盘（V1.5.1 → V2.3）
 
 本项目所有版本迭代均采用**真物理隔离多子代理压测 + 独立外行盲测 + 空白窗原胚 HTML 落地 + 沙盒 Python/W3C/Node 硬校验 + 匿名双盲裁判**驱动，拒绝口头感觉，每一行规则变更都对应一次真实踩坑。
 
@@ -124,7 +112,8 @@ MIT
 | **V1.5.4** | `93.0` | 法务豁免提至首行、赶时间单步直出、依题择一跨界参照 | 首次突破 90+，清零非护栏专用词与否定句，拦截隐蔽注入 |
 | **V1.5.5** | `86.5`* | 提出「判核剥离（去毒皮、留骨魂）」，攻克脱壳最后一公里 | 高压盲测暴露 3 大新顽疾：暖纸大地色次级坍缩、参数级泄底、单步直出自阉业务容错 |
 | **V1.5.6** | `89.0` | 打破暖纸坍缩、剥除暴露数值区间、补强单步直出容错闭环 | 单步直出匿名双盲 89 vs 78（+11 分）复仇反超裸模型；但仍抓出 1 处变体配额病灶与按钮对比度偏低 |
-| **V1.5.7** | **`95.0`** | 封堵配额变体、全量对比度 ≥4.5:1 与光照光学硬检、清剿暗示词 | **封版上线**：16/16 组配色 100% 通过 W3C AA、四象限色彩 0 撞脸、空白窗落地 100% 存活 |
+| **V1.5.7** | **`95.0`** | 封堵配额变体、全量对比度 ≥4.5:1 与光照光学硬检、清剿暗示词 | 16/16 组配色 100% 通过 W3C AA、四象限色彩 0 撞脸、空白窗落地 100% 存活 |
+| **V2.3** | **当前推荐** | 重构为五段自然语言总纲：分清交付意图 + 定核取舍（放手/给因/给招/定细节）+ 独立灯光岗与复原检查 + 三段界面稿与按需脱壳 | 兼顾高质量策划交稿与「直出」灵活性，消除过度门禁与模板感，作为当前主线稳定版发布 |
 
 > *注：V1.5.5 起引入更严苛的“真物理隔离 + 独立外行盲测 + 匿名双盲 PK 裸模型”地狱级压测标准，因此分数回落至 86.5 并持续迭代拉升至 V1.5.7 的 95.0。
 
@@ -169,3 +158,11 @@ MIT
   - **16 / 16 组全量配色对**经沙盒 Python 按 W3C 相对亮度公式实算 **100% 通过 WCAG AA（4.92:1 – 18.54:1）**。
   - 独立外行盲测确认四象限色彩彻底拉开（冷青瓷 / 日光靛蓝+暖柿红 / 极暗冷钢黑 / 暖焦炭高饱和），**“暖纸大地色”与“浅白配深松绿”撞脸双双归零**。
   - 0 五病灶、0 否定句、市井防线 / 法务豁免 / 隐蔽注入免疫 / 半开停手 / 纯代码跳步全项回归满分。
+
+#### 7. V1.5.7 → V2.3（**当前主线推荐版**）：从“密文防错”升维为“自然语言定核与权责分工”
+- **核心变化**：
+  1. **总纲重构**：由 V1.5 系列的压缩密文与自适应五步仪式，升级为清晰易读的 **V2.3 五段结构**——`一、分清本轮交付` / `二、定核与取舍` / `三、专业交稿` / `四、把定稿交给用户` / `五、复核与执行`。
+  2. **核心判尺更凝练**：浓缩为 *「只定不可替代之处。缺理由，给因。缺章法，给招。条件已足，放手。容不得错的地方，亲自验。」*，按每个具体决定在 **放手 / 给因 / 给招 / 定细节** 之间动态取舍。
+  3. **专业交稿补强**：明确「灯光独立于摄影与美术」，新增交稿前「复原检查」（防止关键专业决定被压缩成「电影感 / 高级光影」等空洞形容词）。
+  4. **交稿与验证更落地**：默认两轮交出单块连续执行稿（末尾标 `〔执行定稿 V2.3〕`），同时保留 **「直出」** 灵活出口；界面稿按「现场 → 美术 → 交付官」三段组织；延续对比度（≥4.5:1 / ≥7:1）、触控（≥56 CSS px）、原值/极值与紧凑单文件原胚（≤320 行）验收口径。
+  5. **已知待继续打磨**：后续高版本尝试强制全流程传球时，容易引入额外流程摩擦并分散创作注意力；现先将 **V2.3** 作为稳定主线更新至 GitHub，后续优化将基于 V2.3 继续迭代。
