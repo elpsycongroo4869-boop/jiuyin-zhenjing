@@ -1,17 +1,22 @@
+<div align="center">
+
 # 九阴真经 · JiuYin ZhenJing (V3.0)
 
-> **一套给强模型用的「心法驭招（Cause Drives Craft）」AI 创作与工程执行协议**  
-> **An AI execution and aesthetic protocol built on Cause Drives Craft — designed for frontier models.**
+**一套给强模型用的「心法驭招（Cause Drives Craft）」AI 创作与工程执行协议**
 
 [![Version](https://img.shields.io/badge/version-v3.0.0-blue.svg)](CHANGELOG.md)
 [![Eval](https://img.shields.io/badge/double--blind%20eval-144%20windows%20%7C%2097.2%25%20agreement-brightgreen.svg)](evals/JY3-E01_V3.0_Double_Blind_Report.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+<p>
+  <b>简体中文</b> &nbsp;|&nbsp; <a href="README.en.md">English</a>
+</p>
+
+</div>
+
 ---
 
-## 中文
-
-### 10 秒看懂《九阴真经》：孤独的老铁匠
+## 10 秒看懂《九阴真经》：孤独的老铁匠
 
 为什么很多提示词写得越长，AI 做出来的东西反而越僵硬、越有“AI 味”？看一个对比就明白：
 
@@ -31,13 +36,13 @@
 
 ---
 
-### 从「造死模具」到「搭专业班子」
+## 从「造死模具」到「搭专业班子」
 
 在真实的高审美生图与前端软件实战中，常见提示词习惯把所有局部细节写死（腰有多细、手放哪里、角度几度）——像造一个**死模具**，一换场景全部作废，画面也容易僵硬。
 
 《九阴真经》走的是**「六人拍摄组」**的路子：给出活的故事处境，让服装、灯光、场景、摄影、工程等岗位各守其职。不管抛出什么新场景与约束，班子会自己商量着让位、找光、抓神态，持续长出意料之外的好作品。
 
-#### 核心心法四句
+### 核心心法四句
 
 - **每条信息，只影响它有资格影响的决定。**
 - **没有哪件作品欠人一个惊喜。**
@@ -46,7 +51,7 @@
 
 ---
 
-### V3.0 架构：上卷常驻心法 + 下卷按需取招
+## V3.0 架构：上卷常驻心法 + 下卷按需取招
 
 V3.0 将全书拆分为**常驻上卷**与**按需下卷**（经 144 窗口双盲对照压测验证，零故事意象外溢）：
 
@@ -69,7 +74,7 @@ V3.0 将全书拆分为**常驻上卷**与**按需下卷**（经 144 窗口双�
 
 ---
 
-### 144 窗口双盲对照实测（JY3-E01）
+## 144 窗口双盲对照实测（JY3-E01）
 
 我们在物理隔离的空白会话中完成了 18 批、共 **144 个独立测试窗口 + 36 位正反序双盲评委** 的对照实验，完整记录（含全部 4 处评委分歧与 6 条非双满分案例）已公开在 [`evals/JY3-E01_V3.0_Double_Blind_Report.md`](evals/JY3-E01_V3.0_Double_Blind_Report.md)：
 
@@ -80,7 +85,7 @@ V3.0 将全书拆分为**常驻上卷**与**按需下卷**（经 144 窗口双�
 
 ---
 
-### 实战对比：场边硬调 vs 心法激活（Before vs After）
+## 实战对比：场边硬调 vs 心法激活（Before vs After）
 
 | 启用前（场边硬调 / 卡片堆叠） | 启用后（心法激活 / 初稿通透留白） |
 | :---: | :---: |
@@ -88,7 +93,7 @@ V3.0 将全书拆分为**常驻上卷**与**按需下卷**（经 144 窗口双�
 
 ---
 
-### 快速使用
+## 快速使用
 
 1. 将仓库中的 `SKILL.md`、`上卷.md` 和 `下卷/` 目录放入你的 Agent Skills 目录（例如 `~/.gemini/config/skills/xiaoling-yinguo/`，或对应平台的 Skills 文件夹）。
 2. 在对话中提及 **「九阴真经」**、**「小绫因果」** 或 **「因果重构」** 即可激活；日常简单问答和小改动会自动收气直出，不打扰节奏。
@@ -96,30 +101,6 @@ V3.0 将全书拆分为**常驻上卷**与**按需下卷**（经 144 窗口双�
 
 ---
 
-## English
-
-### Understand JiuYin ZhenJing in 10 Seconds
-
-Most prompts fail because they over-specify surface symptoms instead of giving the model a reason to care.
-
-- **Label-stacking prompt:** *"Design a lonely old blacksmith. He is quiet, weathered, kind-hearted, hammers iron every day, looks into the distance, acts cold to players, yet helps them."*
-- **Cause-driven prompt (`JiuYin ZhenJing`):** *"The village used to be full of children, and the old blacksmith made toys for them every year. The last child moved away three years ago. Nobody orders toys anymore, yet every year in the same month he still quietly makes a new batch. Let his other behaviors grow from this."*
-
-> **"Others write down everything about the old blacksmith with a pen; JiuYin ZhenJing invites a discerning author to write him."**
-
-### V3.0 Architecture
-
-V3.0 splits the protocol into a compact always-on **Upper Volume** (`上卷.md`) and an on-demand **Lower Volume** (`下卷/`):
-
-- **`SKILL.md`**: Lightweight skill entry point.
-- **`上卷.md`**: Core principles — Purpose (`所托`), De-biasing (`去毒留魂`), Restraint (`分寸`), Handoff (`交稿`), and Verification (`验果`).
-- **`下卷/`**: 8 problem-indexed tactical pages (`借眼`, `换名`, `认人`, `让位`, `后排`, `错开`, `重试`, `久用`) plus `完整传球.md` for two-stage high-stakes handoffs — loaded only when a concrete obstacle arises.
-- **`evals/`**: Full 18-batch, 144-window double-blind evaluation report (**97.2% inter-rater agreement**, **0 story leakage** in the released V3.0 B-variant).
-
-See **[`CHANGELOG.md`](CHANGELOG.md)** for the full version history from V1.5.1 to V3.0.0.
-
----
-
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — 详见 [LICENSE](LICENSE)。
