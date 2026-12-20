@@ -12,7 +12,30 @@
   <b>简体中文</b> &nbsp;|&nbsp; <a href="README.en.md">English</a>
 </p>
 
+<br>
+
+<a href="https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip">
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E7%82%B9%E6%AD%A4%E4%B8%80%E9%94%AE%E4%B8%8B%E8%BD%BD-V3.0.0%20%E5%AE%89%E8%A3%85%E5%8C%85%20(.zip)-2ea44f?style=for-the-badge" alt="一键下载 九阴真经 V3.0.0 安装包">
+</a>
+
+<p><sub>下载后解压（或直接把压缩包丢给你正在用的 AI），说一句：<b>“帮我看看里面的《请AI帮我安装.md》，把它装好。”</b></sub></p>
+
 </div>
+
+---
+
+## 一键下载与使用（就两步，不用懂电脑）
+
+### 第 1 步：点这里直接下载压缩包
+👉 **[点击下载：九阴真经 V3.0.0 安装包（jiuyin-zhenjing-v3.0.0.zip）](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip)**
+
+### 第 2 步：直接扔给你的 AI
+1. 解压刚下载的 `.zip`（支持本地文件的 AI 也可直接给文件夹路径；网页版 AI 可直接上传文件）；
+2. 对它发这一句话就行：
+
+> **“我不太懂电脑操作，请你看看这个文件夹里的《请AI帮我安装.md》，帮我把《九阴真经》V3.0 装好！”**
+
+*(也欢迎直接前往 [Releases 页面](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest) 查看版本说明与历史包。)*
 
 ---
 
@@ -119,9 +142,10 @@ V3.0 将全书拆分为**常驻上卷**与**按需下卷**（经 144 窗口双�
 
 ## 快速使用
 
-1. 将仓库中的 `SKILL.md`、`上卷.md` 和 `下卷/` 目录放入你的 Agent Skills 目录（例如 `~/.gemini/config/skills/xiaoling-yinguo/`，或对应平台的 Skills 文件夹）。
-2. 在对话中提及 「**九阴真经**」、「**小绫因果**」 或 「**因果重构**」 即可激活；日常简单问答和小改动会自动收气直出，不打扰节奏。
-3. 完整演进记录与踩坑复盘见 **[`CHANGELOG.md`](CHANGELOG.md)**。
+1. **最省心方式**：点击本页顶部的 **[一键下载 V3.0.0 安装包](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip)**，解压后把文件夹交给你的 AI 并说“按里面的《请AI帮我安装.md》帮我装好”。
+2. **手动安装**：将压缩包（或本仓库）中的 `SKILL.md`、`上卷.md` 和 `下卷/` 目录放入你的 Agent Skills 目录（例如 `~/.gemini/config/skills/xiaoling-yinguo/`，或对应平台的 Skills 文件夹）。
+3. 在对话中提及 「**九阴真经**」、「**小绫因果**」 或 「**因果重构**」 即可激活；日常简单问答和小改动会自动收气直出，不打扰节奏。
+4. 完整演进记录与踩坑复盘见 **[`CHANGELOG.md`](CHANGELOG.md)**。
 
 ---
 

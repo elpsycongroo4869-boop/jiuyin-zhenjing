@@ -12,7 +12,26 @@
   <a href="README.md">简体中文</a> &nbsp;|&nbsp; <b>English</b>
 </p>
 
+<br>
+
+<a href="https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip">
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-V3.0.0%20Bundle%20(.zip)-2ea44f?style=for-the-badge" alt="Download JiuYin ZhenJing V3.0.0">
+</a>
+
+<p><sub>Unzip (or drop the archive straight into your AI) and say: <b>"Read the install guide inside and set this up for me."</b></sub></p>
+
 </div>
+
+---
+
+## One-Click Download (2 Steps, Zero Setup)
+
+1. **Download the clean bundle**: 👉 **[Download `jiuyin-zhenjing-v3.0.0.zip`](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip)**
+2. **Hand it to your AI**: Unzip the folder and send it to your AI assistant (Antigravity, Claude Code, Codex, Cursor, or ChatGPT) with:
+
+> **"Please read `请AI帮我安装.md` in this folder and install JiuYin ZhenJing V3.0 for me."**
+
+*(All releases are also available on the [Releases page](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest).)*
 
 ---
 
@@ -118,9 +137,10 @@ We evaluated V3.0 across 18 batches totaling **144 physically isolated sessions 
 
 ## Quick Start
 
-1. Copy `SKILL.md`, `上卷.md`, and the `下卷/` directory into your Agent Skills folder (e.g. `~/.gemini/config/skills/xiaoling-yinguo/`, or your platform's skills directory).
-2. Mention **「九阴真经」**, **「小绫因果」**, or **「因果重构」** to activate it on complex design, creative, or engineering work. Routine questions and small edits automatically run lightweight without overhead.
-3. Read the full version evolution and lessons learned in **[`CHANGELOG.md`](CHANGELOG.md)**.
+1. **Easiest way**: Download **[`jiuyin-zhenjing-v3.0.0.zip`](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip)** from the top of this page, unzip it, and ask your AI to follow `请AI帮我安装.md` inside.
+2. **Manual install**: Copy `SKILL.md`, `上卷.md`, and the `下卷/` directory into your Agent Skills folder (e.g. `~/.gemini/config/skills/xiaoling-yinguo/`, or your platform's skills directory).
+3. Mention **「九阴真经」**, **「小绫因果」**, or **「因果重构」** to activate it on complex design, creative, or engineering work. Routine questions and small edits automatically run lightweight without overhead.
+4. Read the full version evolution and lessons learned in **[`CHANGELOG.md`](CHANGELOG.md)**.
 
 ---
 
