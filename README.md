@@ -1,10 +1,10 @@
 <div align="center">
 
-# 九阴真经 · JiuYin ZhenJing (V3.0)
+# 九阴真经 · JiuYin ZhenJing (V3.1)
 
 一套给强模型用的「**心法驭招（Cause Drives Craft）**」AI 创作与工程执行协议
 
-[![Version](https://img.shields.io/badge/version-v3.0.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v3.1.0-blue.svg)](CHANGELOG.md)
 [![Eval](https://img.shields.io/badge/double--blind%20eval-144%20windows%20%7C%2097.2%25%20agreement-brightgreen.svg)](evals/JY3-E01_V3.0_Double_Blind_Report.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -14,8 +14,8 @@
 
 <br>
 
-<a href="https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E7%82%B9%E6%AD%A4%E4%B8%80%E9%94%AE%E4%B8%8B%E8%BD%BD-V3.0.0%20%E5%AE%89%E8%A3%85%E5%8C%85%20(.zip)-2ea44f?style=for-the-badge" alt="一键下载 九阴真经 V3.0.0 安装包">
+<a href="https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.1.0.zip">
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E7%82%B9%E6%AD%A4%E4%B8%80%E9%94%AE%E4%B8%8B%E8%BD%BD-V3.1.0%20%E5%AE%89%E8%A3%85%E5%8C%85%20(.zip)-2ea44f?style=for-the-badge" alt="一键下载 九阴真经 V3.1.0 安装包">
 </a>
 
 <p><sub>下载后解压（或直接把压缩包丢给你正在用的 AI），说一句：<b>“帮我看看里面的《请AI帮我安装.md》，把它装好。”</b></sub></p>
@@ -83,13 +83,13 @@
 
 ---
 
-## V3.0 架构：上卷常驻心法 + 下卷按需取招
+## V3.1 架构：文白心法常驻 + 下卷按需取招 + 可扩展兵器架
 
-V3.0 将全书拆分为**常驻上卷**与**按需下卷**（经 144 窗口双盲对照压测验证，零故事意象外溢）：
+V3.1 在 V3.0（经 144 窗口双盲对照压测验证）的基础上，将精炼的**文白混合上卷心法直接并入 `SKILL.md`**，恢复启动验真亮标（首行 **`📜 九阴真经`**），新增空白模板 **`兵器架.md`**，并将 8 招示范故事隔离至 **`下卷/可选示范/`**：
 
-- **[`SKILL.md`](SKILL.md)** — Agent Skill 轻入口，指向 `上卷.md` 与 `下卷/寻招.md`。
-- **[`上卷.md`](上卷.md)**（常驻心法，约 5.5 KB）— 五节核心判断：`所托`、`去毒留魂`、`分寸`、`交稿`、`验果`，足以应对绝大多数日常任务与边界防呆。
-- **[`下卷/`](下卷/寻招.md)**（按需翻阅，平时不塞进上下文）— 按当下卡点翻书的八招 + 完整传球约定：
+- **[`SKILL.md`](SKILL.md)**（常驻心法，约 4.9 KB）— 五节核心判断：`有的放矢`、`伐毛洗髓`、`张弛有度`、`谋定后动`、`未雨绸缪`，并带首行 `📜 九阴真经` 亮标。
+- **[`兵器架.md`](兵器架.md)**（开源空白模板）— 可按需填入自己常用的外部工具、规范文档或辅助技能路径；表空时静默跳过。
+- **[`下卷/`](下卷/寻招.md)**（按需翻阅，平时不塞进上下文）— 按当下卡点翻书的八招 + 完整传球约定，以及隔离存放的 **[`下卷/可选示范/`](下卷/可选示范/)**：
 
 | 当下的难处 | 借哪一招 | 借它弄清什么 |
 | --- | --- | --- |
@@ -109,13 +109,13 @@ V3.0 将全书拆分为**常驻上卷**与**按需下卷**（经 144 窗口双�
 ## 一键下载与使用（就两步，不用懂电脑）
 
 ### 第 1 步：点这里直接下载压缩包
-👉 **[点击下载：九阴真经 V3.0.0 安装包（jiuyin-zhenjing-v3.0.0.zip）](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip)**
+👉 **[点击下载：九阴真经 V3.1.0 安装包（jiuyin-zhenjing-v3.1.0.zip）](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.1.0.zip)**
 
 ### 第 2 步：直接扔给你的 AI
 1. 解压刚下载的 `.zip`（支持本地文件的 AI 也可直接给文件夹路径；网页版 AI 可直接上传文件）；
 2. 对它发这一句话就行：
 
-> **“我不太懂电脑操作，请你看看这个文件夹里的《请AI帮我安装.md》，帮我把《九阴真经》V3.0 装好！”**
+> **“我不太懂电脑操作，请你看看这个文件夹里的《请AI帮我安装.md》，帮我把《九阴真经》V3.1 装好！”**
 
 *(也欢迎直接前往 [Releases 页面](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest) 查看版本说明与历史包。)*
 
@@ -142,9 +142,9 @@ V3.0 将全书拆分为**常驻上卷**与**按需下卷**（经 144 窗口双�
 
 ## 快速使用
 
-1. **最省心方式**：点击本页顶部的 **[一键下载 V3.0.0 安装包](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip)**，解压后把文件夹交给你的 AI 并说“按里面的《请AI帮我安装.md》帮我装好”。
-2. **手动安装**：将压缩包（或本仓库）中的 `SKILL.md`、`上卷.md` 和 `下卷/` 目录放入你的 Agent Skills 目录（例如 `~/.gemini/config/skills/xiaoling-yinguo/`，或对应平台的 Skills 文件夹）。
-3. 在对话中提及 「**九阴真经**」、「**小绫因果**」 或 「**因果重构**」 即可激活；日常简单问答和小改动会自动收气直出，不打扰节奏。
+1. **最省心方式**：点击本页顶部的 **[一键下载 V3.1.0 安装包](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.1.0.zip)**，解压后把文件夹交给你的 AI 并说“按里面的《请AI帮我安装.md》帮我装好”。
+2. **手动安装**：将压缩包（或本仓库）中的 `SKILL.md`、`兵器架.md` 和 `下卷/` 目录（含 `可选示范/`）放入你的 Agent Skills 目录（例如 `~/.gemini/config/skills/xiaoling-yinguo/`，或对应平台的 Skills 文件夹）。
+3. 在对话中提及 「**九阴真经**」、「**小绫因果**」 或 「**因果重构**」 即可激活（首行会显示 **`📜 九阴真经`** 亮标）；日常简单问答和小改动会自动收气直出，不打扰节奏。
 4. 完整演进记录与踩坑复盘见 **[`CHANGELOG.md`](CHANGELOG.md)**。
 
 ---
