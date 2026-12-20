@@ -16,9 +16,32 @@
 
 ---
 
+## Why JiuYin ZhenJing?
+
+> **More than a prompt — it is a "Cause + Craft" protocol built to unlock a frontier model's full creative and product-building potential.**
+
+While building real products with AI, we kept hitting a frustrating wall: even when you feed a model top-tier design systems and visual references, the output can still look cheap and generic. Digging deeper revealed the root cause — **hidden "anchor traps" in everyday language**:
+
+> Suppose you ask an AI to build a **"Guizhou middle-school math teaching app."** Under that framing, no matter how loudly you demand *"make it premium, make it Apple-level, keep it minimal,"* the model struggles — because words like **"Guizhou," "middle-school," "math,"** and **"teaching app"** silently pull its attention into a low-craft template prior.
+
+At the same time, most prompting still looks like a coach yelling from the ringside (*"Jump! Hit its head! Dodge! Add rounded corners! Add shadows!"*) — making the model stiffer with every extra rule. **AI needs both Craft (tactics) and a Cause (inner drive)** — like Android 16 telling Gohan during the Cell Games in *Dragon Ball Z*: *"Please protect the nature I love."* That single grounded **Cause** unlocked Gohan's real ceiling. With frontier models, giving them a real situation and a clear standard — and knowing when to step back — is what breaks them out of generic AI templates.
+
+---
+
+## What Can You Use It For?
+
+Routine questions and small tweaks run lightweight with zero overhead. When quality, taste, or complex judgment matters, JiuYin ZhenJing makes a visible difference across four core domains:
+
+- **Game NPCs & Narrative Creation**: Stop generating plastic NPCs that read off an adjective checklist. Give the model a living situation so characters, dialogue, and stories feel genuinely alive.
+- **High-Craft Visuals & Image Generation**: Move past brittle keyword stacks ("8K, cinematic, exact pose") toward crew-style coordination where lighting, wardrobe, framing, and expression hold together naturally.
+- **Product UI & Frontend Design**: Strip away aesthetic-dragging domain clichés before re-integrating real business needs — breaking out of "AI card walls" to produce calm, breathable interfaces on the very first draft.
+- **Software Engineering & Complex Code Delivery**: Stay lean on small edits; when dealing with high-stakes logic, edge-case math, or stubborn bugs, prevent surface-level band-aids and enforce real verification.
+
+---
+
 ## Understand JiuYin ZhenJing in 10 Seconds: The Lonely Old Blacksmith
 
-Why do longer prompts often make AI outputs feel stiffer and more "AI-generated"? Compare two ways of briefing a model:
+Take **NPC / character creation** as the simplest example. Why do longer prompts often make AI outputs feel stiffer? Compare two ways of briefing a model:
 
 **Conventional Prompting (Stacking Labels):**
 > Design a lonely old blacksmith. He is quiet, weathered, and kind-hearted. He hammers iron every day and occasionally gazes into the distance. He acts cold toward players, yet still helps them.
