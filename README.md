@@ -24,21 +24,6 @@
 
 ---
 
-## 一键下载与使用（就两步，不用懂电脑）
-
-### 第 1 步：点这里直接下载压缩包
-👉 **[点击下载：九阴真经 V3.0.0 安装包（jiuyin-zhenjing-v3.0.0.zip）](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip)**
-
-### 第 2 步：直接扔给你的 AI
-1. 解压刚下载的 `.zip`（支持本地文件的 AI 也可直接给文件夹路径；网页版 AI 可直接上传文件）；
-2. 对它发这一句话就行：
-
-> **“我不太懂电脑操作，请你看看这个文件夹里的《请AI帮我安装.md》，帮我把《九阴真经》V3.0 装好！”**
-
-*(也欢迎直接前往 [Releases 页面](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest) 查看版本说明与历史包。)*
-
----
-
 ## 为什么需要《九阴真经》？
 
 > 这不仅是一套提示词，而是一套让 AI 把创作与做产品的能力发挥到极致的「**心法 + 招数**」。
@@ -118,6 +103,21 @@ V3.0 将全书拆分为**常驻上卷**与**按需下卷**（经 144 窗口双�
 | 想多替人做一点，怕日后碍事 | **[久用](下卷/久用.md)** | 好意从哪一刻开始添乱 |
 
 此外，高难度或高审美任务需要分轮策划时，按需查阅 **[完整传球](下卷/完整传球.md)**。
+
+---
+
+## 一键下载与使用（就两步，不用懂电脑）
+
+### 第 1 步：点这里直接下载压缩包
+👉 **[点击下载：九阴真经 V3.0.0 安装包（jiuyin-zhenjing-v3.0.0.zip）](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip)**
+
+### 第 2 步：直接扔给你的 AI
+1. 解压刚下载的 `.zip`（支持本地文件的 AI 也可直接给文件夹路径；网页版 AI 可直接上传文件）；
+2. 对它发这一句话就行：
+
+> **“我不太懂电脑操作，请你看看这个文件夹里的《请AI帮我安装.md》，帮我把《九阴真经》V3.0 装好！”**
+
+*(也欢迎直接前往 [Releases 页面](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest) 查看版本说明与历史包。)*
 
 ---
 

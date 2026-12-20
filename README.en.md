@@ -24,17 +24,6 @@
 
 ---
 
-## One-Click Download (2 Steps, Zero Setup)
-
-1. **Download the clean bundle**: 👉 **[Download `jiuyin-zhenjing-v3.0.0.zip`](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip)**
-2. **Hand it to your AI**: Unzip the folder and send it to your AI assistant (Antigravity, Claude Code, Codex, Cursor, or ChatGPT) with:
-
-> **"Please read `请AI帮我安装.md` in this folder and install JiuYin ZhenJing V3.0 for me."**
-
-*(All releases are also available on the [Releases page](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest).)*
-
----
-
 ## Why JiuYin ZhenJing?
 
 > **More than a prompt — it is a "Cause + Craft" protocol built to unlock a frontier model's full creative and product-building potential.**
@@ -113,6 +102,17 @@ V3.0 splits the protocol into a lean always-on **Upper Volume** and a problem-in
 | Adding a helpful shortcut that might hurt later | **[久用 (Day-100 Test)](下卷/久用.md)** | When today's convenience turns into tomorrow's bug |
 
 For high-stakes or high-aesthetic tasks requiring two-stage planning and execution, see **[完整传球 (Clean Handoff)](下卷/完整传球.md)**.
+
+---
+
+## One-Click Download (2 Steps, Zero Setup)
+
+1. **Download the clean bundle**: 👉 **[Download `jiuyin-zhenjing-v3.0.0.zip`](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.0.0.zip)**
+2. **Hand it to your AI**: Unzip the folder and send it to your AI assistant (Antigravity, Claude Code, Codex, Cursor, or ChatGPT) with:
+
+> **"Please read `请AI帮我安装.md` in this folder and install JiuYin ZhenJing V3.0 for me."**
+
+*(All releases are also available on the [Releases page](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest).)*
 
 ---
 
