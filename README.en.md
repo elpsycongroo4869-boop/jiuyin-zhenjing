@@ -34,6 +34,8 @@ While building real products with AI, we kept hitting a frustrating wall: even w
 
 At the same time, most prompting still looks like a coach yelling from the ringside (*"Jump! Hit its head! Dodge! Add rounded corners! Add shadows!"*) — making the model stiffer with every extra rule. **AI needs both Craft (tactics) and a Cause (inner drive)** — like Android 16 telling Gohan during the Cell Games in *Dragon Ball Z*: *"Please protect the nature I love."* That single grounded **Cause** unlocked Gohan's real ceiling. With frontier models, giving them a real situation and a clear standard — and knowing when to step back — is what breaks them out of generic AI templates.
 
+Along the way, working closely with AI led to one unexpected discovery: **Classical Chinese is remarkably effective in the AI era.** It packs far more meaning into far fewer tokens, and frontier models not only understand it effortlessly — they often grasp its nuance and judgment better than verbose modern prose. That is why the latest core rules are written in concise classical-modern Chinese.
+
 ---
 
 ## What Can You Use It For?
