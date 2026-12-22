@@ -94,14 +94,14 @@ Building on V3.1 (and the 144-window verified V3.0 foundation), V3.2 upgrades Se
 
 | Obstacle You Face Right Now | Tactic Page | What It Clarifies |
 | --- | --- | --- |
-| Unfamiliar with how practitioners actually work | **[借眼 (Borrow an Eye)](下卷/借眼.md)** | Which real-world artifact or habit to inspect first |
-| The domain name already froze your visual instincts | **[换名 (Swap the Label)](下卷/换名.md)** | What comes from bias vs. what truly serves the user |
-| Every line is "correct," yet could be sent to anyone | **[认人 (Know the Recipient)](下卷/认人.md)** | What shared context belongs behind the lines |
-| Individually good details collide when combined | **[让位 (Yield the Stage)](下卷/让位.md)** | Which constraint should yield to protect the core moment |
-| Clear to the builder, confusing to the actual user | **[后排 (Back-Row Check)](下卷/后排.md)** | Whether the failure is legibility, tracking, or interaction |
-| The math is right, yet may answer the wrong question | **[错开 (Offset Test)](下卷/错开.md)** | How to pick numbers that separate two interpretations |
-| The action may have succeeded, but no reply arrived | **[重试 (Idempotent Retry)](下卷/重试.md)** | How to distinguish a retry from a brand-new request |
-| Adding a helpful shortcut that might hurt later | **[久用 (Day-100 Test)](下卷/久用.md)** | When today's convenience turns into tomorrow's bug |
+| Unfamiliar with how practitioners actually work | **[入乡问俗 (Learn the Trade)](下卷/入乡问俗.md)** | Which real-world artifact or habit to inspect first |
+| The domain name already froze your visual instincts | **[去伪存真 (Strip the Bias)](下卷/去伪存真.md)** | What comes from bias vs. what truly serves the user |
+| Every line is "correct," yet could be sent to anyone | **[心照不宣 (Shared Context)](下卷/心照不宣.md)** | What shared context belongs behind the lines |
+| Individually good details collide when combined | **[主次分明 (Keep Priorities Clear)](下卷/主次分明.md)** | Which constraint should yield to protect the core moment |
+| Clear to the builder, confusing to the actual user | **[设身处地 (Step into Their Shoes)](下卷/设身处地.md)** | Whether the failure is legibility, tracking, or interaction |
+| The math is right, yet may answer the wrong question | **[泾渭分明 (Separate the Cases)](下卷/泾渭分明.md)** | How to pick numbers that separate two interpretations |
+| The action may have succeeded, but no reply arrived | **[验明正身 (Verify Identity)](下卷/验明正身.md)** | How to distinguish a retry from a brand-new request |
+| Adding a helpful shortcut that might hurt later | **[从长计议 (Think Long-Term)](下卷/从长计议.md)** | When today's convenience turns into tomorrow's bug |
 
 For high-stakes or high-aesthetic tasks requiring two-stage planning and execution, see **[完整传球 (Clean Handoff)](下卷/完整传球.md)**.
 
