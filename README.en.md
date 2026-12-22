@@ -1,10 +1,10 @@
 <div align="center">
 
-# JiuYin ZhenJing · 九阴真经 (V3.1)
+# JiuYin ZhenJing · 九阴真经 (V3.2)
 
 **An AI execution and aesthetic protocol built on *Cause Drives Craft* — designed for frontier models.**
 
-[![Version](https://img.shields.io/badge/version-v3.1.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v3.2.0-blue.svg)](CHANGELOG.md)
 [![Eval](https://img.shields.io/badge/double--blind%20eval-144%20windows%20%7C%2097.2%25%20agreement-brightgreen.svg)](evals/JY3-E01_V3.0_Double_Blind_Report.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -14,8 +14,8 @@
 
 <br>
 
-<a href="https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.1.0.zip">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-V3.1.0%20Bundle%20(.zip)-2ea44f?style=for-the-badge" alt="Download JiuYin ZhenJing V3.1.0">
+<a href="https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.2.0.zip">
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-V3.2.0%20Bundle%20(.zip)-2ea44f?style=for-the-badge" alt="Download JiuYin ZhenJing V3.2.0">
 </a>
 
 <p><sub>Unzip (or drop the archive straight into your AI) and say: <b>"Read the install guide inside and set this up for me."</b></sub></p>
@@ -82,11 +82,11 @@ JiuYin ZhenJing works like a **six-person film crew**: give the crew a vivid, gr
 
 ---
 
-## V3.1 Architecture: Always-On Core + On-Demand Lower Volume + Weapon Rack
+## V3.2 Architecture: Always-On Core + 4D Stress Check + On-Demand Lower Volume + Weapon Rack
 
-Building on V3.0 (verified across 144 isolated windows), V3.1 folds the refined **classical-modern hybrid Upper Volume directly into `SKILL.md`**, restores the startup badge (**`📜 九阴真经`**), adds an open-source **`兵器架.md` (Weapon Rack)** template, and isolates optional example stories in **`下卷/可选示范/`**:
+Building on V3.1 (and the 144-window verified V3.0 foundation), V3.2 upgrades Section Five (*Foresight*) to a **4D stress-check mindset** (*Day-100 accumulation, novice/forgetful misclick, zero or 100× scale, and removing convenient assumptions*) paired with an explicit **anti-over-engineering guardrail**. It keeps the refined **classical-modern hybrid Upper Volume folded into `SKILL.md`**, the **`📜 九阴真经`** startup badge, the open-source **`兵器架.md` (Weapon Rack)** template, and isolated optional examples in **`下卷/可选示范/`**:
 
-- **[`SKILL.md`](SKILL.md)** *(always loaded, ~4.9 KB)* — Five core disciplines with the `📜 九阴真经` startup badge.
+- **[`SKILL.md`](SKILL.md)** *(always loaded, ~5.1 KB)* — Five core disciplines with the 4D stress check and the `📜 九阴真经` startup badge.
 - **[`兵器架.md`](兵器架.md)** *(open-source empty template)* — Plug in your own tools, reference docs, or helper skills; silently skipped when empty.
 - **[`下卷/`](下卷/寻招.md)** *(Lower Volume, loaded only when needed)* — Eight tactical pages indexed by obstacle, plus **[`下卷/可选示范/`](下卷/可选示范/)** for isolated optional examples:
 
@@ -107,10 +107,10 @@ For high-stakes or high-aesthetic tasks requiring two-stage planning and executi
 
 ## One-Click Download (2 Steps, Zero Setup)
 
-1. **Download the clean bundle**: 👉 **[Download `jiuyin-zhenjing-v3.1.0.zip`](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.1.0.zip)**
+1. **Download the clean bundle**: 👉 **[Download `jiuyin-zhenjing-v3.2.0.zip`](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.2.0.zip)**
 2. **Hand it to your AI**: Unzip the folder and send it to your AI assistant (Antigravity, Claude Code, Codex, Cursor, or ChatGPT) with:
 
-> **"Please read `请AI帮我安装.md` in this folder and install JiuYin ZhenJing V3.1 for me."**
+> **"Please read `请AI帮我安装.md` in this folder and install JiuYin ZhenJing V3.2 for me."**
 
 *(All releases are also available on the [Releases page](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest).)*
 
@@ -137,7 +137,7 @@ We evaluated V3.0 across 18 batches totaling **144 physically isolated sessions 
 
 ## Quick Start
 
-1. **Easiest way**: Download **[`jiuyin-zhenjing-v3.1.0.zip`](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.1.0.zip)** from the top of this page, unzip it, and ask your AI to follow `请AI帮我安装.md` inside.
+1. **Easiest way**: Download **[`jiuyin-zhenjing-v3.2.0.zip`](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.2.0.zip)** from the top of this page, unzip it, and ask your AI to follow `请AI帮我安装.md` inside.
 2. **Manual install**: Copy `SKILL.md`, `兵器架.md`, and the `下卷/` directory (including `可选示范/`) into your Agent Skills folder (e.g. `~/.gemini/config/skills/xiaoling-yinguo/`, or your platform's skills directory).
 3. Mention **「九阴真经」**, **「小绫因果」**, or **「因果重构」** to activate it (displays **`📜 九阴真经`** on the first line). Routine questions and small edits automatically run lightweight without overhead.
 4. Read the full version evolution and lessons learned in **[`CHANGELOG.md`](CHANGELOG.md)**.
