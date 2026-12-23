@@ -1,11 +1,11 @@
 <div align="center">
 
-# JiuYin ZhenJing · 九阴真经 (V3.2)
+# Xiaobunben's JiuYin ZhenJing · 小笨笨的九阴真经 (V4.1)
 
-**An AI execution and aesthetic protocol built on *Cause Drives Craft* — designed for frontier models.**
+**A Producer-System AI creation & engineering protocol built on *Cause Drives Craft* — designed for frontier models.**
 
-[![Version](https://img.shields.io/badge/version-v3.2.0-blue.svg)](CHANGELOG.md)
-[![Eval](https://img.shields.io/badge/double--blind%20eval-144%20windows%20%7C%2097.2%25%20agreement-brightgreen.svg)](evals/JY3-E01_V3.0_Double_Blind_Report.md)
+[![Version](https://img.shields.io/badge/version-v4.1.0-blue.svg)](CHANGELOG.md)
+[![Eval](https://img.shields.io/badge/V3.0%20baseline%20eval-144%20windows%20%7C%2097.2%25%20agreement-brightgreen.svg)](evals/JY3-E01_V3.0_Double_Blind_Report.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <p>
@@ -14,118 +14,84 @@
 
 <br>
 
-<a href="https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.2.0.zip">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-V3.2.0%20Bundle%20(.zip)-2ea44f?style=for-the-badge" alt="Download JiuYin ZhenJing V3.2.0">
+<a href="https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v4.1.0.zip">
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-V4.1.0%20Bundle%20(.zip)-2ea44f?style=for-the-badge" alt="Download Xiaobunben's JiuYin ZhenJing V4.1.0">
 </a>
 
-<p><sub>Unzip (or drop the archive straight into your AI) and say: <b>"Read the install guide inside and set this up for me."</b></sub></p>
+<p><sub>Unzip (or drop the archive straight into your AI) and say: <b>"Read `请AI帮我安装.md` inside and install V4.1 for me."</b></sub></p>
+<p><sub>Using web ChatGPT / Gemini / Claude? Copy and paste the all-in-one file <b><a href="小笨笨的九阴真经-V4.1-合本.md">小笨笨的九阴真经-V4.1-合本.md</a></b> directly.</sub></p>
 
 </div>
 
 ---
 
-## Why JiuYin ZhenJing?
+## Why Xiaobunben's JiuYin ZhenJing?
 
-> **More than a prompt — it is a "Cause + Craft" protocol built to unlock a frontier model's full creative and product-building potential.**
+> **Pass down the Cause; leave the Craft to the hands holding the pen.**
 
 While building real products with AI, we kept hitting a frustrating wall: even when you feed a model top-tier design systems and visual references, the output can still look cheap and generic. Digging deeper revealed the root cause — **hidden "anchor traps" in everyday language**:
 
 > Suppose you ask an AI to build a **"Guizhou middle-school math teaching app."** Under that framing, no matter how loudly you demand *"make it premium, make it Apple-level, keep it minimal,"* the model struggles — because words like **"Guizhou," "middle-school," "math,"** and **"teaching app"** silently pull its attention into a low-craft template prior.
 
-At the same time, most prompting still looks like a coach yelling from the ringside (*"Jump! Hit its head! Dodge! Add rounded corners! Add shadows!"*) — making the model stiffer with every extra rule. **AI needs both Craft (tactics) and a Cause (inner drive)** — like Android 16 telling Gohan during the Cell Games in *Dragon Ball Z*: *"Please protect the nature I love."* That single grounded **Cause** unlocked Gohan's real ceiling. With frontier models, giving them a real situation and a clear standard — and knowing when to step back — is what breaks them out of generic AI templates.
-
-Along the way, working closely with AI led to one unexpected discovery: **Classical Chinese is remarkably effective in the AI era.** It packs far more meaning into far fewer tokens, and frontier models not only understand it effortlessly — they often grasp its nuance and judgment better than verbose modern prose. That is why the latest core rules are written in concise classical-modern Chinese.
+At the same time, most prompting still looks like a coach yelling from the ringside (*"Jump! Hit its head! Dodge! Add rounded corners! Add shadows!"*) — making the model stiffer with every extra rule. Giving a frontier model a grounded situation, peeling away premature assumptions, and letting each specialist own their craft is what breaks it out of generic AI templates.
 
 ---
 
 ## What Can You Use It For?
 
-Routine questions and small tweaks run lightweight with zero overhead. When quality, taste, or complex judgment matters, JiuYin ZhenJing makes a visible difference across four core domains:
-
+- **Product UI & Frontend Design**: Strip away aesthetic-dragging labels and premature layouts first, then let Art, Typography, Color, UX, Interface Direction, and Engineering each own their decisions — delivering an execution-ready build brief.
+- **High-Craft Visuals & Image Generation**: Move past brittle keyword stacks ("8K, cinematic, exact pose") toward studio-style collaboration where framing, lighting, materials, and expression cohere naturally.
 - **Game NPCs & Narrative Creation**: Stop generating plastic NPCs that read off an adjective checklist. Give the model a living situation so characters, dialogue, and stories feel genuinely alive.
-- **High-Craft Visuals & Image Generation**: Move past brittle keyword stacks ("8K, cinematic, exact pose") toward crew-style coordination where lighting, wardrobe, framing, and expression hold together naturally.
-- **Product UI & Frontend Design**: Strip away aesthetic-dragging domain clichés before re-integrating real business needs — breaking out of "AI card walls" to produce calm, breathable interfaces on the very first draft.
-- **Software Engineering & Complex Code Delivery**: Stay lean on small edits; when dealing with high-stakes logic, edge-case math, or stubborn bugs, prevent surface-level band-aids and enforce real verification.
+- **Software Engineering & Complex Delivery**: Respect real usage contexts, permissions, and failure recovery, verified end-to-end from the actual user's side rather than author shortcuts.
 
 ---
 
-## Understand JiuYin ZhenJing in 10 Seconds: The Lonely Old Blacksmith
-
-Take **NPC / character creation** as the simplest example. Why do longer prompts often make AI outputs feel stiffer? Compare two ways of briefing a model:
+## Understand "Giving the Cause" in 10 Seconds: The Lonely Old Blacksmith
 
 **Conventional Prompting (Stacking Labels):**
 > Design a lonely old blacksmith. He is quiet, weathered, and kind-hearted. He hammers iron every day and occasionally gazes into the distance. He acts cold toward players, yet still helps them.
 
-*Result: The model performs the checklist of adjectives, but every behavior stays trapped on the surface.*
+*Result: The model performs a checklist of adjectives, and every behavior stays trapped on the surface.*
 
-**JiuYin ZhenJing (Giving the Cause):**
+**Xiaobunben's JiuYin ZhenJing (Giving the Cause):**
 > This village used to be full of children, and the old blacksmith made toys for them every year.  
 > Gradually the young people left, and the last child moved away three years ago. Nobody orders toys from him anymore, yet every year in the same month he still quietly crafts a new batch.  
 > Let his other behaviors grow from this situation.
 
-*Result: Instead of micromanaging every expression and line of dialogue, you give the model a living situation from which authentic details naturally emerge.*
-
-> **"Others write down everything about the old blacksmith with a pen; JiuYin ZhenJing invites a discerning author to write him."**
+*Result: Instead of micromanaging every expression and line of dialogue, you provide a living situation from which authentic craft naturally grows.*
 
 ---
 
-## From "Rigid Molds" to a "Six-Person Film Crew"
+## V4.1 Architecture: Producer System (Upper Volume) + Open Borrowing (Lower Volume)
 
-In real-world visual generation and frontend product design, conventional prompts try to lock down every local parameter (exact posture, angle, widget count) — like casting a **rigid mold**. The moment the scene or requirement changes, the whole mold breaks.
+V4.1 completely replaces V3.2 with a **six-act Producer System** paired with an **open, pluggable Lower Volume** (*Seeking Tactics* & *Weapon Rack*):
 
-JiuYin ZhenJing works like a **six-person film crew**: give the crew a vivid, grounded situation, and let wardrobe, lighting, set design, camera, and engineering each own their craft. When constraints collide, the crew negotiates what yields and what stays — producing cohesive, surprising work across new contexts.
+### 1. Upper Volume — The Producer System ([`SKILL.md`](SKILL.md))
+- **Act I — Intake**: Distill the request, ask only questions that change real decisions, and separate hard commitments from casual examples.
+- **Act II — Shell-Peeling**: Strip away biasing domain names and premature UI assumptions; split the brief into a clean visual note and a complete factual spec.
+- **Act III — Re-Orientation**: Define the moment worth protecting most, keep each specialist's canvas blank, enforce **"Draw your own first stroke before borrowing"**, and allow an optional *Temporary Director* only when genuinely needed.
+- **Act IV — Specialists Write**: Strategy, Content, Copy, Art, Typography, Iconography, Illustration, Materials, Color, UX, Motion, Engineering, Frontend, Data/Services, and Independent Verification each own their domain.
+- **Act V — Single-Hand Integration**: One final lead (e.g., Interface Director for software) brings the whole piece together across both everyday and peak-stress states.
+- **Act VI — Producer Sign-Off & Handoff**: Synthesize into one standalone, copy-ready execution prompt (`【九阴真经·施工任务单】`), stop for review, and execute end-to-end once returned in full.
 
-### Four Core Principles
+### 2. Lower Volume — Seeking Tactics & Open Weapon Rack ([`下卷/寻招.md`](下卷/寻招.md) & [`下卷/兵器架.md`](下卷/兵器架.md))
+- **First stroke before books**: Specialists only open the Lower Volume after sketching their own working first draft and pinpointing a concrete question.
+- **Works with empty slots**: [`下卷/兵器架.md`](下卷/兵器架.md) ships with 4 open user-defined slots that work cleanly even when completely empty — zero forced lookups, zero fabricated references.
+- **Clean public/private split**: Keep personal entries in `私藏/入口.md` (gitignored, never published) and shareable reference packs in `藏书/入口.md`.
 
-- **Every piece of information should influence only the decisions it has a right to influence.**
-- **No piece of work owes anyone a gratuitous surprise.**
-- **Drawing one tactic that clarifies a single decision is enough; the original draft may remain untouched.**
-- **A result worth locking in today does not have to become tomorrow's starting template.**
-
----
-
-## V3.2 Architecture: Always-On Core + 4D Stress Check + On-Demand Lower Volume + Weapon Rack
-
-Building on V3.1 (and the 144-window verified V3.0 foundation), V3.2 upgrades Section Five (*Foresight*) to a **4D stress-check mindset** (*Day-100 accumulation, novice/forgetful misclick, zero or 100× scale, and removing convenient assumptions*) paired with an explicit **anti-over-engineering guardrail**. It keeps the refined **classical-modern hybrid Upper Volume folded into `SKILL.md`**, the **`📜 九阴真经`** startup badge, the open-source **`兵器架.md` (Weapon Rack)** template, and isolated optional examples in **`下卷/可选示范/`**:
-
-- **[`SKILL.md`](SKILL.md)** *(always loaded, ~5.1 KB)* — Five core disciplines with the 4D stress check and the `📜 九阴真经` startup badge.
-- **[`兵器架.md`](兵器架.md)** *(open-source empty template)* — Plug in your own tools, reference docs, or helper skills; silently skipped when empty.
-- **[`下卷/`](下卷/寻招.md)** *(Lower Volume, loaded only when needed)* — Eight tactical pages indexed by obstacle, plus **[`下卷/可选示范/`](下卷/可选示范/)** for isolated optional examples:
-
-| Obstacle You Face Right Now | Tactic Page | What It Clarifies |
-| --- | --- | --- |
-| Unfamiliar with how practitioners actually work | **[借眼 (Borrow an Eye)](下卷/借眼.md)** | Which real-world artifact or habit to inspect first |
-| The domain name already froze your visual instincts | **[换名 (Swap the Label)](下卷/换名.md)** | What comes from bias vs. what truly serves the user |
-| Every line is "correct," yet could be sent to anyone | **[心照不宣 (Shared Context)](下卷/心照不宣.md)** | What shared context belongs behind the lines |
-| Individually good details collide when combined | **[主次分明 (Keep Priorities Clear)](下卷/主次分明.md)** | Which constraint should yield to protect the core moment |
-| Clear to the builder, confusing to the actual user | **[设身处地 (Step into Their Shoes)](下卷/设身处地.md)** | Whether the failure is legibility, tracking, or interaction |
-| The math is right, yet may answer the wrong question | **[泾渭分明 (Separate the Cases)](下卷/泾渭分明.md)** | How to pick numbers that separate two interpretations |
-| The action may have succeeded, but no reply arrived | **[重试 (Idempotent Retry)](下卷/重试.md)** | How to distinguish a retry from a brand-new request |
-| Adding a helpful shortcut that might hurt later | **[久用 (Day-100 Test)](下卷/久用.md)** | When today's convenience turns into tomorrow's bug |
-
-For high-stakes or high-aesthetic tasks requiring two-stage planning and execution, see **[完整传球 (Clean Handoff)](下卷/完整传球.md)**.
+### 3. Two Ready-to-Use Formats
+| Files | Best For |
+| --- | --- |
+| [`SKILL.md`](SKILL.md) + [`下卷/`](下卷/) | **Local AI Agents (Antigravity / Claude Code / Codex / Cursor)**: loads only the Upper Volume at start and opens the Lower Volume on demand |
+| [`小笨笨的九阴真经-V4.1-合本.md`](小笨笨的九阴真经-V4.1-合本.md) | **Web AI (ChatGPT / Gemini / Claude)**: single all-in-one combined file ready to copy and paste |
 
 ---
 
-## One-Click Download (2 Steps, Zero Setup)
+## Quick Start
 
-1. **Download the clean bundle**: 👉 **[Download `jiuyin-zhenjing-v3.2.0.zip`](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.2.0.zip)**
-2. **Hand it to your AI**: Unzip the folder and send it to your AI assistant (Antigravity, Claude Code, Codex, Cursor, or ChatGPT) with:
-
-> **"Please read `请AI帮我安装.md` in this folder and install JiuYin ZhenJing V3.2 for me."**
-
-*(All releases are also available on the [Releases page](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest).)*
-
----
-
-## 144-Window Double-Blind Evaluation (JY3-E01)
-
-We evaluated V3.0 across 18 batches totaling **144 physically isolated sessions + 36 forward/reverse double-blind judges**. The full report — including all 4 judge disagreements and all 6 non-perfect samples — is published in [`evals/JY3-E01_V3.0_Double_Blind_Report.md`](evals/JY3-E01_V3.0_Double_Blind_Report.md):
-
-- **Inter-rater agreement**: **140 / 144 (97.2%)**
-- **Unanimous full-score rate (3/3)**: **138 / 144 (95.8%)**
-- **Counterfactual flip pairs (F01–F16)**: **100% clean flips** under natural on-demand routing
-- **Why V3.0 ships the B-variant (concise Upper Volume story + distilled Lower Volume rules)**: Keeping illustrative stories inside Lower Volume pages caused metaphorical imagery or meta-terminology leakage in 6 out of 24 explicit-page sessions, whereas the distilled B-variant achieved **0 leakage** while maintaining **0 unnecessary page lookups** on routine tasks.
+1. **Local Agent / Skill Install**: Download **[`jiuyin-zhenjing-v4.1.0.zip`](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v4.1.0.zip)**, unzip it, and ask your AI to follow `请AI帮我安装.md` inside.
+2. **Web Chat Direct Use**: Open **[`小笨笨的九阴真经-V4.1-合本.md`](小笨笨的九阴真经-V4.1-合本.md)**, copy the full text, and paste it at the start of a new conversation.
+3. Full version history is available in **[`CHANGELOG.md`](CHANGELOG.md)**.
 
 ---
 
@@ -137,15 +103,17 @@ We evaluated V3.0 across 18 batches totaling **144 physically isolated sessions 
 
 ---
 
-## Quick Start
+## Historical Empirical Archive (V3.0 Baseline · 144-Window Double-Blind Eval)
 
-1. **Easiest way**: Download **[`jiuyin-zhenjing-v3.2.0.zip`](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/latest/download/jiuyin-zhenjing-v3.2.0.zip)** from the top of this page, unzip it, and ask your AI to follow `请AI帮我安装.md` inside.
-2. **Manual install**: Copy `SKILL.md`, `兵器架.md`, and the `下卷/` directory (including `可选示范/`) into your Agent Skills folder (e.g. `~/.gemini/config/skills/xiaoling-yinguo/`, or your platform's skills directory).
-3. Mention **「九阴真经」**, **「小绫因果」**, or **「因果重构」** to activate it (displays **`📜 九阴真经`** on the first line). Routine questions and small edits automatically run lightweight without overhead.
-4. Read the full version evolution and lessons learned in **[`CHANGELOG.md`](CHANGELOG.md)**.
+During the V3.0 stage, we ran 18 batches totaling **144 physically isolated sessions + 36 forward/reverse double-blind judges** (**97.2%** inter-rater agreement, **95.8%** unanimous full score, **100%** clean counterfactual flips) validating the core *Cause Drives Craft* and zero-leakage on-demand design. The full historical report remains archived in [`evals/JY3-E01_V3.0_Double_Blind_Report.md`](evals/JY3-E01_V3.0_Double_Blind_Report.md).
 
 ---
 
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Dedicated to Lin Benben (林笨笨), my GPT-5.6.  
+送给我 GPT-5.6 的林笨笨。
