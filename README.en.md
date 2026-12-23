@@ -4,7 +4,7 @@
 
 **Pass on the reason. Leave the craft to the person holding the pen.**
 
-[Copy the complete guide](小笨笨的九阴真经-V4.2.7.2-合本.md) · [Download v4.2.7.2](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.2.7.2.zip) · [简体中文](README.md)
+[Copy the complete guide](小笨笨的九阴真经-V4.2.8-合本.md) · [Download v4.2.8](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.2.8.zip) · [简体中文](README.md)
 
 </div>
 
@@ -55,8 +55,8 @@ Pinning down every hex code and panel width can hold the model to a checklist, y
 
 The skill and its reference files are in Chinese. With a multilingual assistant, ask for the brief and the finished work in your preferred language.
 
-- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.2.7.2-合本.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
-- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.2.7.2.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
+- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.2.8-合本.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
+- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.2.8.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
 
 ### Try it on a real task
 
@@ -139,7 +139,7 @@ Looking up frosted-glass treatments might yield a better surface — or reveal t
 To keep optional references out of the first draft, say `分次借阅` (*staged borrowing*) at the start and hold optional materials back. Once the assistant returns a working draft and a concrete borrowing question, send just the relevant pages — or reply `不借` (*skip*). Always provide required sources, facts, and hard constraints from the beginning.
 
 **Local layout & public/private split (reference notes)**:
-- Keep `SKILL.md`, `下卷/寻招.md`, and `下卷/兵器架.md` in their original relative positions for local agents; web chat users paste the all-in-one [complete guide](小笨笨的九阴真经-V4.2.7.2-合本.md).
+- Keep `SKILL.md`, `下卷/寻招.md`, and `下卷/兵器架.md` in their original relative positions for local agents; web chat users paste the all-in-one [complete guide](小笨笨的九阴真经-V4.2.8-合本.md).
 - Store private entries in `下卷/私藏/入口.md` (gitignored, never distributed publicly) and shareable collections in `下卷/藏书/入口.md` (remove the folder to restore empty slots). Always inspect packaged files before sharing so private paths, documents, or credentials stay out.
 - The skill organizes decisions and craft. File access, image generation, code execution, and browser testing depend on the host and its permissions. Screenshots alone cannot prove interaction feel. If you only want discussion or review, say so up front.
 
@@ -173,6 +173,7 @@ A quick timeline kept here for my own future reference — and for anyone curiou
 | **V4.2.6** | 2026-12-23 | Song-title Point & split-handoff edition: reframed Point affirmatively (“name the song, leave the lyrics to the writer”) without concrete pink-elephant examples; routed single-creator work as a clean blank-sheet handoff with independent rereading, while keeping signed cross-role contracts for multi-discipline engineering projects. |
 | **V4.2.7** | 2026-12-24 | Hands-off default edition: adopted Wardrobe 5.0.3’s zero-addition producer pass-through (allow passing the original request verbatim with zero added decisions when it already stands as the Point), write each fact once, omit empty constraint fields, and empower receiving specialists to create fully. |
 | **V4.2.7.2** | 2026-12-24 | Ethos upgrade: replaced the UI-skewed studio anecdote under *This Studio* with a medium-agnostic “vessel and empty space” core principle (zero name-dropping or pink elephants) aligned with shell-peeling, song-title Points, and blank-sheet authorship; kept the v4.2.7 guide intact for side-by-side testing. |
+| **V4.2.8** | 2026-12-24 | Lean de-cluttered edition: pruned redundant parables (*Three Basketball Bounces*, *Carpenter’s Door*), bureaucratic temporary-director rules, duplicated borrowing instructions, and repetitive negatives (~1,000 Chinese chars trimmed) while preserving the single-guide structure for clean controlled retesting. |
 
 [Full Changelog](CHANGELOG.md) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [V3.0 144-Window Double-Blind Evaluation](evals/JY3-E01_V3.0_Double_Blind_Report.md) · [MIT License](LICENSE)
 
