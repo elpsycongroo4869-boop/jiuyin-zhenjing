@@ -4,7 +4,7 @@
 
 **Pass on the reason. Leave the craft to the person holding the pen.**
 
-[Copy the complete guide](小笨笨的九阴真经-V4.2.8-合本.md) · [Download v4.2.8](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.2.8.zip) · [简体中文](README.md)
+[Copy the complete guide](小笨笨的九阴真经-V4.3-合本.md) · [Download v4.3.0](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.0.zip) · [简体中文](README.md)
 
 </div>
 
@@ -55,8 +55,8 @@ Pinning down every hex code and panel width can hold the model to a checklist, y
 
 The skill and its reference files are in Chinese. With a multilingual assistant, ask for the brief and the finished work in your preferred language.
 
-- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.2.8-合本.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
-- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.2.8.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
+- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.3-合本.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
+- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.0.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
 
 ### Try it on a real task
 
@@ -118,15 +118,12 @@ The skill calls this **脱壳 (*shedding the shell*)**. Keep the Hebei exam prob
 
 | Who owns the decision | What that means for this tool |
 | --- | --- |
-| Producer | Name the song, not the lyrics: state one concrete core Point in a short sentence — or pass the original wording through verbatim with zero added decisions when it already stands as the title — and let specialists create freely. |
-| Writer, product, and interaction leads | For narrative work, the writer/narrative designer owns characters, scenes, and plot; for software, product defines what can be shown and interaction governs switching, undo, and resuming work. |
-| Art, typography, and color directors | Set the visual direction. Keep text and math formulas aligned and readable; ensure moving points and auxiliary lines stand out cleanly from the curve. |
-| Interface director | Compose the entire screen as one hand. Decide how the graph, prompt, scratch space, private notes, and tools share room — and what stays put on projection. |
-| Engineering and independent review | Separate personal notes from classroom board state. Test with a real problem containing private reminders by actually toggling presentation mode. |
+| Producer | Name the song, not the lyrics: lock one concrete core focus, preserve user requirements, and leave every craft decision to its specialist. |
+| Planning (Copywriter / Feature Planner) | Copywriter authors and locks final stories, prose, or UI copy (unchanged downstream); Feature Planner defines real workflows, visibility, and state transitions. |
+| Visual & Performance teams | Visual team (Concept Art, Scene, Wardrobe, Lighting, on-demand VFX & Cinematography) shapes the picture; Performance team (Emotion Director, Character) anchors inner motivation and visual continuity. |
+| Software & Engineering (UI / Developer) | UI owns the entire screen layout, typography, color, and all interaction flows together; Developer ships real code, data safety, and error recovery. |
 
-**One owner per decision.** When something meaningful falls between roles, the producer can seat a temporary role at kickoff and seated specialists own adding or dropping it thereafter, while the producer checks only alignment with the Point. Work that a single creator can finish straight from a blank sheet receives only the Point and original constraints so they can draft freely and reread before finalizing; cross-role or design-to-implementation projects have seated specialists sign off concrete contracts for downstream builders — never a fake meeting transcript.
-
-**Six acts**: Intake → Shedding assumptions → Setting direction → Specialist work → Single-hand composition → Producer sign-off & handoff
+**Four lean acts**: Intake → Shedding assumptions → Setting core direction → Production (single-specialist tasks deliver directly in the same window; cross-role or design-to-build projects hand off a signed build brief)
 
 ### Volume II · Make a first attempt before opening the library
 
@@ -139,7 +136,7 @@ Looking up frosted-glass treatments might yield a better surface — or reveal t
 To keep optional references out of the first draft, say `分次借阅` (*staged borrowing*) at the start and hold optional materials back. Once the assistant returns a working draft and a concrete borrowing question, send just the relevant pages — or reply `不借` (*skip*). Always provide required sources, facts, and hard constraints from the beginning.
 
 **Local layout & public/private split (reference notes)**:
-- Keep `SKILL.md`, `下卷/寻招.md`, and `下卷/兵器架.md` in their original relative positions for local agents; web chat users paste the all-in-one [complete guide](小笨笨的九阴真经-V4.2.8-合本.md).
+- Keep `SKILL.md`, `下卷/寻招.md`, and `下卷/兵器架.md` in their original relative positions for local agents; web chat users paste the all-in-one [complete guide](小笨笨的九阴真经-V4.3-合本.md).
 - Store private entries in `下卷/私藏/入口.md` (gitignored, never distributed publicly) and shareable collections in `下卷/藏书/入口.md` (remove the folder to restore empty slots). Always inspect packaged files before sharing so private paths, documents, or credentials stay out.
 - The skill organizes decisions and craft. File access, image generation, code execution, and browser testing depend on the host and its permissions. Screenshots alone cannot prove interaction feel. If you only want discussion or review, say so up front.
 
@@ -174,6 +171,7 @@ A quick timeline kept here for my own future reference — and for anyone curiou
 | **V4.2.7** | 2026-12-24 | Hands-off default edition: adopted Wardrobe 5.0.3’s zero-addition producer pass-through (allow passing the original request verbatim with zero added decisions when it already stands as the Point), write each fact once, omit empty constraint fields, and empower receiving specialists to create fully. |
 | **V4.2.7.2** | 2026-12-24 | Ethos upgrade: replaced the UI-skewed studio anecdote under *This Studio* with a medium-agnostic “vessel and empty space” core principle (zero name-dropping or pink elephants) aligned with shell-peeling, song-title Points, and blank-sheet authorship; kept the v4.2.7 guide intact for side-by-side testing. |
 | **V4.2.8** | 2026-12-24 | Lean de-cluttered edition: pruned redundant parables (*Three Basketball Bounces*, *Carpenter’s Door*), bureaucratic temporary-director rules, duplicated borrowing instructions, and repetitive negatives (~1,000 Chinese chars trimmed) while preserving the single-guide structure for clean controlled retesting. |
+| **V4.3** | 2026-12-24 | Flat specialist overhaul: distilled Volume I to ~1,700 Chinese chars matching Wardrobe 5.0.3’s weight class; removed all middle-management “lead” titles and the bloated Act V, reorganized into four clean flat teams (Planning, Visual, Performance, Software & Engineering), delivering single-specialist work in-window and signed build briefs for cross-role projects. |
 
 [Full Changelog](CHANGELOG.md) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [V3.0 144-Window Double-Blind Evaluation](evals/JY3-E01_V3.0_Double_Blind_Report.md) · [MIT License](LICENSE)
 
