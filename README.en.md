@@ -4,7 +4,7 @@
 
 **Pass on the reason. Leave the craft to the person holding the pen.**
 
-[Copy the complete guide](小笨笨的九阴真经-V4.3.1.md) · [Download v4.3.1](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.1.zip) · [简体中文](README.md)
+[Copy the complete guide](小笨笨的九阴真经-V4.3.2.md) · [Download v4.3.2](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.2.zip) · [简体中文](README.md)
 
 </div>
 
@@ -55,8 +55,8 @@ Pinning down every hex code and panel width can hold the model to a checklist, y
 
 The skill and its reference files are in Chinese. With a multilingual assistant, ask for the brief and the finished work in your preferred language.
 
-- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.3.1.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
-- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.1.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
+- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.3.2.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
+- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.2.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
 
 ### Try it on a real task
 
@@ -117,14 +117,14 @@ The skill calls this **脱壳 (*shedding the shell*)**. Keep the Hebei exam prob
 | Who owns the decision | What that means for this tool |
 | --- | --- |
 | Producer | Name the song, not the lyrics: lock one concrete core focus, preserve user requirements, and leave every craft decision to its specialist. |
-| Planning (Copywriter / Feature Planner) | Copywriter authors and locks final stories, prose, or UI copy (unchanged downstream); Feature Planner defines real workflows, visibility, and state transitions. |
+| Planning (Copywriter / Feature Planner) | Copywriter first establishes story background and character causes, then authors and locks final stories, prose, or UI copy (unchanged downstream); Feature Planner defines real workflows, visibility, and state transitions. |
 | Visual & Performance teams | Visual team (Concept Art, Scene, Wardrobe, Lighting, on-demand VFX & Cinematography) shapes the picture; Performance team (Emotion Director, Character) anchors inner motivation and visual continuity. |
 | Software & Engineering (UI / Developer) | UI owns the entire screen layout, typography, color, and all interaction flows together; Developer ships real code, data safety, and error recovery. |
 
 **Four lean acts**: Intake → Shedding assumptions → Setting core direction → Production (single-specialist tasks deliver directly in the same window; cross-role or design-to-build projects hand off a signed build brief)
 
 **Single-file notes**:
-- Starting from V4.3.1, the Lower Volume, Tool Rack, and “first-stroke-then-borrow” detour are removed. Local agents only need the single `SKILL.md` file; web chat users paste the matching standalone [小笨笨的九阴真经-V4.3.1.md](小笨笨的九阴真经-V4.3.1.md).
+- Starting from V4.3.1, the Lower Volume, Tool Rack, and “first-stroke-then-borrow” detour are removed. Local agents only need the single `SKILL.md` file; web chat users paste the matching standalone [小笨笨的九阴真经-V4.3.2.md](小笨笨的九阴真经-V4.3.2.md).
 - The skill organizes decisions and craft. File access, image generation, code execution, and browser testing depend on the host and its permissions. Screenshots alone cannot prove interaction feel. If you only want discussion or review, say so up front.
 
 ## Try a different medium
@@ -160,6 +160,7 @@ A quick timeline kept here for my own future reference — and for anyone curiou
 | **V4.2.8** | 2026-12-24 | Lean de-cluttered edition: pruned redundant parables (*Three Basketball Bounces*, *Carpenter’s Door*), bureaucratic temporary-director rules, duplicated borrowing instructions, and repetitive negatives (~1,000 Chinese chars trimmed) while preserving the single-guide structure for clean controlled retesting. |
 | **V4.3** | 2026-12-24 | Flat specialist overhaul: distilled Volume I to ~1,700 Chinese chars matching Wardrobe 5.0.3’s weight class; removed all middle-management “lead” titles and the bloated Act V, reorganized into four clean flat teams (Planning, Visual, Performance, Software & Engineering), delivering single-specialist work in-window and signed build briefs for cross-role projects. |
 | **V4.3.1** | 2026-12-24 | Pure single-file edition: removed the Lower Volume, Tool Rack, and first-draft borrowing detour so Act IV jumps straight into “each role owns its lane” across the four flat teams; zero external file dependencies for both local agents and web chat. |
+| **V4.3.2** | 2026-12-24 | Focused cause refinement: placed story background and character causes explicitly at the front of the Copywriter role while keeping all other roles unchanged. |
 
 [Full Changelog](CHANGELOG.md) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [V3.0 144-Window Double-Blind Evaluation](evals/JY3-E01_V3.0_Double_Blind_Report.md) · [MIT License](LICENSE)
 
