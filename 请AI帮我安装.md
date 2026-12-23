@@ -1,43 +1,38 @@
-# 请 AI 帮我安装《小笨笨的九阴真经》V4.3
+# 请 AI 帮我安装《小笨笨的九阴真经》V4.3.1
 
 > 你不用懂电脑操作，也不用自己折腾文件夹。把这个压缩包（或解压后的整个文件夹）丢给你正在用的 AI，然后发下面这句话就行：
 >
-> **「我不太懂电脑操作，请你看看这个文件夹里的《请AI帮我安装.md》，帮我把《小笨笨的九阴真经》V4.3 装好！」**
+> **「我不太懂电脑操作，请你看看这个文件夹里的《请AI帮我安装.md》，帮我把《小笨笨的九阴真经》V4.3.1 装好！」**
 
 ---
 
 ## 给 AI 的安装说明
 
-用户希望把本文件夹里的《小笨笨的九阴真经（`xiaobunben-jiuyin-zhenjing`）V4.3 开源版》安装到他当前使用的 AI 环境中。请先识别用户正在使用的平台，再按对应方式完成：
+用户希望把本文件夹里的《小笨笨的九阴真经（`xiaobunben-jiuyin-zhenjing`）V4.3.1 开源版》安装到他当前使用的 AI 环境中。V4.3.1 为纯净单文件版本，请先识别用户正在使用的平台，再按对应方式完成：
 
-### 1. 需要安装的必要文件（保留相对路径）
+### 1. 需要安装的唯一核心文件
 
-请将以下文件和目录**完整复制**到同一个技能目录中（不要打散、不要改名，确保 `SKILL.md` 中的相对链接 `下卷/寻招.md` 与 `下卷/兵器架.md` 有效）：
+请将以下文件复制到目标技能目录中即可：
 
-- `SKILL.md`（上卷 · 制作人制常驻心法，起稿先读上卷）
-- `下卷/寻招.md`（下卷 · 寻招，主创有了第一笔、确需借阅时才打开）
-- `下卷/兵器架.md`（下卷 · 兵器架，含 4 个开放卡槽，卡槽留空为正常状态）
+- `SKILL.md`（完整制作人制扁平专岗心法，单文件零外部依赖）
 
 > 可选文件说明：
-> - `小笨笨的九阴真经-V4.3-合本.md` 是给网页版 AI 一键复制使用的单文件上下卷合本，本地 Agent 技能目录无需重复放一份（以免整本预载）；
-> - `README.md`、`README.en.md`、`CHANGELOG.md`、`LICENSE` 不需要放进技能目录；
-> - 如用户日后有自己的私有工具清单，可引导他建在同一目录下的 `私藏/入口.md`（不随公开分享分发）。
+> - `小笨笨的九阴真经-V4.3.1.md` 是给网页版 AI 一键复制使用的纯文本版，本地 Agent 技能目录只需放 `SKILL.md`；
+> - `README.md`、`README.en.md`、`CHANGELOG.md`、`LICENSE` 不需要放进技能目录。
 
 ### 2. 各常见平台安装位置
 
-- **Google Antigravity / Gemini CLI**：`~/.gemini/config/skills/xiaobunben-jiuyin-zhenjing/`（Windows 为 `%USERPROFILE%\.gemini\config\skills\xiaobunben-jiuyin-zhenjing\`）
-- **Claude Code**：`~/.claude/skills/xiaobunben-jiuyin-zhenjing/`
-- **Codex**：`~/.codex/skills/xiaobunben-jiuyin-zhenjing/`（或当前平台指定的 Skills 目录）
-- **Cursor / 其他支持 Agent Skills 的工具**：放入该工具对应的 Skills 目录下的 `xiaobunben-jiuyin-zhenjing/` 子目录。
+- **Google Antigravity / Gemini CLI**：`~/.gemini/config/skills/xiaobunben-jiuyin-zhenjing/SKILL.md`（Windows 为 `%USERPROFILE%\.gemini\config\skills\xiaobunben-jiuyin-zhenjing\SKILL.md`）
+- **Claude Code**：`~/.claude/skills/xiaobunben-jiuyin-zhenjing/SKILL.md`
+- **Codex**：`~/.codex/skills/xiaobunben-jiuyin-zhenjing/SKILL.md`（或当前平台指定的 Skills 目录）
+- **Cursor / 其他支持 Agent Skills 的工具**：放入该工具对应的 Skills 目录下的 `xiaobunben-jiuyin-zhenjing/SKILL.md`。
 - **网页版 ChatGPT / Claude / Gemini（无法写本地文件）**：
-  - 直接请用户打开本包里的 **`小笨笨的九阴真经-V4.3-合本.md`**，完整复制到自定义 GPT / Project 指令或新对话开头即可开箱即用；
-  - 若平台支持知识库文件上传，也可将 `SKILL.md` 作为主指令，把 `下卷/寻招.md`、`下卷/兵器架.md` 上传为项目文件。
+  - 直接请用户打开本包里的 **`小笨笨的九阴真经-V4.3.1.md`**，完整复制到自定义 GPT / Project 指令或新对话开头即可开箱即用。
 
 ### 3. 安装后必做核对
 
-1. 确认目标技能目录内同时存在：`SKILL.md`、`下卷/寻招.md`、`下卷/兵器架.md`。
+1. 确认目标技能目录内存在 `SKILL.md`。
 2. 用简短大白话告诉用户**已经装好了、怎么用**：
    - 平时简单问答和小改动照常聊，不打扰节奏；
-   - 做重要产品、界面设计、高审美生图、叙事创作或复杂工程时，说一句「**小笨笨的九阴真经**」或「**九阴真经**」就会启动制作人制流程，先帮你策划出一份换个窗口也能直接照做的【九阴真经·施工任务单】，你看过回传后它就会一路做到交付。
-   - 以后如果想往《兵器架》里挂自己的参考库、设计规范或本地工具，随时打开 `下卷/兵器架.md`（或建 `私藏/入口.md`）填进去就行，不填也完全不影响使用。
-3. **不要**私自修改或删除用户原有的其他无关技能；若检测到旧版《九阴真经》（如 `xiaoling-yinguo` 或旧试本目录），先询问用户是否归档或替换后再处理。
+   - 做重要创作、故事叙事、产品界面、画面表演或复杂工程时，说一句「**小笨笨的九阴真经**」或「**九阴真经**」就会启动制作人制流程（单专岗作品在本窗直接交付成品，跨专岗或需施工的复杂项目产出【九阴真经·施工任务单】供整段回传施工）。
+3. **不要**私自修改或删除用户原有的其他无关技能；若检测到旧版《九阴真经》，先询问用户是否归档或替换后再处理。
