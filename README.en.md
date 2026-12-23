@@ -4,7 +4,7 @@
 
 **Pass on the reason. Leave the craft to the person holding the pen.**
 
-[Copy the complete guide](小笨笨的九阴真经-V4.3.6.md) · [Download v4.3.6](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.6.zip) · [简体中文](README.md)
+[Copy the complete guide](小笨笨的九阴真经-V4.3.7.md) · [Download v4.3.7](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.7.zip) · [简体中文](README.md)
 
 </div>
 
@@ -55,8 +55,8 @@ Pinning down every hex code and panel width can hold the model to a checklist, y
 
 The skill and its reference files are in Chinese. With a multilingual assistant, ask for the brief and the finished work in your preferred language.
 
-- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.3.6.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
-- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.6.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
+- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.3.7.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
+- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.7.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
 
 ### Try it on a real task
 
@@ -124,7 +124,7 @@ The skill calls this **脱壳 (*shedding the shell*)**. Keep the Hebei exam prob
 **Four lean acts**: Intake → Shedding assumptions → Setting core direction → Production (single-specialist tasks deliver directly in the same window; cross-role or design-to-build projects hand off a signed build brief)
 
 **Single-file notes**:
-- Starting from V4.3.1, the Lower Volume, Tool Rack, and “first-stroke-then-borrow” detour are removed. Local agents only need the single `SKILL.md` file; web chat users paste the matching standalone [小笨笨的九阴真经-V4.3.6.md](小笨笨的九阴真经-V4.3.6.md).
+- Starting from V4.3.1, the Lower Volume, Tool Rack, and “first-stroke-then-borrow” detour are removed. Local agents only need the single `SKILL.md` file; web chat users paste the matching standalone [小笨笨的九阴真经-V4.3.7.md](小笨笨的九阴真经-V4.3.7.md).
 - The skill organizes decisions and craft. File access, image generation, code execution, and browser testing depend on the host and its permissions. Screenshots alone cannot prove interaction feel. If you only want discussion or review, say so up front.
 
 ## Try a different medium
@@ -165,6 +165,7 @@ A quick timeline kept here for my own future reference — and for anyone curiou
 | **V4.3.4** | 2026-12-24 | Brought V3.2’s *Measured Tightness & Release* (张弛有度) principle into Engineering Cautions: lock facts, handoff criteria, and outcome baselines; set shared relationships with coordination headroom for coupled elements; leave implementation craft to the expert and cut any proposed instruction whose removal opens equally strong solutions. |
 | **V4.3.5** | 2026-12-24 | Adaptive Living Cause, Cleanroom & Appreciative Reread (inspired by Magic Mailbox’s runtime core): Act III Producer now sets both the Song-Title Point and a fresh 2–3 sentence Living Cause card tailored to the exact commission without dictating craft details; Act IV enforces a medium cleanroom so unused roles stay invisible; Delivery adds a 3-question Appreciative Reread to catch generic boilerplate while allowing strong drafts to stand untouched. |
 | **V4.3.6** | 2026-12-24 | Restored Hard Shell-Stripping Split + dedicated Style Director: Act II restores split handoff (poison-free Pure Visual Brief + Full Original Facts, using isolated context when supported) so visuals lock direction before business labels re-enter; added Style Director at the head of Visual Team strictly scoped to overall style direction and aesthetic tone (zero concrete color/material/art execution); static UI/image briefs now stay purely visual without backend logic or negative-word pink elephants. |
+| **V4.3.7** | 2026-12-24 | Contamination-Free Subagent Cleanroom Loop: folded overall style back into UI (removing the abstract-only Style Director proven to emit hollow labels); established the 3-stage loop (Producer peels & splits materials → blank subagents create cleanly by contamination risk: priority isolation for UI/Illustration/Wardrobe, on-demand for Scene/Lighting/Camera/Copywriter, full context kept for Producer/Systems/Character/Engineering/Re-entry → Re-entry plugs real content in while preserving the clean visual design untouched), and kept shell tags out of opening image-generation instructions. |
 
 [Full Changelog](CHANGELOG.md) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [V3.0 144-Window Double-Blind Evaluation](evals/JY3-E01_V3.0_Double_Blind_Report.md) · [MIT License](LICENSE)
 
