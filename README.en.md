@@ -91,6 +91,10 @@ Here is the real **Hebei middle-school math lesson-prep interface** generated wi
 
 <sub>A **first draft** straight from JiuYin ZhenJing 4.0: a warm dotted-paper canvas centered on the parabola and stylus work, a subtle slider to drag moving point *P*, a one-click Presentation Mode button at top right, and dashed “Private Note · Auto-hidden on projection” callouts tucked neatly beneath each step.</sub>
 
+What surprised me most was a feature **I had never asked for**: on its own, the AI built a **fading highlighter trail** — whenever the teacher drags across the canvas with a mouse or stylus, a soft glowing stroke lingers briefly before fading out, making it far easier for students in the back to follow than a plain cursor.
+
+That moment sums up why I built *Xiaobunben’s JiuYin ZhenJing*. A master builder might think of every tiny detail alone, yet most of us can’t — and still, we keep micromanaging every step of the AI’s work. **It’s like planting a limiting needle inside the model’s mind**: it clearly has far more strength than it shows, yet never gets to use it. All this skill tries to do is pull that needle out.
+
 <details>
 <summary>Archive comparison: earlier conventional draft and an earlier interface study</summary>
 
