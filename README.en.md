@@ -4,7 +4,7 @@
 
 **Pass on the reason. Leave the craft to the person holding the pen.**
 
-[Copy the complete guide](小笨笨的九阴真经-V4.3.3.md) · [Download v4.3.3](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.3.zip) · [简体中文](README.md)
+[Copy the complete guide](小笨笨的九阴真经-V4.3.4.md) · [Download v4.3.4](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.4.zip) · [简体中文](README.md)
 
 </div>
 
@@ -55,8 +55,8 @@ Pinning down every hex code and panel width can hold the model to a checklist, y
 
 The skill and its reference files are in Chinese. With a multilingual assistant, ask for the brief and the finished work in your preferred language.
 
-- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.3.3.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
-- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.3.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
+- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.3.4.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
+- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.3.4.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
 
 ### Try it on a real task
 
@@ -124,7 +124,7 @@ The skill calls this **脱壳 (*shedding the shell*)**. Keep the Hebei exam prob
 **Four lean acts**: Intake → Shedding assumptions → Setting core direction → Production (single-specialist tasks deliver directly in the same window; cross-role or design-to-build projects hand off a signed build brief)
 
 **Single-file notes**:
-- Starting from V4.3.1, the Lower Volume, Tool Rack, and “first-stroke-then-borrow” detour are removed. Local agents only need the single `SKILL.md` file; web chat users paste the matching standalone [小笨笨的九阴真经-V4.3.3.md](小笨笨的九阴真经-V4.3.3.md).
+- Starting from V4.3.1, the Lower Volume, Tool Rack, and “first-stroke-then-borrow” detour are removed. Local agents only need the single `SKILL.md` file; web chat users paste the matching standalone [小笨笨的九阴真经-V4.3.4.md](小笨笨的九阴真经-V4.3.4.md).
 - The skill organizes decisions and craft. File access, image generation, code execution, and browser testing depend on the host and its permissions. Screenshots alone cannot prove interaction feel. If you only want discussion or review, say so up front.
 
 ## Try a different medium
@@ -162,6 +162,7 @@ A quick timeline kept here for my own future reference — and for anyone curiou
 | **V4.3.1** | 2026-12-24 | Pure single-file edition: removed the Lower Volume, Tool Rack, and first-draft borrowing detour so Act IV jumps straight into “each role owns its lane” across the four flat teams; zero external file dependencies for both local agents and web chat. |
 | **V4.3.2** | 2026-12-24 | Focused cause refinement: placed story background and character causes explicitly at the front of the Copywriter role while keeping all other roles unchanged. |
 | **V4.3.3** | 2026-12-24 | Dual-cause planning & engineering cautions restored: upgraded Feature Planner to Systems Planner (why it exists, target users, core purpose) and replaced the generic Developer bullet with V3.2’s proven Engineering Cautions (4D stress checks: day-100 clutter, mis-taps, zero/100x scale, disconnects/retries; anti-over-engineering; permission restraint). |
+| **V4.3.4** | 2026-12-24 | Brought V3.2’s *Measured Tightness & Release* (张弛有度) principle into Engineering Cautions: lock facts, handoff criteria, and outcome baselines; set shared relationships with coordination headroom for coupled elements; leave implementation craft to the expert and cut any proposed instruction whose removal opens equally strong solutions. |
 
 [Full Changelog](CHANGELOG.md) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [V3.0 144-Window Double-Blind Evaluation](evals/JY3-E01_V3.0_Double_Blind_Report.md) · [MIT License](LICENSE)
 
