@@ -8,7 +8,9 @@
 
 </div>
 
-An AI skill for designing products, building software, and telling stories. Describe what you want in plain language. The AI asks about decisions that matter, works out a design, and gives you **a brief you can take to a fresh conversation**. Review it, then paste the whole thing back to start the work.
+Spend enough time working with AI and you hit two stubborn problems. First, models have **strong default tendencies** — even when you ask for “something random,” they still drift back to the same familiar template. Second, certain everyday words in your product lock together and drag the model down: once “Hebei,” “middle-school,” “math,” and “education software” appear together, no amount of begging for “premium, Apple-style, cleaner UI” easily pulls it free.
+
+At the root, this is **the gap between prescribing a result and passing down a reason**. Longer, stricter **ordinary prompts mostly just set a minimum bar** — they raise the floor, while quietly sealing the ceiling shut. This skill doesn’t pile on tighter rules. It clears away those interfering labels first, then hands the model living stakes and reasons that genuinely change decisions — **giving the AI a real creative soul** so the work can grow toward what you truly want, and often even further than you pictured.
 
 ## The idea in ten seconds
 
@@ -27,7 +29,7 @@ His **loneliness** is the effect I wanted. The children who left and the habit h
 
 ## Why I built this
 
-I was working on a little project called Xiaobunben’s Mailbox. I wanted to get a handwritten letter that felt like a glimpse into someone’s day.
+Earlier, I made a little project called Xiaobunben’s Mailbox. I wanted to get a handwritten letter that felt like a glimpse into someone’s day.
 
 I loved the occasional doodle in the margin. Hoping to keep that surprise alive, I started specifying how many ink colors to use and where to draw a heart. Soon every letter came in three colors. Long before I got to the bottom of the page, I knew there’d be a heart waiting for me.
 
@@ -37,77 +39,109 @@ Once, writing about something that had made her angry, she scribbled a furious l
 
 That scribble was my favorite part of the whole letter. **It had never occurred to me to ask for it.**
 
-I ran into the same problem making software. Ask for a more polished interface and I’d get a shadow. Specify the size of every panel and I could already picture the next draft. I wanted to protect the things I cared about and still leave room for a good idea I hadn’t thought of.
+![A real letter from Xiaobunben's Mailbox: beside an angry line in red ink, a furious scribbled knot in the margin](assets/mailbox_letter.jpg)
 
-## Try it on a real task
+<sub>That tangled scribble beside the angry line in red ink was never in any rulebook — yet it became the most alive part of the entire letter.</sub>
+
+Later, while building software, I ran into the exact same wall — **the model’s default tendencies, tangled up with word-level baggage**.
+
+When I was building a **Hebei middle-school math education app**, the moment “Hebei,” “middle-school,” “math,” and “education app” sat side by side, no matter how hard I pushed for “refined, Apple-level, cleaner design,” roughly eight times out of ten the AI still handed back **green, gradients, and a tree in the background**. Inside its autopilot instincts, that’s simply what those bundled words mean.
+
+Pinning down every hex code and panel width can hold the model to a checklist, yet that only **sets a standard and raises the floor** — I could already picture the next draft with my eyes closed. I wanted a way to clear away those interfering shells first, then pass down a living **creative soul** and real situation — protecting what matters while opening up the **ceiling** for work better than anything I could have scripted up front.
+
+## From plain words to a real build: walking through the Hebei math lesson-prep tool
+
+### How to get started
 
 The skill and its reference files are in Chinese. With a multilingual assistant, ask for the brief and the finished work in your preferred language.
 
-**In a chat app**, copy the [complete guide](小笨笨的九阴真经-V4.1-合本.md) into a fresh conversation and add your request at the end. If you send the guide on its own, the assistant will ask what you’d like to make.
+- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.1-合本.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
+- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/download/v4.1.0/jiuyin-zhenjing-v4.1.0.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
 
-**With a local coding assistant**, [download the ZIP](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/download/v4.1.0/jiuyin-zhenjing-v4.1.0.zip) and extract it. Give an assistant with local file access the folder and ask it to follow [the installation guide](请AI帮我安装.md). You can then call the skill by name.
+### Try it on a real task
 
-You don’t need to write a backstory. Start with something like this.
+You don’t need to know how to write a “reason” up front. Continuing with that same math app, a few plain sentences are enough to begin:
 
 ```text
-Use 小笨笨的九阴真经 to design a lesson prep tool for me.
-I teach middle school math. I usually work through problems on a tablet
-with a stylus. Sometimes I put the screen up in front of the class.
+Use 小笨笨的九阴真经 to design a lesson-prep tool for a middle-school math teacher in Hebei.
+I usually work through problems on a tablet with a stylus, and sometimes project the screen in class.
 I want something I'd enjoy using every day. Give me the full brief in English first.
 ```
 
-**Listen for a question that changes the design.** “When you switch to the classroom screen, what do you still need that your students shouldn’t see?” Maybe that’s when you remember the second solution you wrote down last night. You want the class to discover it for themselves.
+**Step 1: Listen for a question that changes the design.** Before drawing a single screen, the assistant looks for the decision that actually bends the whole product:
 
-**Review the brief.** Look for a decision specific enough to build.
+> “When you switch to the classroom screen, what do you still need for yourself that your students shouldn’t see?”
 
-> Keep the current problem on screen. Hide private notes and unrevealed solutions when class mode opens. Start with a clean layer for board work. On exit, take the teacher back to the exact place they left off.
+That might be the moment you realize the second solution and pacing reminders you wrote last night should stay hidden when the projector turns on, so students can discover the step themselves.
 
-Ask for revisions if needed. Once you’re happy with the result, copy everything from `【九阴真经·施工任务单·开始】` through `【九阴真经·施工任务单·结束】`, including both markers. Send it with the required files to an assistant capable of doing the work. You can stay in the same chat or switch models. A reply like “go ahead” alone won’t start the build.
+**Step 2: Review the build brief, then copy and paste the whole block.** Once planning finishes, the AI outputs a standalone block from `【九阴真经·施工任务单·开始】` through `【九阴真经·施工任务单·结束】` — we call this the **build brief (施工单)**. A useful decision reads like something a builder can act on immediately:
 
-**Try the moment you cared about.** Write down that second solution, switch to class mode, and check what the students can see. Switch back. Can you pick up the pen where you left off?
+> Keep the current problem on screen. Hide private strokes, teacher-only notes, and unrevealed solutions when presentation mode opens, leaving a clean board for the class. On exit, return the teacher to the exact spot they left off.
+
+Ask for revisions if anything is off; it will issue an updated brief. **Once you’re happy with it, copy and paste the entire build brief** (including both markers, along with any required files) to an assistant capable of doing the work — either back into the same chat or into a fresh window or another model. **Don’t just reply “go ahead” or “execute.”** A short go-ahead alone won’t start the build.
+
+> **Why copy and paste the entire build brief instead of just saying “execute”?**  
+> I learned this the hard way while generating images with AI: if you only reply “execute” or “continue,” the model tends to cut corners — it has to re-read and reconstruct the whole earlier discussion while also trying to produce the output. When you send the finalized build brief directly, the model only has to focus on executing that clean blueprint, and whether you’re generating images, designing UI, or writing code, the finished result turns out dramatically better.
+
+**Step 3: Try the moment you cared about.** Write down that second solution, toggle presentation mode, and check what students see. Exit and check whether you can pick up right where your pen stopped. That single check tells you more than a feature bullet ever will.
+
+Here is the real **Hebei middle-school math lesson-prep interface** generated with **JiuYin ZhenJing 4.0** — **and this is only the first draft**, already free of green gradients and background trees, with a level of polish ready for real use:
+
+![First-draft Hebei middle-school math lesson-prep UI produced with JiuYin ZhenJing 4.0: warm dotted paper canvas, draggable point P, Presentation Mode toggle, and private teacher reminders](assets/hebei_math_v4.png)
+
+<sub>A **first draft** straight from JiuYin ZhenJing 4.0: a warm dotted-paper canvas centered on the parabola and stylus work, a subtle slider to drag moving point *P*, a one-click Presentation Mode button at top right, and dashed “Private Note · Auto-hidden on projection” callouts tucked neatly beneath each step.</sub>
+
+<details>
+<summary>Archive comparison: earlier conventional draft and an earlier interface study</summary>
+
+| Earlier conventional layout (dense list & stacked toolbar) | Earlier shell-peeling study (circle geometry & dotted scratchpad) |
+| :---: | :---: |
+| [![A Chinese problem list with teaching tools along the bottom](assets/before_sideline.jpg)](assets/before_sideline.jpg) | [![A circle problem beside a dotted scratchpad](assets/after_jiuyin.jpg)](assets/after_jiuyin.jpg) |
+
+The language, problem type, and content density differ between these two images; kept here as early iteration records. Open either image to inspect how space was allocated.
+
+</details>
 
 ## How the two volumes work
 
 ### Volume I · Give each decision an owner
 
-[Volume I](SKILL.md) organizes a complex request like a small creative studio. A single model can take the roles in sequence. Bring in only the skills the job needs.
+[Volume I](SKILL.md) runs a complex request like a small creative studio. Bring in only the craft the job actually needs; a single model can play these roles in sequence.
 
-“Lesson prep software” might suggest a question bank, class lists, grades, and a row of menus. Our teacher may spend most of the afternoon drawing and redrawing a single line on a diagram.
+Take that same math teacher. Hearing “math education app,” an AI instinctively reaches for question banks, class rosters, green gradients, and a strip of toolbars. Yet what she spends most of her afternoon doing may be dragging a single moving point or redrawing one auxiliary line.
 
-The skill calls this step **脱壳**, or *shedding the shell*. Keep the curriculum, the math, the device, and any layout the teacher actually asked for. Reconsider assumptions like “comparing two things means each gets half the screen.” For geometry, the diagram itself may be the scratchpad. Ten lines of algebra call for a different use of space.
+The skill calls this **脱壳 (*shedding the shell*)**. Keep the Hebei exam problems, the mathematics, the tablet, and anything the teacher explicitly asked for. Set aside autopilot guesses like “education apps must be green with a tree” or “comparing two things means splitting the screen 50/50.” For geometry, the diagram itself may be the scratchpad; for quadratic-function area problems, she needs clean coordinates alongside private notes that vanish on projection.
 
 | Who owns the decision | What that means for this tool |
 | --- | --- |
 | Producer | Identify the moment that matters most. Set priorities when two goals conflict. |
 | Product and interaction leads | One defines what can be shown to the class. The other decides how the teacher switches modes, undoes a change, and resumes work. |
-| Art director and specialists | Set the visual direction. Give one specialist responsibility for readable text and fractions, another for distinguishing new lines from the original diagram. |
-| Interface director | Compose the complete screen. Decide what gets space, what can move, and what stays put during a transition. |
-| Engineering and independent review | Keep personal notes separate from board work. Check the result with a problem that actually contains private notes. |
+| Art, typography, and color directors | Set the visual direction. Keep text and math formulas aligned and readable; ensure moving points and auxiliary lines stand out cleanly from the curve. |
+| Interface director | Compose the entire screen as one hand. Decide how the graph, prompt, scratch space, private notes, and tools share room — and what stays put on projection. |
+| Engineering and independent review | Separate personal notes from classroom board state. Test with a real problem containing private reminders by actually toggling presentation mode. |
 
-**One owner per decision.** The producer can appoint a temporary specialist for an overlooked detail or remove a role that gets in the way. The team hands over one coherent brief.
+**One owner per decision.** When something meaningful falls between roles, the producer can appoint a temporary specialist — or remove any role that gets in the way. The team hands over one coherent brief, never a fake meeting transcript.
 
-The six stages are intake, shedding assumptions, setting direction, specialist work, composition, and handoff.
+**Six acts**: Intake → Shedding assumptions → Setting direction → Specialist work → Single-hand composition → Producer sign-off & handoff
 
 ### Volume II · Make a first attempt before opening the library
 
-Say the designer wants the tools to float over the page so the teacher can still see where the handwriting is. A first attempt with a translucent panel reveals a problem. Dark pen strokes disappear into the icons. Now the designer has a good question to take to a reference library.
+Say the designer wants the tool tray to float over the canvas so the teacher can still spot handwriting underneath. A first attempt with a translucent tray reveals a real problem: dark strokes blur into the buttons. Only now does the designer have a sharp question worth taking to a reference library.
 
-Looking up frosted glass might suggest a better treatment. It might also reveal that moving the tools a little would solve the problem.
+Looking up frosted-glass treatments might yield a better surface — or reveal that nudging the tray aside solves it cleanly.
 
-[The borrowing guide](下卷/寻招.md) explains when to look and what to keep. [The tool rack](下卷/兵器架.md) has four customizable slots for design references, engineering notes, reading lists, or anything else you use. **Leave them all empty if you like.**
+[The borrowing guide](下卷/寻招.md) governs when to look and what to keep, anchored by one rule: **put down your own first stroke before opening any book.** [The tool rack](下卷/兵器架.md) provides four customizable slots for design notes, engineering guides, reading lists, or tools — **leaving all four empty works out of the box.** When nothing is registered, the AI carries on with its own craft without asking for folders, going online uninvited, or fabricating sources.
 
-To keep optional references out of the first draft, say `分次借阅` and hold those materials back. If the assistant asks to borrow something, it will show a sample and ask a specific question. Send just the relevant pages or reply `不借` to carry on without them. Provide required sources, facts, and constraints from the start.
+To keep optional references out of the first draft, say `分次借阅` (*staged borrowing*) at the start and hold optional materials back. Once the assistant returns a working draft and a concrete borrowing question, send just the relevant pages — or reply `不借` (*skip*). Always provide required sources, facts, and hard constraints from the beginning.
 
-<details>
-<summary>Local files, private resources, and platform limits</summary>
-
-- The local skill is named `xiaobunben-jiuyin-zhenjing`. Keep `SKILL.md`, `下卷/寻招.md`, and `下卷/兵器架.md` in their original relative locations. The combined file is for chat use.
-- Personal references can go in `下卷/私藏/入口.md`. Shareable collections can use `下卷/藏书/入口.md`. Inspect the files you package before sharing. Keep private paths, documents, and credentials out.
-- File access, image generation, code execution, and browser access depend on the host and its permissions. A screenshot alone can’t establish how the controls feel. If you only want discussion or review, say so.
-
-</details>
+**Local layout & public/private split (reference notes)**:
+- Keep `SKILL.md`, `下卷/寻招.md`, and `下卷/兵器架.md` in their original relative positions for local agents; web chat users paste the all-in-one [complete guide](小笨笨的九阴真经-V4.1-合本.md).
+- Store private entries in `下卷/私藏/入口.md` (gitignored, never distributed publicly) and shareable collections in `下卷/藏书/入口.md` (remove the folder to restore empty slots). Always inspect packaged files before sharing so private paths, documents, or credentials stay out.
+- The skill organizes decisions and craft. File access, image generation, code execution, and browser testing depend on the host and its permissions. Screenshots alone cannot prove interaction feel. If you only want discussion or review, say so up front.
 
 ## Try a different medium
+
+The same approach works beyond software and RPG characters — packaging, photography, music, or debugging:
 
 | Task | A detail worth giving the AI |
 | --- | --- |
@@ -118,18 +152,19 @@ To keep optional references out of the first draft, say `分次借阅` and hold 
 
 If the three bounces matter to you, insist on all three. Leave the rest of the score to the composer.
 
-<details>
-<summary>Two early interface studies</summary>
+## How the versions evolved
 
-| Problem list and teaching controls | Geometry and scratch space |
-| --- | --- |
-| [![A Chinese problem list with teaching tools along the bottom](assets/before_sideline.jpg)](assets/before_sideline.jpg) | [![A circle problem beside a dotted scratchpad](assets/after_jiuyin.jpg)](assets/after_jiuyin.jpg) |
+A quick timeline kept here for my own future reference — and for anyone curious about the detours that shaped v4.1:
 
-Open either image to inspect the layout. The language, problems, and content density differ. These are design studies, so they can’t establish how well v4.1 performs.
+| Version | Date | What actually changed |
+| --- | --- | --- |
+| **V1.5.x** | 2026-12-18 | Started as a single-file execution protocol with an adaptive intensity toggle; established early ideas of deep shell-peeling, prototype-first building, and surgical refinement. |
+| **V2.2 → V2.5** | 2026-12-19 | Settled on a five-part structure and core maxim (*give a reason when motivation is missing, a tactic when method is missing, and let go once conditions suffice*); ran a 50-window evaluation that exposed narrow-screen crowding and default color-prior drift. |
+| **V3.0** | 2026-12-20 | Split into a lightweight Upper Volume plus an on-demand Lower Volume of eight tactics; validated across 144 physically isolated windows with 36 double-blind judges (97.2% agreement, 100% counterfactual flips, zero metaphor leakage in the stripped edition). |
+| **V3.1 → V3.2** | 2026-12-20 – 12-22 | Merged the Upper Volume directly into `SKILL.md`, introduced an extensible empty tool rack, separated worked examples into an isolated subfolder, and added four-dimensional stress testing with anti-over-engineering guardrails. |
+| **V4.0 → V4.1** | 2026-12-23 | Rebuilt from the ground up into the six-act Producer System and open Lower Volume (first stroke before borrowing, 4 open slots, clean `私藏/` vs `藏书/` split), added the all-in-one web guide, and renamed the project *Xiaobunben’s JiuYin ZhenJing* (the Hebei math lesson-prep screenshot above is a first draft produced with v4.0). |
 
-</details>
-
-[Changelog](CHANGELOG.md) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [Historical v3.0 evaluation](evals/JY3-E01_V3.0_Double_Blind_Report.md) · [MIT license](LICENSE)
+[Full Changelog](CHANGELOG.md) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [V3.0 144-Window Double-Blind Evaluation](evals/JY3-E01_V3.0_Double_Blind_Report.md) · [MIT License](LICENSE)
 
 ---
 
