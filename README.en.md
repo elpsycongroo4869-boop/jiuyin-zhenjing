@@ -4,7 +4,7 @@
 
 **Pass on the reason. Leave the craft to the person holding the pen.**
 
-[Copy the complete guide](小笨笨的九阴真经-V4.1-合本.md) · [Download v4.1.0](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/download/v4.1.0/jiuyin-zhenjing-v4.1.0.zip) · [简体中文](README.md)
+[Copy the complete guide](小笨笨的九阴真经-V4.2.2-合本.md) · [Download v4.2.2](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/download/v4.2.2/jiuyin-zhenjing-v4.2.2.zip) · [简体中文](README.md)
 
 </div>
 
@@ -55,8 +55,8 @@ Pinning down every hex code and panel width can hold the model to a checklist, y
 
 The skill and its reference files are in Chinese. With a multilingual assistant, ask for the brief and the finished work in your preferred language.
 
-- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.1-合本.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
-- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/download/v4.1.0/jiuyin-zhenjing-v4.1.0.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
+- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.2.2-合本.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
+- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/download/v4.2.2/jiuyin-zhenjing-v4.2.2.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
 
 ### Try it on a real task
 
@@ -135,7 +135,7 @@ Looking up frosted-glass treatments might yield a better surface — or reveal t
 To keep optional references out of the first draft, say `分次借阅` (*staged borrowing*) at the start and hold optional materials back. Once the assistant returns a working draft and a concrete borrowing question, send just the relevant pages — or reply `不借` (*skip*). Always provide required sources, facts, and hard constraints from the beginning.
 
 **Local layout & public/private split (reference notes)**:
-- Keep `SKILL.md`, `下卷/寻招.md`, and `下卷/兵器架.md` in their original relative positions for local agents; web chat users paste the all-in-one [complete guide](小笨笨的九阴真经-V4.1-合本.md).
+- Keep `SKILL.md`, `下卷/寻招.md`, and `下卷/兵器架.md` in their original relative positions for local agents; web chat users paste the all-in-one [complete guide](小笨笨的九阴真经-V4.2.2-合本.md).
 - Store private entries in `下卷/私藏/入口.md` (gitignored, never distributed publicly) and shareable collections in `下卷/藏书/入口.md` (remove the folder to restore empty slots). Always inspect packaged files before sharing so private paths, documents, or credentials stay out.
 - The skill organizes decisions and craft. File access, image generation, code execution, and browser testing depend on the host and its permissions. Screenshots alone cannot prove interaction feel. If you only want discussion or review, say so up front.
 
@@ -163,6 +163,7 @@ A quick timeline kept here for my own future reference — and for anyone curiou
 | **V3.0** | 2026-12-20 | Split into a lightweight Upper Volume plus an on-demand Lower Volume of eight tactics; validated across 144 physically isolated windows with 36 double-blind judges (97.2% agreement, 100% counterfactual flips, zero metaphor leakage in the stripped edition). |
 | **V3.1 → V3.2** | 2026-12-20 – 12-22 | Merged the Upper Volume directly into `SKILL.md`, introduced an extensible empty tool rack, separated worked examples into an isolated subfolder, and added four-dimensional stress testing with anti-over-engineering guardrails. |
 | **V4.0 → V4.1** | 2026-12-23 | Rebuilt from the ground up into the six-act Producer System and open Lower Volume (first stroke before borrowing, 4 open slots, clean `私藏/` vs `藏书/` split), added the all-in-one web guide, and renamed the project *Xiaobunben’s JiuYin ZhenJing* (the Hebei math lesson-prep screenshot above is a first draft produced with v4.0). |
+| **V4.2.2** | 2026-12-23 | Lean distilled edition: ~40% lighter than v4.1 while preserving every core parable and concrete craft friction anchor; added single-window visual-first ordering, a non-software role bypass gate, and copy-paste-safe formatting free of list/table line-break noise. |
 
 [Full Changelog](CHANGELOG.md) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [V3.0 144-Window Double-Blind Evaluation](evals/JY3-E01_V3.0_Double_Blind_Report.md) · [MIT License](LICENSE)
 
