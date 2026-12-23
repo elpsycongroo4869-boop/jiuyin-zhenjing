@@ -4,7 +4,7 @@
 
 **Pass on the reason. Leave the craft to the person holding the pen.**
 
-[Copy the complete guide](小笨笨的九阴真经-V4.2.3-合本.md) · [Download v4.2.3](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.2.3.zip) · [简体中文](README.md)
+[Copy the complete guide](小笨笨的九阴真经-V4.2.5-合本.md) · [Download v4.2.5](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.2.5.zip) · [简体中文](README.md)
 
 </div>
 
@@ -55,8 +55,8 @@ Pinning down every hex code and panel width can hold the model to a checklist, y
 
 The skill and its reference files are in Chinese. With a multilingual assistant, ask for the brief and the finished work in your preferred language.
 
-- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.2.3-合本.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
-- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.2.3.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
+- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.2.5-合本.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
+- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.2.5.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
 
 ### Try it on a real task
 
@@ -118,13 +118,13 @@ The skill calls this **脱壳 (*shedding the shell*)**. Keep the Hebei exam prob
 
 | Who owns the decision | What that means for this tool |
 | --- | --- |
-| Producer | State one core Point in a short sentence; preserve the user’s requirements, and leave creative and technical decisions to their owners. |
-| Product and interaction leads | One defines what can be shown to the class. The other decides how the teacher switches modes, undoes a change, and resumes work. |
+| Producer | State one concrete core Point in a short sentence, preserve the user’s requirements, and seat the needed specialists — never deciding plot, scenes, features, visuals, or engineering on their behalf. |
+| Writer, product, and interaction leads | For narrative work, the writer/narrative designer owns characters, scenes, and plot; for software, product defines what can be shown and interaction governs switching, undo, and resuming work. |
 | Art, typography, and color directors | Set the visual direction. Keep text and math formulas aligned and readable; ensure moving points and auxiliary lines stand out cleanly from the curve. |
 | Interface director | Compose the entire screen as one hand. Decide how the graph, prompt, scratch space, private notes, and tools share room — and what stays put on projection. |
 | Engineering and independent review | Separate personal notes from classroom board state. Test with a real problem containing private reminders by actually toggling presentation mode. |
 
-**One owner per decision.** When something meaningful falls between roles, the relevant specialist can propose adding or removing a temporary role. The producer checks only whether it serves the Point. Handoff leaves creative decisions open for creators and locks only finished decisions for implementers. The team hands over one coherent brief, never a fake meeting transcript.
+**One owner per decision.** When something meaningful falls between roles, the producer can seat a temporary role at kickoff and seated specialists own adding or dropping it thereafter, while the producer checks only alignment with the Point. Seated specialists sign off their own sections in the brief and mark items open only when genuinely deferred — never a fake meeting transcript.
 
 **Six acts**: Intake → Shedding assumptions → Setting direction → Specialist work → Single-hand composition → Producer sign-off & handoff
 
@@ -139,7 +139,7 @@ Looking up frosted-glass treatments might yield a better surface — or reveal t
 To keep optional references out of the first draft, say `分次借阅` (*staged borrowing*) at the start and hold optional materials back. Once the assistant returns a working draft and a concrete borrowing question, send just the relevant pages — or reply `不借` (*skip*). Always provide required sources, facts, and hard constraints from the beginning.
 
 **Local layout & public/private split (reference notes)**:
-- Keep `SKILL.md`, `下卷/寻招.md`, and `下卷/兵器架.md` in their original relative positions for local agents; web chat users paste the all-in-one [complete guide](小笨笨的九阴真经-V4.2.3-合本.md).
+- Keep `SKILL.md`, `下卷/寻招.md`, and `下卷/兵器架.md` in their original relative positions for local agents; web chat users paste the all-in-one [complete guide](小笨笨的九阴真经-V4.2.5-合本.md).
 - Store private entries in `下卷/私藏/入口.md` (gitignored, never distributed publicly) and shareable collections in `下卷/藏书/入口.md` (remove the folder to restore empty slots). Always inspect packaged files before sharing so private paths, documents, or credentials stay out.
 - The skill organizes decisions and craft. File access, image generation, code execution, and browser testing depend on the host and its permissions. Screenshots alone cannot prove interaction feel. If you only want discussion or review, say so up front.
 
@@ -168,7 +168,8 @@ A quick timeline kept here for my own future reference — and for anyone curiou
 | **V3.1 → V3.2** | 2026-12-20 – 12-22 | Merged the Upper Volume directly into `SKILL.md`, introduced an extensible empty tool rack, separated worked examples into an isolated subfolder, and added four-dimensional stress testing with anti-over-engineering guardrails. |
 | **V4.0 → V4.1** | 2026-12-23 | Rebuilt from the ground up into the six-act Producer System and open Lower Volume (first stroke before borrowing, 4 open slots, clean `私藏/` vs `藏书/` split), added the all-in-one web guide, and renamed the project *Xiaobunben’s JiuYin ZhenJing* (the Hebei math lesson-prep screenshot above is a first draft produced with v4.0). |
 | **V4.2.2** | 2026-12-23 | Lean distilled edition: ~40% lighter than v4.1 while preserving every core parable and concrete craft friction anchor; added single-window visual-first ordering, a non-software role bypass gate, and copy-paste-safe formatting free of list/table line-break noise. |
-| **V4.2.3** | 2026-12-23 | Producer scope reduction: one core Point plus original requirements; creative and technical decisions belong to specialists. Retesting pending. |
+| **V4.2.3** | 2026-12-23 | Producer scope reduction: one core Point plus original requirements; creative and technical decisions belong to specialists. |
+| **V4.2.5** | 2026-12-23 | Authority-loop refinement: added dedicated Writer / Narrative Designer role and narrative lead ownership, restored the visual-brief definition to fix dangling references, cleanly separated producer casting authority from zero creative authorship, and added per-role sign-off with anti-lazy-deferral guardrails in Act VI. |
 
 [Full Changelog](CHANGELOG.md) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [V3.0 144-Window Double-Blind Evaluation](evals/JY3-E01_V3.0_Double_Blind_Report.md) · [MIT License](LICENSE)
 
