@@ -2,11 +2,11 @@
 
 # Xiaobunben’s JiuYin ZhenJing
 
-`小笨笨的九阴真经 · V4.59 · Active Field Testing`
+`小笨笨的九阴真经 · V4.6 · Active Field Testing`
 
 **Give the cause, not the command. Leave the craft to the one holding the pen.**
 
-[Zero-Install · Copy Full Text](小笨笨的九阴真经-V4.59.md) · [Download V4.59 Zip](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.59.zip) · [简体中文](README.md)
+[Zero-Install · Copy Full Text](小笨笨的九阴真经-V4.6.md) · [Download V4.6 Zip](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.6.zip) · [简体中文](README.md)
 
 </div>
 
@@ -69,18 +69,18 @@ On the same Hebei math brief, V4.0 already broke out of the ed-tech shell: warm-
 
 ---
 
-## How to Start (V4.59)
+## How to Start (V4.6)
 
 ### Option 1: Single-Window Web Chat (ChatGPT / Gemini / Claude, etc.)
 
-1. Open [小笨笨的九阴真经-V4.59.md](小笨笨的九阴真经-V4.59.md), copy the full text, and paste it into a fresh chat.
+1. Open [小笨笨的九阴真经-V4.6.md](小笨笨的九阴真经-V4.6.md), copy the full text, and paste it into a fresh chat.
 2. Paste it by itself and it will ask, *"这一回，想做什么？"* ("What are we making this round?"). Attach your brief right below it and it begins immediately.
-3. **For software tasks in a single window, honor the V4.59 Two-Round Hard Gate**: after Round 1, the Producer hands you a **Pure Creative Pack** (`纯净创作袋`) and deliberately stops. Do not tell it to keep drawing in the same thread. Copy that pack into a **brand-new blank window** to generate the visual prototype free of business clutter, then bring the prototype back to the original window for Round 2 business wiring. That physical air-gap is what stops the model from cutting corners into a default reskin.
+3. **For software tasks in a single window, honor the V4.6 Two-Round Hard Gate**: after Round 1, the Producer hands you a **Pure Creative Pack** (`纯净创作袋`) and deliberately stops. Do not tell it to keep drawing in the same thread. Copy that pack into a **brand-new blank window** to generate a software-scale visual prototype free of business clutter, then bring it back to the original window for Round 2 (**Lock the Craft, Expand the Full Workspace**)—preserving the visual craft language while expanding into a full, working software workspace instead of pasting labels onto a tiny toy box.
 
 ### Option 2: Local Agents (Antigravity / Claude Code / Codex / Cursor, etc.)
 
-1. Download and unzip the [V4.59 Zip](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.59.zip), then follow [请AI帮我安装.md](请AI帮我安装.md) to install the single core file, `SKILL.md`.
-2. When your host supports subagents, software builds automatically spin up **4 zero-context blind windows** in parallel to craft the visual prototype, then seat your real business logic in place—straight to a finished build.
+1. Download and unzip the [V4.6 Zip](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.6.zip), then follow [请AI帮我安装.md](请AI帮我安装.md) to install the single core file, `SKILL.md`.
+2. When your host supports subagents, software builds automatically spin up **4 zero-context blind windows** in parallel to craft the software-scale visual prototype, then lock its craft language and expand your real business features into a full working workspace—straight to delivery.
 3. If you explicitly ask for a build order first, or want to hand off across windows, it outputs a complete build order wrapped between `【九阴真经·施工任务单·开始】` and `【九阴真经·施工任务单·结束】`. Once it looks right, paste the whole block back to start building.
 
 ### Try Opening with Something Else
@@ -116,7 +116,7 @@ Most of the time, the AI isn't incapable—its head is simply full of invisible 
 
 ---
 
-## How It Works Under the Hood (V4.59)
+## How It Works Under the Hood (V4.6)
 
 The entire system lives in one plain-text file, [SKILL.md](SKILL.md), with zero external dependencies.
 
@@ -136,12 +136,12 @@ Field testing surfaced a sharp split: you cannot speak to creative taste and to 
 
 ### Four Peer Craft Teams
 
-Listed in V4.59 order, equal in standing:
+Listed in V4.6 order, equal in standing:
 
 1. **Visuals**: Concept Art / Environment / Costume / Lighting / VFX & Cinematography as needed.
 2. **Performance**: Emotion Director / Character.
 3. **Editorial**: Copywriter (once locked, every single word stays intact downstream).
-4. **Software & Engineering**: Light & Color / Objects & Icons / Materials / Typography run in 4 zero-context blind windows in parallel → Interaction merges them into a visual prototype → Systems Planner brings the Full Original Pack and seats real features slot-for-slot → Motion as needed → Build-time engineering floor guards four stress lines (**100-day accumulated data, accidental taps, zero-to-100x scale, offline & concurrent edits**).
+4. **Software & Engineering**: Light & Color / Objects & Icons / Materials / Typography run in 4 zero-context blind windows in parallel → Interaction merges them into a software-scale visual prototype → Systems Planner brings the Full Original Pack to **lock the craft and expand the full workspace** with real modules and data density → Motion as needed → Build-time engineering floor guards four stress lines (**100-day accumulated data, accidental taps, zero-to-100x scale, offline & concurrent edits**).
 
 ---
 
@@ -155,6 +155,7 @@ Listed in V4.59 order, equal in standing:
 | **V4.5** | Moved away from borrowed brand skins and style examples so each category grows its own character |
 | **V4.51 → V4.58** | Developed Pure Split, paper-free material wording, and blind-window isolation, producing the *Yanzhao Qingjian* raw prototype and cross-category tests |
 | **V4.59** | Four-act consolidation: Two-Layer Phrasing, physical-isolation & two-round prototype hard gates, and Four Peer Craft Teams |
+| **V4.6** | *Lock the Craft, Expand the Full Workspace*: Round 1 anchors software-scale visual DNA and craft language; Round 2 expands into a full, high-density working software workspace instead of pasting labels onto a hardware close-up |
 
 For the full version-by-version history, see [CHANGELOG.md](CHANGELOG.md). Older versions are preserved in [archive/](archive/) and [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases).
 
