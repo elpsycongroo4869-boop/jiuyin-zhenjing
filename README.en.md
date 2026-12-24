@@ -1,10 +1,10 @@
 <div align="center">
 
-# Xiaobunben’s JiuYin ZhenJing (Unfinished — please do not use yet)
+# Xiaobunben’s JiuYin ZhenJing (v4.59 · Actively Testing & Iterating)
 
-**Pass on the reason. Leave the craft to the person holding the pen.**
+**From cause grows craft. Leave the craft to the person holding the pen.**
 
-[Copy the complete guide](小笨笨的九阴真经-V4.5.md) · [Download v4.5](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.5.zip) · [简体中文](README.md)
+[Copy the complete guide](小笨笨的九阴真经-V4.59.md) · [Download v4.59](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.59.zip) · [简体中文](README.md)
 
 </div>
 
@@ -55,8 +55,8 @@ Pinning down every hex code and panel width can hold the model to a checklist, y
 
 The skill and its reference files are in Chinese. With a multilingual assistant, ask for the brief and the finished work in your preferred language.
 
-- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.5.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
-- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.5.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
+- **In a chat app (ChatGPT / Gemini / Claude)**: Copy the [complete guide](小笨笨的九阴真经-V4.59.md) into a fresh conversation and add your request at the end. If you paste the guide on its own, it will ask what you’d like to make.
+- **With a local coding assistant (Antigravity / Claude Code / Codex / Cursor)**: [Download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.59.zip), extract it, hand the folder to an assistant with local file access, and ask it to follow [the installation guide](请AI帮我安装.md). After that, invoke it by name whenever you need it.
 
 ### Try it on a real task
 
@@ -95,6 +95,20 @@ What surprised me most was a feature **I had never asked for**: on its own, the 
 
 That moment sums up why I built *Xiaobunben’s JiuYin ZhenJing*. A master builder might think of every tiny detail alone, yet most of us can’t — and still, we keep micromanaging every step of the AI’s work. **It’s like planting a limiting needle inside the model’s mind**: it clearly has far more strength than it shows, yet never gets to use it. All this skill tries to do is pull that needle out.
 
+### Latest Clean-Split Prototype Showcase (v4.58+)
+
+Below is **YanZhao QingJian (《燕赵清笺》)**, a raw prototype generated under **v4.58 Clean Split** (before any second-pass polish): Hebei middle-school math & physics problems shed every K-12 cliché and three-column template, growing brushed-aluminum vertical rails, morning sunlight shadows, chamfered ceramic tiles, and a frosted acrylic sliding pane:
+
+![v4.58 clean-split raw prototype YanZhao QingJian: Hebei exam geometry and physics on brushed-aluminum vertical rails with sunlight shadows and a frosted acrylic sliding pane](assets/yanzhao_v458_raw.jpg)
+
+<sub>Raw prototype *YanZhao QingJian* (Hebei exam geometry · physics · Grade 9), with zero hardcoded brand skins and no post-polish pass.</sub>
+
+Below are two cross-domain stock-app UI prototypes grown under the same “no hardcoded brand clothes” philosophy:
+
+| *FM 98.6* (AI-invented vinyl record stock icons) | *SPIN* (Original cross-domain UI exploration) |
+| :---: | :---: |
+| [![FM 98.6 stock interface featuring vinyl record cover icons](assets/stock_fm986.jpg)](assets/stock_fm986.jpg) | [![SPIN original stock interface exploration](assets/stock_spin.jpg)](assets/stock_spin.jpg) |
+
 <details>
 <summary>Archive comparison: earlier conventional draft and an earlier interface study</summary>
 
@@ -112,19 +126,19 @@ The language, problem type, and content density differ between these two images;
 
 Take that same math teacher. Hearing “math education app,” an AI instinctively reaches for question banks, class rosters, green gradients, and a strip of toolbars. Yet what she spends most of her afternoon doing may be dragging a single moving point or redrawing one auxiliary line.
 
-The skill calls this **脱壳 (*shedding the shell*)**. Keep the Hebei exam problems, the mathematics, the tablet, and anything the teacher explicitly asked for. Set aside autopilot guesses like “education apps must be green with a tree” or “comparing two things means splitting the screen 50/50.” For geometry, the diagram itself may be the scratchpad; for quadratic-function area problems, she needs clean coordinates alongside private notes that vanish on projection.
+In **v4.59**, this mechanism is distilled into **Pure Split (Dual-Bag Isolation + Two-Layer Word Discipline)**. Original user words, real business facts, and hard constraints stay inside the **Full Original Bag**. The **Pure Creative Bag** handed to blind visual specialists carries only the distilled *Name + Cause*, plain carrier form, and user-chosen references — keeping the **creative/aesthetic layer** strictly affirmative with zero negatives, zero examples, and zero parentheses so pink elephants never taint the visuals. Meanwhile, the **workflow gate layer** (visible only to the orchestrator, never to the blind visual subagents) explicitly writes `MUST` / `DO NOT SKIP` (`必须` / `禁止跳过`): hosts with subagent tools must spin up 4 isolated zero-context visual subagents to emit a **visual prototype image** before Systems Planning re-enters with the Full Original Bag; single-window hosts must stop after outputting the Pure Creative Bag so the user can generate the prototype in a fresh blank window — eliminating shortcuts and fake isolation.
 
 | Who owns the decision | What that means for this tool |
 | --- | --- |
-| Producer | Name the song, not the lyrics: lock one concrete core focus, preserve user requirements, and leave every craft decision to its specialist. |
-| Planning (Copywriter / Systems Planner) | Copywriter establishes story background and character causes before locking final copy (unchanged downstream); Systems Planner establishes why the project exists, target users, core message, workflows, and state boundaries. |
+| Producer | Hands off only two things: *Name* (≤12 chars, independent imagery) and *Cause* (≤2 sentences, ≤60 chars, grounded in a concrete physical mechanism, action, or moment). Original words, facts, and hard constraints stay in the Full Original Bag. |
 | Visual & Performance teams | Visual team (Concept Art, Scene, Wardrobe, Lighting, on-demand VFX & Cinematography) shapes the picture; Performance team (Emotion Director, Character) anchors inner motivation and visual continuity. |
-| Software & Engineering (UI / Engineering Guardrails) | UI owns overall visual direction, rhythm, and all interaction flows purely from the living cause and neutral content topology; Engineering Guardrails serve as global software-delivery discipline (day-100 clutter, mis-taps, zero/100x scale, disconnects/retries, anti-over-engineering, and permission boundaries). |
+| Planning team | Copywriter establishes story background and character causes before writing and locking final story, script, body, or UI copy (preserved verbatim downstream). |
+| Software & Engineering | Four blind-window specialists (*Light & Color*, *Objects & Icons*, *Material*, *Typography*) run independently → *Interaction* synthesizes them into a visual prototype image → *Systems Planner* enters last with the Full Original Bag and prototype image to map real features and rules → on-demand *Motion* → *Engineering Guardrails* (day-100 clutter, mis-taps, zero/100x scale, disconnects/retries) at build stage. |
 
-**Four lean acts**: Intake → Shedding assumptions → Setting core direction → Production (single-specialist tasks deliver directly in the same window; cross-role or design-to-build projects hand off a signed build brief)
+**Four lean acts**: Direction → Pure Split (dual-bag isolation & two-round hard gates) → Production → Delivery & Handoff
 
 **Single-file notes**:
-- Starting from V4.3.1, the Lower Volume, Tool Rack, and “first-stroke-then-borrow” detour are removed. Local agents only need the single `SKILL.md` file; web chat users paste the matching standalone [小笨笨的九阴真经-V4.5.md](小笨笨的九阴真经-V4.5.md).
+- Starting from V4.3.1, the Lower Volume, Tool Rack, and “first-stroke-then-borrow” detour are removed. Local agents only need the single `SKILL.md` file; web chat users paste the matching standalone [小笨笨的九阴真经-V4.59.md](小笨笨的九阴真经-V4.59.md).
 - The skill organizes decisions and craft. File access, image generation, code execution, and browser testing depend on the host and its permissions. Screenshots alone cannot prove interaction feel. If you only want discussion or review, say so up front.
 
 ## Try a different medium
@@ -142,7 +156,7 @@ If the three bounces matter to you, insist on all three. Leave the rest of the s
 
 ## How the versions evolved
 
-A quick timeline kept here for my own future reference — and for anyone curious about the detours that shaped v4.1:
+A quick timeline kept here for my own future reference — and for anyone curious about the detours that shaped this guide:
 
 | Version | Date | What actually changed |
 | --- | --- | --- |
@@ -168,6 +182,9 @@ A quick timeline kept here for my own future reference — and for anyone curiou
 | **V4.3.7** | 2026-12-24 | Contamination-Free Subagent Cleanroom Loop: folded overall style back into UI (removing the abstract-only Style Director proven to emit hollow labels); established the 3-stage loop (Producer peels & splits materials → blank subagents create cleanly by contamination risk: priority isolation for UI/Illustration/Wardrobe, on-demand for Scene/Lighting/Camera/Copywriter, full context kept for Producer/Systems/Character/Engineering/Re-entry → Re-entry plugs real content in while preserving the clean visual design untouched), and kept shell tags out of opening image-generation instructions. |
 | **V4.4** | 2026-12-24 | Content-Topology Peeling & Cause-Grown UI: peels region, grade, subject, industry, category, tech form, and workflow fingerprints while keeping neutral content topology (must-coexist, mandatory order, pause/resume, device medium) and living situation; Producer’s living cause stays purely experiential without dictating layout, material, or color; UI grows craft, color, material, and feel freely from the cause with zero fixed style priors; adds prototype review before re-entry with minimal logged adjustments preserving final copy verbatim; renames Engineering Cautions to Engineering Guardrails and applies the 3-question Appreciative Reread to both prototype and final re-entry. |
 | **V4.5** | 2026-12-24 | Zero-Example Cleanroom & Outcome-Only Craft Bar (driven by Phase 1 six-group + Phase 2 controlled experiments): removes all fixed brand shells, style/material examples, and craft-technique hints; routes emotion scripts to copywriting/performance unless emotion itself is the core Point; anchors UI quality with a single outcome-only bar so models grow original craft freely; supports 2–3 parallel zero-context prototype runs with human selection plus visual-prototype-to-code re-entry; tasks Systems Planner explicitly with per-state modules and switch-time slot replacement. |
+| **V4.51 → V4.56** | 2026-12-24 – 12-25 | Phase 3 debugging & breaking the warm-paper curse: removed content-topology jargon and flat camera shell words; zeroed negative words to break the warm off-white paper bias (2/2); removed middle-management Visual Director and split UI into 5 flat peer design specialists with zero parentheses; capped Producer handoff length (in characters) so Systems Planner keeps ownership; yielded original works like *All-Things Exchange*. |
+| **V4.57 → V4.58** | 2026-12-25 | Lean four-act overhaul & *Pure Split* dual-bag isolation: purged paper-trigger words from Material (*texture/grain/tactile/physical*), yielding *Tide-Sound Glass Orb*, *Clear Noon*, and milestone prototype *YanZhao QingJian*; Producer hands off *Name + Cause* (concrete physical mechanism, action, or moment); 4 blind specialists run independently into Interaction to generate a visual prototype image, Systems Planner enters last to map real features, on-demand Motion returns, and team order shifts to *Visual → Performance → Planning → Software & Engineering*. |
+| **V4.59** | 2026-12-25 | *Two-Layer Word Discipline* & hard two-round gates: creative/aesthetic layer stays strictly affirmative with zero negatives, zero examples, and zero parentheses; orchestrator-only gate layer explicitly writes `MUST` / `DO NOT SKIP` / `NO IN-WINDOW ROLEPLAY`, branching cleanly by host capability (4 real zero-context subagents with verified receipts vs. stop-and-handoff on single-window hosts) to eliminate shortcutting. |
 
 [Full Changelog](CHANGELOG.md) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [V3.0 144-Window Double-Blind Evaluation](evals/JY3-E01_V3.0_Double_Blind_Report.md) · [MIT License](LICENSE)
 
