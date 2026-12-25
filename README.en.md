@@ -1,10 +1,10 @@
 <div align="center">
 
-# Xiaobunben’s JiuYin ZhenJing (V4.90)
+# Xiaobunben’s JiuYin ZhenJing (V4.91)
 
 **Skip rigid micromanagement. Use cause-first briefs and a pure-English dual-layer blind cleanroom so AI ships genuinely refined software and creative work.**
 
-[![Version](https://img.shields.io/badge/version-v4.90-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v4.91-blue.svg)](CHANGELOG.md)
 [![Baseline Eval](https://img.shields.io/badge/V3.0%20baseline%20eval-144%20windows%20%7C%2097.2%25%20agreement-brightgreen.svg)](evals/JY3-E01_V3.0_Double_Blind_Report.md)
 [![Single File](https://img.shields.io/badge/single%20file-zero%20dependencies-6f42c1.svg)](SKILL.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -13,10 +13,10 @@
   <a href="README.md">简体中文</a> &nbsp;|&nbsp; <b>English</b>
 </p>
 
-<a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.90.zip">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-V4.90%20Package%20(.zip)-2ea44f?style=for-the-badge" alt="Download V4.90 Package">
+<a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.91.zip">
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-V4.91%20Package%20(.zip)-2ea44f?style=for-the-badge" alt="Download V4.91 Package">
 </a>&nbsp;
-<a href="小笨笨的九阴真经-V4.90.md">
+<a href="小笨笨的九阴真经-V4.91.md">
   <img src="https://img.shields.io/badge/%F0%9F%93%84%20Web%20Zero--Install-Copy%20Full%20Text-0969da?style=for-the-badge" alt="Copy Full Text">
 </a>&nbsp;
 <a href="#-how-to-start-zero-brain-install-in-three-steps">
@@ -110,17 +110,19 @@ Neither *lonely* nor *laughing while crying* ever appears—yet the feeling arri
    Please download and install Xiaobunben's JiuYin ZhenJing (https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing) following 请AI帮我安装.md inside the repo.
    ```
 
-   *(Or click the green download button above for [V4.90 Zip](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.90.zip), unzip it, and hand the folder to your AI. Once installed, you can also **give this skill any custom name you like**.)*
+   *(Or click the green download button above for [V4.91 Zip](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.91.zip), unzip it, and hand the folder to your AI. Once installed, you can also **give this skill any custom name you like**.)*
 
 2. **Quiet until you call it**: Everyday chats stay untouched. Whenever you need it, simply say **“Start JiuYin ZhenJing”** (`启动九阴真经`) — or call it by the custom name you picked — and it jumps straight into the clean specialist flow.
 
-3. **How do you know it’s actually on?** Check for the ancient scroll badge **`📜 九阴真经`** on **both the very first line and the very last line** of the AI’s reply.
+3. **How do you know it’s actually on — and didn’t cut corners?**
+   - **Activation check**: Check for the ancient scroll badge **`📜 九阴真经`** on **both the very first line and the very last line** of the AI’s reply.
+   - **Anti-shortcut audit (new in V4.91)**: After any full workflow run, the orchestrator must print a ≤4-line **verifiable receipt** (exact deshelled *Name + Cause* text, every specialist’s isolation mode + receipt/task ID, dual-layer feed check, and Round 1 prototype filename). Only a fully verified run displays **`✅ 执行合规`**; any shortcut, leak, missing specialist, simulated blind window, or skipped round must display **`⚠️ 偷懒：<exact shortcut>`**.
 
 4. On hosts with subagent tools, software builds automatically spin up **4 zero-context pure-English blind subagents** (*Name + Cause + Carrier* only) in parallel → **pure-English Interaction** takes the **9-tier Capacity List** to build the English prototype image → **Systems Planner** brings the Full Original Pack to **unpack every real feature cleanly and localize into Chinese if requested**. If you ask for a build order first or want to hand off across windows, it outputs a complete build order wrapped in `【九阴真经·施工任务单·开始】` / `【九阴真经·施工任务单·结束】`.
 
 ### Option 2: Single-Window Web Chat (ChatGPT / Gemini / Claude, etc.)
 
-1. Click the blue button above to open [小笨笨的九阴真经-V4.90.md](小笨笨的九阴真经-V4.90.md), copy the full text, and paste it into a fresh chat. (Look for **`📜 九阴真经`** top and bottom to confirm activation.)
+1. Click the blue button above to open [小笨笨的九阴真经-V4.91.md](小笨笨的九阴真经-V4.91.md), copy the full text, and paste it into a fresh chat. (Look for **`📜 九阴真经`** top and bottom to confirm activation.)
 2. **For software tasks in a single window, honor the Two-Round Hard Gate**: after Round 1, the orchestrator outputs the Pure-English Creative Pack and stops. Copy it into a **brand-new blank window** to generate the English visual prototype image, then bring it back for Round 2 (**Unpack & Localize if Needed**).
 
 ### Try Opening with Something Else
@@ -154,7 +156,7 @@ Most of the time, the AI isn’t incapable—its head is simply full of invisibl
 
 ---
 
-## ⚙️ How It Works Under the Hood (V4.90)
+## ⚙️ How It Works Under the Hood (V4.91)
 
 The entire system lives in one plain-text file, [SKILL.md](SKILL.md), with zero external dependencies and an optional **Lower-Volume hook** to plug in your own art, VFX, and motion libraries in Round 2.
 
@@ -163,7 +165,7 @@ The entire system lives in one plain-text file, [SKILL.md](SKILL.md), with zero 
 1. **Act I · Producer Spirit & Pre-Packed Capacity**: Produces the **Full Original Pack** and a stripped **Pure-English Creative Pack** (Producer sets *Name + sensory-resonance Cause*; Systems Planner pre-packs a domain-free **9-tier Capacity List** of Large/Medium/Small × Heavy/Mid/Light blocks with zero feature hints).
 2. **Act II · Pure-English Visual Cleanroom & Two-Round Hard Gate**: Dual-layer blind feeding + English visual prototype image first + Round 2 full feature unpacking & optional Chinese localization (minimal icons, crisp readable typography).
 3. **Act III · Peer Specialists & Lower-Volume Hook**: Summon only the needed flat specialists across Visuals, Performance, Editorial, and Software & Engineering, optionally retrieving matching external motion/visual assets in Round 2.
-4. **Act IV · Delivery & Handoff**: Direct delivery when subagents are available; signed build order wrapped in start/end markers for single-window or cross-window handoffs.
+4. **Act IV · Delivery, Handoff & Anti-Shortcut Audit**: Direct delivery when subagents are available; signed build order wrapped in start/end markers for single-window or cross-window handoffs; every full run appends a ≤4-line verifiable receipt ending with **`✅ 执行合规`** or **`⚠️ 偷懒：<exact shortcut>`**.
 
 ### Two-Layer Phrasing Discipline
 
@@ -183,6 +185,7 @@ The entire system lives in one plain-text file, [SKILL.md](SKILL.md), with zero 
 
 | Version | Milestone |
 | --- | --- |
+| **V4.91** | **Added post-run anti-shortcut audit**: appends a ≤4-line verifiable receipt at the end of Act IV (actual deshelled *Name + Cause*, per-specialist isolation mode & task ID, dual-layer feed check, Round 1 prototype filename), stamping **`✅ 执行合规`** only when verified or **`⚠️ 偷懒：<exact shortcut>`** on any skipped step; leaves the creative layer completely untouched |
 | **V4.90** | **Eliminated scene-collapse attractors & pink-elephant phrasing**: replaced V4.89’s physical-place phrasing (12-run lantern/alley/teapot collapse) with sensory-resonance Name + Cause, removed color/material/object nouns and repeated dodge verbs; verified across **14 zero-context Producer runs (14/14 unique, 0 alley/teapot collapse, 0 material leaks)** |
 | **V4.89** | Explored evocative place phrasing (*Warm-Lane Marketplace* prototype hit **96/100**; revealed 12-run physical-scene collapse) |
 | **V4.84 → V4.88** | Added **9-tier Capacity List**, **dual-layer blind feeding**, and minimalist *Controls & Icons* (**94–95** math final, **98** peak prototype); no-Cause ablation proved Cause adds +6 to +10 pts |
