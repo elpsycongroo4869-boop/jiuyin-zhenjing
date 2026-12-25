@@ -1,10 +1,10 @@
 <div align="center">
 
-# Xiaobunben’s JiuYin ZhenJing (V4.7)
+# Xiaobunben’s JiuYin ZhenJing (V4.90)
 
-**Skip rigid micromanagement. Use cause-first briefs and a pure-English visual cleanroom so AI ships genuinely refined software and creative work.**
+**Skip rigid micromanagement. Use cause-first briefs and a pure-English dual-layer blind cleanroom so AI ships genuinely refined software and creative work.**
 
-[![Version](https://img.shields.io/badge/version-v4.7-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v4.90-blue.svg)](CHANGELOG.md)
 [![Baseline Eval](https://img.shields.io/badge/V3.0%20baseline%20eval-144%20windows%20%7C%2097.2%25%20agreement-brightgreen.svg)](evals/JY3-E01_V3.0_Double_Blind_Report.md)
 [![Single File](https://img.shields.io/badge/single%20file-zero%20dependencies-6f42c1.svg)](SKILL.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -13,10 +13,10 @@
   <a href="README.md">简体中文</a> &nbsp;|&nbsp; <b>English</b>
 </p>
 
-<a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.7.zip">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-V4.7%20Package%20(.zip)-2ea44f?style=for-the-badge" alt="Download V4.7 Package">
+<a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.90.zip">
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-V4.90%20Package%20(.zip)-2ea44f?style=for-the-badge" alt="Download V4.90 Package">
 </a>&nbsp;
-<a href="小笨笨的九阴真经-V4.7.md">
+<a href="小笨笨的九阴真经-V4.90.md">
   <img src="https://img.shields.io/badge/%F0%9F%93%84%20Web%20Zero--Install-Copy%20Full%20Text-0969da?style=for-the-badge" alt="Copy Full Text">
 </a>&nbsp;
 <a href="#-how-to-start-zero-brain-install-in-three-steps">
@@ -29,9 +29,43 @@
 
 ## 🎯 What This Does
 
-*Xiaobunben’s JiuYin ZhenJing* is a **single-file creative and design booster (Skill) for AI** — built to stop models from churning out generic software templates, stiff unnatural faces, and formulaic dialogue.
+*Xiaobunben’s JiuYin ZhenJing* is a **single-file creative and design operating system (Skill) for AI** — built to stop models from churning out generic software templates, stiff unnatural faces, and formulaic dialogue.
 
-It works across **software / web UI, AI image generation & character performance, storytelling / scripts, and complex engineering**. Instead of piling on stricter rules that box the AI in, it clears away polluted language and label baggage, pairs independent specialists cleanly, and hands down real *cause*, so the model ships crisp, restrained, genuinely usable work.
+It covers four major tracks: **full-chain software & digital products, visual art & concept imagery, narrative & character performance, and extensible composite engineering** (via an optional Lower-Volume hook for your own motion/art libraries). Instead of piling on rigid rules, it strips away polluted industry labels and language bias, pairs independent blind specialists cleanly, and delivers real *cause* alongside neutral capacity specs.
+
+---
+
+## 🖼️ Test Renders & Milestones
+
+### 1. *Warm-Lane Marketplace* (《暖巷淘货》) — Chinese Secondhand Marketplace (V4.89 · 16:9)
+
+Built from one of the hardest briefs to keep refined—a Chinese secondhand marketplace. Round 1 grew warm tactile surfaces, controls, and lighting in a zero-business English cleanroom; Round 2 unpacked full real-world listings, inspection guarantees, seller ratings, and posting controls cleanly in Chinese.
+
+![Warm-Lane Marketplace V4.89](assets/nuanxiang_marketplace_v489.jpg)
+
+### 2. *Sunlit Trace* — Pure-English Visual Prototype (V4.85 · 96/100 · Geometry Altitude)
+
+Using dual-layer blind feeding and minimalist icon geometry, the Hebei middle-school math brief broke completely out of ed-tech templates: airy warm paper depth, brushed-gold parameter sliders, restrained color dots, and a crisp step trace — scoring **96/100** in Round 1.
+
+![Sunlit Trace V4.85 Pure-English Prototype](assets/sunlit_trace_v485.jpg)
+
+### 3. *Yanzhao Qingjian* (《燕赵清笺》) — Pure Split Milestone Prototype (V4.58)
+
+On the same Hebei math brief, the model organically generated vertical brushed-aluminum rails, afternoon tree shadows across a matte white surface, chamfered porcelain sliders, and a frosted acrylic sliding panel.
+
+![Yanzhao Qingjian V4.58 Pure Split Raw Prototype](assets/yanzhao_v458_raw.jpg)
+
+<details>
+<summary>Open earlier archive: V4.0 prototype / conventional prompting / earlier breakout test</summary>
+
+#### V4.0 Hebei Math Prototype (unprompted auto-fading highlighter)
+![V4.0 Hebei Math App First Prototype](assets/hebei_math_v4.png)
+
+| Conventional Prompting | Earlier Breakout Exploration |
+| :---: | :---: |
+| [![Conventional Prompting](assets/before_sideline.jpg)](assets/before_sideline.jpg) | [![Earlier Breakout Exploration](assets/after_jiuyin.jpg)](assets/after_jiuyin.jpg) |
+
+</details>
 
 ---
 
@@ -40,11 +74,11 @@ It works across **software / web UI, AI image generation & character performance
 1. **If your software UI refuses to look good, the model usually isn’t weak — your prompt is polluted.**  
    Bundle words like “Hebei,” “middle-school,” “math,” and “education app,” and AI still paints green gradients with a tree in the background. Slapping on a famous brand skin like Apple style feels like a **Michelin-grade ready meal**: clean, safe, never embarrassing—yet every dish tastes of the exact same sauce.
 
-2. **Language itself is a shell you have to peel off.**  
-   Controlled A/B tests on V4.60 across both **stock trading** and **math education** proved that **Chinese UI training priors systematically drag down whitespace, typography, and icon craft** — switching the visual design stage to **zero-context pure English** lifted quality by **+4 to +14 points** across industries. V4.7 makes this a hard gate: **run all visual & interaction design in pure English first to lock layout, typography, and icons, then localize copy into Chinese only at final delivery if needed.**
+2. **Both language and premature function hints are shells you have to peel off.**  
+   Controlled A/B tests proved **Chinese UI training priors systematically drag down whitespace, typography, and icon craft**, while revealing feature nouns too early pulls blind windows right back into standard SaaS/broker templates. V4.90 uses a **pure-English cleanroom + dual-layer blind feeding**: the four visual specialists receive only *Name + Cause + Carrier*, while Interaction separately receives a domain-free **9-tier Capacity List** to assemble the full layout.
 
-3. **In the creative & aesthetic layer, every negative prompt is a pink elephant, and every example clips the wings — and skip the “Producer” metaphor in normal software.**  
-   Say “don’t do X,” and the model fixates on X. Field tests also showed that forcing a “Producer” role to invent physical metaphors for normal software drags serious apps into theatrical instrument gimmicks (dark observatories and giant steel knobs). V4.7 removes the Producer step completely to focus on clean, restrained, genuinely usable software.
+3. **In the creative layer, negations are pink elephants, and examples or parentheses clip the wings.**  
+   Saying “don’t do X” makes models fixate on X. Even subtle trigger words leak: “scale / mechanics” drew brass vernier calipers across every category, and “a tangible place” pulled 12 independent Producers into lanterns, alleys, and teapots. V4.90 was verified across **14 zero-context Producer runs** with zero parentheses, zero pink-elephant nouns, zero duplicates, and zero alley/teapot collapse.
 
 4. **Giving the *cause* beats dictating the *result* by a mile.**
 
@@ -66,31 +100,6 @@ Neither *lonely* nor *laughing while crying* ever appears—yet the feeling arri
 
 ---
 
-## 🖼️ Test Renders & Milestones
-
-### 1. *Yanzhao Qingjian* (《燕赵清笺》) — Pure Split Raw Prototype (V4.58)
-
-The brief was still that notoriously hard-to-save “Hebei middle-school math app.” The green gradients, background tree, and three-column ed-tech shell are gone. In their place, the model grew vertical brushed-aluminum rails, slanted afternoon tree shadows across a matte white surface, chamfered white porcelain sliders, and a frosted acrylic sliding door.
-
-![Yanzhao Qingjian V4.58 Pure Split Raw Prototype](assets/yanzhao_v458_raw.jpg)
-
-### 2. Early Milestone: V4.0 First Prototype
-
-On the same Hebei math brief, V4.0 already broke out of the ed-tech shell: warm-white dotted scratch paper, private teacher notes that hide automatically during screen-casting, and a feature nobody had asked for—a **fading highlighter** whose ink lingers for a few seconds while you explain a problem, then quietly fades away.
-
-![V4.0 Hebei Math App First Prototype](assets/hebei_math_v4.png)
-
-<details>
-<summary>Open earlier archive: conventional prompting vs. an earlier breakout test</summary>
-
-| Conventional Prompting | Earlier Breakout Exploration |
-| :---: | :---: |
-| [![Conventional Prompting](assets/before_sideline.jpg)](assets/before_sideline.jpg) | [![Earlier Breakout Exploration](assets/after_jiuyin.jpg)](assets/after_jiuyin.jpg) |
-
-</details>
-
----
-
 ## 🚀 How to Start: Zero-Brain Install in Three Steps
 
 ### Option 1: Local AI Assistants (Antigravity / Claude Code / Codex / Cursor, etc.)
@@ -101,18 +110,18 @@ On the same Hebei math brief, V4.0 already broke out of the ed-tech shell: warm-
    Please download and install Xiaobunben's JiuYin ZhenJing (https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing) following 请AI帮我安装.md inside the repo.
    ```
 
-   *(Or click the green download button above for [V4.7 Zip](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.7.zip), unzip it, and hand the folder to your AI. Once installed, you can also **give this skill any custom name you like**.)*
+   *(Or click the green download button above for [V4.90 Zip](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.90.zip), unzip it, and hand the folder to your AI. Once installed, you can also **give this skill any custom name you like**.)*
 
 2. **Quiet until you call it**: Everyday chats stay untouched. Whenever you need it, simply say **“Start JiuYin ZhenJing”** (`启动九阴真经`) — or call it by the custom name you picked — and it jumps straight into the clean specialist flow.
 
-3. **How do you know it’s actually on?** Check for the ancient scroll badge **`📜 九阴真经`** on **both the very first line and the very last line** of the AI’s reply. If the scroll badge appears top and bottom, the skill is live!
+3. **How do you know it’s actually on?** Check for the ancient scroll badge **`📜 九阴真经`** on **both the very first line and the very last line** of the AI’s reply.
 
-4. On hosts with subagent tools, software builds automatically spin up **4 zero-context pure-English blind subagents** in parallel → pure-English Interaction generates a pure-English visual prototype image → Systems Planner brings the Full Original Pack to **lock the craft, expand the full workspace, and localize into Chinese if requested**. If you ask for a build order first or want to hand off across windows, it wraps a complete build order between `【九阴真经·施工任务单·开始】` and `【九阴真经·施工任务单·结束】`.
+4. On hosts with subagent tools, software builds automatically spin up **4 zero-context pure-English blind subagents** (*Name + Cause + Carrier* only) in parallel → **pure-English Interaction** takes the **9-tier Capacity List** to build the English prototype image → **Systems Planner** brings the Full Original Pack to **unpack every real feature cleanly and localize into Chinese if requested**. If you ask for a build order first or want to hand off across windows, it outputs a complete build order wrapped in `【九阴真经·施工任务单·开始】` / `【九阴真经·施工任务单·结束】`.
 
 ### Option 2: Single-Window Web Chat (ChatGPT / Gemini / Claude, etc.)
 
-1. Click the blue button above to open [小笨笨的九阴真经-V4.7.md](小笨笨的九阴真经-V4.7.md), copy the full text, and paste it into a fresh chat. (Look for **`📜 九阴真经`** top and bottom to confirm activation.)
-2. **For software tasks in a single window, honor the V4.7 Two-Round Hard Gate**: after Round 1, the orchestrator outputs the **Pure-English Brief** and deliberately stops. Copy that brief into a **brand-new blank window** to generate the English visual prototype free of Chinese UI priors, then bring it back to the original window for Round 2 (**Lock the Craft, Expand the Full Workspace & Localize if Needed**).
+1. Click the blue button above to open [小笨笨的九阴真经-V4.90.md](小笨笨的九阴真经-V4.90.md), copy the full text, and paste it into a fresh chat. (Look for **`📜 九阴真经`** top and bottom to confirm activation.)
+2. **For software tasks in a single window, honor the Two-Round Hard Gate**: after Round 1, the orchestrator outputs the Pure-English Creative Pack and stops. Copy it into a **brand-new blank window** to generate the English visual prototype image, then bring it back for Round 2 (**Unpack & Localize if Needed**).
 
 ### Try Opening with Something Else
 
@@ -145,28 +154,28 @@ Most of the time, the AI isn’t incapable—its head is simply full of invisibl
 
 ---
 
-## ⚙️ How It Works Under the Hood (V4.7)
+## ⚙️ How It Works Under the Hood (V4.90)
 
-The entire system lives in one plain-text file, [SKILL.md](SKILL.md), with zero external dependencies.
+The entire system lives in one plain-text file, [SKILL.md](SKILL.md), with zero external dependencies and an optional **Lower-Volume hook** to plug in your own art, VFX, and motion libraries in Round 2.
 
-### Four Minimal Acts (Producer Removed)
+### Four Minimal Acts
 
-1. **Act I · Intake & Dual-Bag Split**: Clarify real user goals, constraints, and carrier form, splitting into the **Full Original Pack** (for orchestrator, Systems Planner, engineering, and delivery) and a natural **Pure-English Brief** (exclusively for zero-context visual & interaction specialists).
-2. **Act II · Pure-English Visual Cleanroom & Two-Round Hard Gate**: All visual and interaction craft runs strictly in English to isolate Chinese UI priors + Two-Layer Phrasing + generate the English visual prototype image before expanding into a full workspace and localizing if needed.
-3. **Act III · Peer Specialists**: Summon only the matching flat specialists for the medium.
-4. **Act IV · Delivery & Handoff**: Standard briefs and subagent-capable two-round software tasks run straight to delivery; single-window or cross-window handoffs output a complete signed build order.
+1. **Act I · Producer Spirit & Pre-Packed Capacity**: Produces the **Full Original Pack** and a stripped **Pure-English Creative Pack** (Producer sets *Name + sensory-resonance Cause*; Systems Planner pre-packs a domain-free **9-tier Capacity List** of Large/Medium/Small × Heavy/Mid/Light blocks with zero feature hints).
+2. **Act II · Pure-English Visual Cleanroom & Two-Round Hard Gate**: Dual-layer blind feeding + English visual prototype image first + Round 2 full feature unpacking & optional Chinese localization (minimal icons, crisp readable typography).
+3. **Act III · Peer Specialists & Lower-Volume Hook**: Summon only the needed flat specialists across Visuals, Performance, Editorial, and Software & Engineering, optionally retrieving matching external motion/visual assets in Round 2.
+4. **Act IV · Delivery & Handoff**: Direct delivery when subagents are available; signed build order wrapped in start/end markers for single-window or cross-window handoffs.
 
 ### Two-Layer Phrasing Discipline
 
-- **Creative & aesthetic layer**: Strictly positive, zero negations, zero examples, zero parentheses—preventing pink elephants and style gravity wells.
-- **Workflow gate layer (orchestrator-only)**: Blunt `MUST / DO NOT SKIP` rules so the model cannot quietly cut corners.
+- **Creative & aesthetic layer**: Strictly positive, zero negations, zero examples, zero parentheses.
+- **Workflow gate layer (orchestrator-only)**: Blunt `MUST / PREVENT` gates so the model cannot quietly cut corners.
 
 ### Four Peer Craft Teams
 
-1. **Visuals**: Concept Art / Environment / Costume / Lighting / VFX & Cinematography as needed.
+1. **Visuals**: Concept Art / Environment / Costume / Lighting / VFX / Cinematography.
 2. **Performance**: Emotion Director / Character.
-3. **Editorial**: Copywriter (once locked, every single word stays intact downstream).
-4. **Software & Engineering**: Light & Color / Objects & Icons / Materials / Typography run in 4 **pure-English blind windows in parallel** → **pure-English Interaction** merges them into an English visual prototype image → **Systems Planner** brings the Full Original Pack to **lock the craft, expand the full workspace, and localize as needed** → Motion as needed → Build-time engineering floor guards four stress lines (**100-day accumulated data, accidental taps, zero-to-100x scale, offline & concurrent edits**).
+3. **Editorial**: Copywriter (joins Round 2 for software; locked word-for-word downstream).
+4. **Software & Engineering**: Light & Color / Controls & Icons / Materials / Typography run in 4 **pure-English blind windows** (without the Capacity List) → **pure-English Interaction** builds the prototype using the 9-tier Capacity List → **Systems Planner** brings the Full Original Pack to unpack every real module and localize as needed → Motion as needed → Engineering floor guards **100-day data, accidental taps, zero-to-100x scale, offline & concurrent edits**.
 
 ---
 
@@ -174,14 +183,15 @@ The entire system lives in one plain-text file, [SKILL.md](SKILL.md), with zero 
 
 | Version | Milestone |
 | --- | --- |
-| **V4.7** | **Producer removed + Pure-English Visual Cleanroom hard gate**: driven by V4.60 cross-industry A/B tests (Chinese UI priors systematically hurt spacing/type/icons; pure English lifted +4 to +14 pts). Visual & interaction lock craft in English first, then localize copy into Chinese on delivery if needed |
-| **V4.6** | *Lock the Craft, Expand the Full Workspace* for high-density working software; restored the `📜 九阴真经` top/bottom activation badge |
-| **V4.59** | Two-Layer Phrasing, physical-isolation & two-round prototype hard gates, and Four Peer Craft Teams |
-| **V4.51 → V4.58** | Developed Pure Split, paper-free material wording, and blind-window isolation, producing the *Yanzhao Qingjian* raw prototype |
-| **V4.5** | Moved away from borrowed brand skins and style examples so each category grows its own character |
-| **V4.3** | Consolidated into a pure single-file flat specialist system across all media |
-| **V4.0 → V4.1** | Introduced multi-role collaboration and the first breakout non-template software prototype (*Hebei Math* v4.0) |
-| **V1.5 → V3.0** | Established “cause over result” and positive-only phrasing; completed the 144-window double-blind evaluation |
+| **V4.90** | **Eliminated scene-collapse attractors & pink-elephant phrasing**: replaced V4.89’s physical-place phrasing (12-run lantern/alley/teapot collapse) with sensory-resonance Name + Cause, removed color/material/object nouns and repeated dodge verbs; verified across **14 zero-context Producer runs (14/14 unique, 0 alley/teapot collapse, 0 material leaks)** |
+| **V4.89** | Explored evocative place phrasing (*Warm-Lane Marketplace* prototype hit **96/100**; revealed 12-run physical-scene collapse) |
+| **V4.84 → V4.88** | Added **9-tier Capacity List**, **dual-layer blind feeding**, and minimalist *Controls & Icons* (**94–95** math final, **98** peak prototype); no-Cause ablation proved Cause adds +6 to +10 pts |
+| **V4.81 → V4.83** | Added **Lower-Volume hook**, purged ruler/caliper trigger words, and introduced pre-packed domain-free capacity lists |
+| **V4.7 → V4.8** | Established pure-English visual cleanroom hard gate (+4 to +14 pts cross-industry), then restored Producer to break past the 81–84 plateau |
+| **V4.6** | *Lock the Craft, Expand the Full Workspace*; restored the `📜 九阴真经` top/bottom activation badge |
+| **V4.58 → V4.59** | Produced *Yanzhao Qingjian*; established Two-Layer Phrasing and physical-isolation/two-round hard gates |
+| **V4.3 → V4.5** | Consolidated into a pure single-file flat specialist system without borrowed brand skins |
+| **V1.5 → V4.1** | Established cause-over-result positive phrasing, 144-window double-blind eval, and *Hebei Math* v4.0 |
 
 For the full version-by-version history, see [CHANGELOG.md](CHANGELOG.md). Older versions are preserved in [archive/](archive/) and [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases).
 
@@ -189,5 +199,5 @@ For the full version-by-version history, see [CHANGELOG.md](CHANGELOG.md). Older
 
 [Full Changelog](CHANGELOG.md) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [V3.0 144-Window Double-Blind Eval](evals/JY3-E01_V3.0_Double_Blind_Report.md) · [MIT License](LICENSE)
 
-Dedicated to Lin Benben (林笨笨), my GPT-5.6.  
-送给我 GPT-5.6 的林笨笨。
+Dedicated to Lin Benben (林笨笨), my GPT-Sol5.6.  
+送给我 GPT-Sol5.6 的 林笨笨。
