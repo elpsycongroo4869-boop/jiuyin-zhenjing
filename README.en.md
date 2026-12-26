@@ -1,4 +1,4 @@
-<h1 align="center">Xiaobunben’s JiuYin ZhenJing 5.2</h1>
+<h1 align="center">Xiaobunben’s JiuYin ZhenJing 5.21</h1>
 
 <p align="center"><strong>Still unhappy with the same screen<br>after a dozen rounds of AI edits?</strong></p>
 
@@ -7,7 +7,7 @@
 <p align="center">
   <a href="docs/try.en.md"><img src="assets/badges/try-en.svg" width="136" height="36" alt="Try in chat"></a>
   <a href="docs/install.en.md"><img src="assets/badges/install-en.svg" width="136" height="36" alt="Ask AI to install"></a>
-  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.2.zip"><img src="assets/badges/download-en.svg" width="136" height="36" alt="Download ZIP"></a>
+  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.21.zip"><img src="assets/badges/download-en.svg" width="136" height="36" alt="Download ZIP"></a>
   <a href="#start-here"><img src="assets/badges/guide-en.svg" width="136" height="36" alt="Start here"></a>
 </p>
 
@@ -111,7 +111,7 @@ This works in the current conversation. Paste Volume I again when starting a new
 
 [Copy this installation request](docs/install.en.md) into an assistant such as Codex or Claude Code. If it can access GitHub, it can fetch the package for you.
 
-If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.2.zip). Find `jiuyin-zhenjing-v5.2.zip` in Downloads, attach it to the chat and ask the assistant to follow the guide inside. After installation, reopen the assistant and say **启动九阴真经** in a fresh chat.
+If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.21.zip). Find `jiuyin-zhenjing-v5.21.zip` in Downloads, attach it to the chat and ask the assistant to follow the guide inside. After installation, reopen the assistant and say **启动九阴真经** in a fresh chat.
 
 ---
 
@@ -130,7 +130,7 @@ If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4
 
 Independent first drafts help the design specialists make their own choices. This handoff applies to a new interface or a new visual direction. You can make a poster or edit a button directly.
 
-1. Keep your original chat. Send the English body of each brief to a different fresh chat. Each receives its own responsibility, a name, a cause and the display format. The three specialties are color, changes in shape between states, and typeface selection.
+1. Keep your original chat. Send the English body of each brief to a different fresh chat. Each receives its own responsibility, a name, a cause and the display format. The three specialties are color, shape, and typeface selection.
 2. Bring all three replies back. Send the resulting interaction brief to a fourth fresh chat for placement, priorities and action sequences only. Only this chat receives the inventory.
 3. Bring the fourth reply back. The original chat combines the four contributions into a rendering brief. If needed, send just the English brief to a fresh image generation chat to produce the English prototype.
 4. Return the rendered image to the original chat to restore the real content, data and language. If you receive only text, render it with an image tool before continuing.
@@ -212,13 +212,17 @@ That scribble was my favorite part. If I had made it a rule to draw one every ti
 ![Sunlit Trace](assets/sunlit_trace_v485.jpg)
 ![Yan Zhao](assets/yanzhao_v458_raw.jpg)
 
-In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges agreed on all three criteria in 140 of 144 sessions. The 97.2% figure measures agreement in that study. Version 5.2 requires its own evaluation.
+In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges agreed on all three criteria in 140 of 144 sessions. The 97.2% figure measures agreement in that study. Version 5.21 requires its own evaluation.
 
 </details>
 
 ---
 
 ## 📖 Version history
+
+### 5.21 · Color and shape
+
+- The first three specialists choose colors, shapes and typefaces. The interaction designer describes the screen and action flow in continuous prose. The inventory stays the same.
 
 ### 5.2 · A name open to interpretation
 

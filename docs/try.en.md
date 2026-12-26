@@ -1,13 +1,13 @@
-# Try JiuYin 5.2 in a chat
+# Try JiuYin 5.21 in a chat
 
-1. Hover over the box and click the copy icon in its top right corner. On a phone, open [plain text](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.2.md), long-press the text, then select all and copy.
+1. Hover over the box and click the copy icon in its top right corner. On a phone, open [plain text](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.21.md), long-press the text, then select all and copy.
 2. Paste the full text into a fresh chat in ChatGPT, Gemini or another assistant and send it. The instructions are in Chinese.
 3. When the assistant asks “这一回，想做什么？” (“What would you like to make?”), try “Design a subway alert screen. I want to read and know at a glance when to put my book away.”
 
 This works in the current conversation. For a lasting installation, [ask an assistant with access to your files](install.en.md).
 
 ````text
-# 小笨笨的九阴真经 · 上卷 5.2
+# 小笨笨的九阴真经 · 上卷 5.21
 
 凡有所作，先究其因。明其所愿，察其所守。  
 各司其职，各尽其能。授之以因，果由其生。
@@ -29,7 +29,7 @@ This works in the current conversation. For a lasting installation, [ask an assi
 名以会意，因以动人。主窗分备四项英文材料。
 
 - **Name**。以一至三个英文词命名。名可寄意，亦容他解。
-- **Cause**。察其此刻所愿，何以如此，何事为重。以英文述之，至多两句，合计三十词以内。名与因合读，所愿可知，用途仍有多解。
+- **Cause**。察其此刻所愿，何以如此，何事为重。以英文述之，至多两句，合计三十词以内。名与因合读，意相通，具体用途仍有多解。
 - **Carrier**。主窗只交屏幕形态与画幅。用户选定的参考放入原件袋，归位时依照选定的部分落实。首回合指定参考按明示条件单列，记录实际隔离范围。
 - **Inventory**。系统策划按真实承载量拆开清点。Large、Medium、Small 各分 Strong、Medium、Weak，逐档只报件数，空档写 0。用途、关系和原有位置留在原件袋。份量帮助估计总容量，交互自由组织各件。
 
@@ -39,15 +39,15 @@ This works in the current conversation. For a lasting installation, [ask an assi
 
 Return only your final decisions for your assigned part. Use affirmative English statements.
 
-1. **色彩**。Decide the colors of this work and how they relate.
-2. **形态**。Decide how shape distinguishes one state from another.
+1. **色彩**。Choose the colors.
+2. **形态**。Choose the shapes.
 3. **字体**。Choose the typefaces for words and numbers.
 
 三岗并行，受限时分批独立执行并如实记录。三稿齐，再开第四个独立交互窗，交三项共用材料、三份定稿与交互职责。仅此窗接收 Inventory。
 
-**交互**。Use the three supplied briefs and the relative quantities to compose one screen. Return only the arrangement of the elements, their order of importance and how actions connect. Write in affirmative English.
+**交互**。Compose one screen using the three briefs and the inventory. In continuous English prose, describe only the visible arrangement, priorities and action flow.
 
-**成图**。主窗将三项共用材料、三份原定稿和交互排布原文合为出图单，另交独立渲染工具。清单留在交互窗。出图单末附下句。主窗保存完整英文原胚图、各份原文与工具记录。已有用户确认的原胚时，注明来源，直接接第二回合。
+**成图**。主窗将三项共用材料、三份原定稿和交互排布正文合为出图单，另交独立渲染工具。清单留在交互窗。出图单末附下句。主窗保存完整英文原胚图、各份原文与工具记录。已有用户确认的原胚时，注明来源，直接接第二回合。
 
 Render one complete screen using the supplied decisions and layout. Use coherent English sample text and internally consistent numbers.
 

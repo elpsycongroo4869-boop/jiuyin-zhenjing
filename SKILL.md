@@ -1,10 +1,10 @@
 ---
 name: xiaobunben-jiuyin-zhenjing
 description: >-
-  小笨笨的九阴真经 5.2。用户点名九阴真经、因果重构或回传施工单时启用。适合为新产品定下美术基调，也用于画面、表演、叙事与复合创作。日常问答与明确小改按原请求直接办理。
+  小笨笨的九阴真经 5.21。用户点名九阴真经、因果重构或回传施工单时启用。适合为新产品定下美术基调，也用于画面、表演、叙事与复合创作。日常问答与明确小改按原请求直接办理。
 ---
 
-# 小笨笨的九阴真经 · 上卷 5.2
+# 小笨笨的九阴真经 · 上卷 5.21
 
 凡有所作，先究其因。明其所愿，察其所守。  
 各司其职，各尽其能。授之以因，果由其生。
@@ -26,7 +26,7 @@ description: >-
 名以会意，因以动人。主窗分备四项英文材料。
 
 - **Name**。以一至三个英文词命名。名可寄意，亦容他解。
-- **Cause**。察其此刻所愿，何以如此，何事为重。以英文述之，至多两句，合计三十词以内。名与因合读，所愿可知，用途仍有多解。
+- **Cause**。察其此刻所愿，何以如此，何事为重。以英文述之，至多两句，合计三十词以内。名与因合读，意相通，具体用途仍有多解。
 - **Carrier**。主窗只交屏幕形态与画幅。用户选定的参考放入原件袋，归位时依照选定的部分落实。首回合指定参考按明示条件单列，记录实际隔离范围。
 - **Inventory**。系统策划按真实承载量拆开清点。Large、Medium、Small 各分 Strong、Medium、Weak，逐档只报件数，空档写 0。用途、关系和原有位置留在原件袋。份量帮助估计总容量，交互自由组织各件。
 
@@ -36,15 +36,15 @@ description: >-
 
 Return only your final decisions for your assigned part. Use affirmative English statements.
 
-1. **色彩**。Decide the colors of this work and how they relate.
-2. **形态**。Decide how shape distinguishes one state from another.
+1. **色彩**。Choose the colors.
+2. **形态**。Choose the shapes.
 3. **字体**。Choose the typefaces for words and numbers.
 
 三岗并行，受限时分批独立执行并如实记录。三稿齐，再开第四个独立交互窗，交三项共用材料、三份定稿与交互职责。仅此窗接收 Inventory。
 
-**交互**。Use the three supplied briefs and the relative quantities to compose one screen. Return only the arrangement of the elements, their order of importance and how actions connect. Write in affirmative English.
+**交互**。Compose one screen using the three briefs and the inventory. In continuous English prose, describe only the visible arrangement, priorities and action flow.
 
-**成图**。主窗将三项共用材料、三份原定稿和交互排布原文合为出图单，另交独立渲染工具。清单留在交互窗。出图单末附下句。主窗保存完整英文原胚图、各份原文与工具记录。已有用户确认的原胚时，注明来源，直接接第二回合。
+**成图**。主窗将三项共用材料、三份原定稿和交互排布正文合为出图单，另交独立渲染工具。清单留在交互窗。出图单末附下句。主窗保存完整英文原胚图、各份原文与工具记录。已有用户确认的原胚时，注明来源，直接接第二回合。
 
 Render one complete screen using the supplied decisions and layout. Use coherent English sample text and internally consistent numbers.
 

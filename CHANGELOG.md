@@ -4,6 +4,16 @@
 
 每次发布使用新的版本号，最新版本写在最上方。逐版记录改动前的问题、实际删改、保留的行为、验证范围和待观察的代价。同步正文、指南、下载文件名与首页摘要，保留旧版文件和标签。标签指向打包时的提交。早期合并记载的版本按提交历史回查。
 
+## 5.21 · 先选色与形
+
+[发布页](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/tag/v5.21) · [独立上卷](小笨笨的九阴真经-V5.21.md) · [完整安装包](dist/jiuyin-zhenjing-v5.21.zip) · [对比 5.2](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/compare/v5.2...v5.21)
+
+**缘由**　首轮创作者可以读出共同主题，具体用途仍有多解。此前色彩和形态回执兼做了布局与动效决定，交互回执还复述了清单标签。
+
+- 首轮职责缩为 Choose the colors. 与 Choose the shapes. 字体、制作人权限与九档清单照旧。真实状态仍在归位时交还。
+- 交互用连贯英文交付可见排布、主次和操作衔接。出图单取排布正文，原始记录另存。
+- 同题静态复测里，交互未复述档位，形态稿仍涉及位置。两组原胚都把因排成了可见文案。归位时仍可能沿用与当前状态不符的符号。尚未验证跨题稳定性与实际交互。
+
 ## 5.2 · 名可寄意，亦容他解
 
 [发布页](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/tag/v5.2) · [上卷原文](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/blob/v5.2/SKILL.md) · [对比 5.1.1](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/compare/v5.1.1...v5.2)
