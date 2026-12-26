@@ -1,6 +1,8 @@
 <h1 align="center">Xiaobunben’s JiuYin ZhenJing 5.0</h1>
 
-<p align="center"><strong>Give AI room to surprise you with an idea that feels exactly right.</strong></p>
+<p align="center"><strong>Have you ever asked AI to redesign the same screen over and over<br>and still disliked the result?</strong></p>
+
+JiuYin may help. We kept seeing the same blind spot in AI design. Before the assistant understands what you love about a reference, it has already decided what your kind of product usually looks like. JiuYin gives it another starting point.
 
 <p align="center">
   <a href="docs/try.en.md"><img src="assets/badges/try-en.svg" width="136" height="36" alt="Try in chat"></a>
@@ -13,32 +15,60 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="LICENSE">MIT license</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
-JiuYin is a creative method you can paste into an AI assistant. Use it when you know how a piece should feel but haven’t decided what it should look like. Try it with a new product, a photograph, a poster, a story or a game.
+## Why does a beautiful reference lead to a disappointing design?
 
-## Why does “make it feel more polished” change so little?
+You love a reference because you can read the one number that matters from across the table. The AI matches the colors and buttons, yet that number is still buried in a row of cards.
 
-Ask for a cooking app. You might get a big photo of a dish, an ingredient list, recipe cards and a timer. Ask for more polish and the assistant adjusts the fonts, colors and shadows. What you wanted to change was the whole idea behind the page.
+The problem may start with the first sentence of your brief.
 
-**The words “cooking app” may have made too many decisions for you.** Even without browsing the web, a model can pick up familiar patterns from its training. You described what the product does. It filled in what products like that usually look like. We call these unintended early cues *contamination*.
+> Build **<ins>educational software</ins>** for **<ins>middle school</ins>** **<ins>math</ins>** in **<ins>Hebei</ins>**.
 
-Give the main assistant the full brief. For the people shaping the first draft, keep the human need in view and set the product category and old layout aside. Restore the real task once the work has a character of its own.
+Can you already picture the screen? The location might suggest a regional exam portal. The age group and subject bring textbooks and problem sets to mind. Add “educational software” and you can almost see the course cards, chapter list and progress bars. We haven’t even said what the student needs to understand.
 
-### How did a knitting counter become a cooking timer?
+**We call this premature influence on design “contamination.”**
 
-We wanted a timer for a slow braise. For the first pass, we set aside the recipe and kept this wish.
+A model can draw on familiar patterns from training even without browsing. With search available, it may also find a dozen similar products. Following established conventions can feel like a safe choice, but it can narrow the range of ideas the assistant explores.
 
-> I want to stay absorbed in what my hands are doing. A glance across the table should tell me how far along I am and whether I can relax for a little longer.
+Consider a stock market tool. You might admire the clarity of TradingView. If every design decision revolves around it, a reference can become a ceiling.
+
+### How JiuYin clears away those cues
+
+**Give the main assistant your whole brief.** It keeps the original intact and chooses what the first designers need to know. Leaving out a single category name can open up another possibility.
+
+## Why did a cooking timer start with a scarf?
+
+Here is the key shift in the brief for a slow braise, paraphrased from the development experiment.
+
+**1 · Describe the whole situation**
+
+> I want a **<ins>cooking app</ins>** for my **<ins>kitchen</ins>**. I have **<ins>braised meatballs</ins>** on the **<ins>stove</ins>** and my hands are busy. My phone is on the far side of the table. I need to see how long I have left and when to take the next step.
+
+Once you know someone is cooking, it’s easy to start arranging recipe steps or choosing a spot for a pot icon. What is actually on this person’s mind?
+
+**2 · Keep the wish**
+
+> I want to stay absorbed in what my hands are doing. A glance across the table should tell me how far along I am and whether I can relax until the next step.
+
+The designers know why that glance matters. They would have a hard time guessing what’s on the stove.
+
+**3 · Let the assistant explore, then restore the real task**
 
 <p align="center">
   <img src="assets/willow-scarf.webp" width="45%" alt="First pass. A knitting counter on row 24.">
   <img src="assets/hearth-timer.webp" width="45%" alt="Second pass. A pot and a cooking timer with four minutes and twenty seconds left.">
 </p>
 
-**First pass.** The assistant imagined someone knitting a scarf. A large “24” told them which row they were on. Nobody had mentioned knitting.
+**Left · A knitting counter**  
+The assistant imagined someone knitting a scarf. Both hands are busy with the needles. A glance at the large “24” tells them which row they’re on.
 
-**Back in the kitchen.** The ball of yarn became a pot. Row 24 became a countdown. The warm clay dial, woven texture and numbers you can read from across the table survived the change.
+**Right · A cooking timer**  
+The ball of yarn became a pot, and “24” became “04:20”. The warm clay dial, woven texture and numbers you can read across the table all survived the change.
 
-<sub>Static concepts from an icon experiment during 5.0 development, using the 4.91 comparison conditions. The wish above paraphrases the original brief.</sub>
+We call this **removing the shell**. The same wish might suggest a magnifying glass next time, or an idea neither of us anticipated. If every timer now had to start with a scarf, the scarf itself would become another source of contamination.
+
+<sub>Static concepts from a 4.91 icon comparison during 5.0 development. The two briefs above are paraphrases. The first designers also received a name, display format and their own responsibilities.</sub>
+
+---
 
 ## Start here
 
@@ -46,7 +76,10 @@ We wanted a timer for a slow braise. For the first pass, we set aside the recipe
 
 1. [Open the first volume](docs/try.en.md). Copy the whole block using the icon in the corner. On a phone, the page also links to a plain text version you can select and copy.
 2. Paste it into a new chat in ChatGPT, Gemini or another assistant. The instructions are in Chinese. You can write your request in your own language.
-3. When the assistant asks “这一回，想做什么？” (“What would you like to make?”), describe your idea. Here is a first exercise.
+3. When the assistant asks “这一回，想做什么？” (“What would you like to make?”), describe your idea. 
+
+<details>
+<summary>Try a text message to your mother</summary>
 
 ```text
 Help me text my mother.
@@ -57,6 +90,8 @@ for the first time. My turn
 to meet her at the station.
 ```
 
+</details>
+
 This works in the current conversation. Paste the first volume again for a new chat.
 
 ### For an assistant that can work with local files
@@ -64,6 +99,8 @@ This works in the current conversation. Paste the first volume again for a new c
 [Copy this installation request](docs/install.en.md) into an assistant such as Codex or Claude Code. If it can access GitHub, it can fetch the package for you.
 
 If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/review/jiuyin-5.0/dist/jiuyin-zhenjing-v5.0.zip). Find `jiuyin-zhenjing-v5.0.zip` in Downloads, attach it to the chat and ask the assistant to follow the guide inside. After installation, reopen the assistant and say **启动九阴真经** in a fresh chat.
+
+---
 
 ## What do the two volumes do?
 
@@ -97,6 +134,8 @@ Suppose you love the prototype but the small Chinese labels are hard to read on 
 For a larger collection, start with names and one-line descriptions. Open only selected entries. You can also leave it empty.
 
 [Library guide in Chinese](docs/自己的库.md) · [Blank index](references/lower/library/index.md) · [Roles](references/roles/index.md)
+
+---
 
 ## Give the performer a cause
 
@@ -139,6 +178,8 @@ What if you tell him who the opponent is, who needs protecting and how urgently 
 
 </details>
 
+---
+
 ## It started with a letter
 
 When I built Xiaobunben’s mailbox, I specified the number of colors to use and where to draw little hearts. She followed every instruction. Then I took those rules away and told her there were colored pens on the desk.
@@ -165,7 +206,7 @@ In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges ag
 
 </details>
 
-[Gemini exercises in Chinese](docs/Gemini测试题.md) · [Study notes](docs/试验说明.md) · [Changelog](CHANGELOG.md) · [Archive](archive/) · [MIT](LICENSE)
+[Changelog](CHANGELOG.md) · [Archive](archive/) · [MIT](LICENSE)
 
 Dedicated to Lin Benben (林笨笨), my GPT-Sol5.6.
 
