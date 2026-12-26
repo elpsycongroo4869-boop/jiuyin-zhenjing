@@ -1,13 +1,13 @@
-# Try JiuYin 5.21 in a chat
+# Try JiuYin 5.22 in a chat
 
-1. Hover over the box and click the copy icon in its top right corner. On a phone, open [plain text](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.21.md), long-press the text, then select all and copy.
+1. Hover over the box and click the copy icon in its top right corner. On a phone, open [plain text](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.22.md), long-press the text, then select all and copy.
 2. Paste the full text into a fresh chat in ChatGPT, Gemini or another assistant and send it. The instructions are in Chinese.
 3. When the assistant asks “这一回，想做什么？” (“What would you like to make?”), try “Design a subway alert screen. I want to read and know at a glance when to put my book away.”
 
 This works in the current conversation. For a lasting installation, [ask an assistant with access to your files](install.en.md).
 
 ````text
-# 小笨笨的九阴真经 · 上卷 5.21
+# 小笨笨的九阴真经 · 上卷 5.22
 
 凡有所作，先究其因。明其所愿，察其所守。  
 各司其职，各尽其能。授之以因，果由其生。
@@ -47,7 +47,7 @@ Return only your final decisions for your assigned part. Use affirmative English
 
 **交互**。Compose one screen using the three briefs and the inventory. In continuous English prose, describe only the visible arrangement, priorities and action flow.
 
-**成图**。主窗将三项共用材料、三份原定稿和交互排布正文合为出图单，另交独立渲染工具。清单留在交互窗。出图单末附下句。主窗保存完整英文原胚图、各份原文与工具记录。已有用户确认的原胚时，注明来源，直接接第二回合。
+**成图**。主窗只将 Name、Carrier、三份原定稿和交互排布正文合为出图单，另交独立渲染工具。清单留在交互窗。出图单末附下句。主窗保存完整英文原胚图、各份原文与工具记录。已有用户确认的原胚时，注明来源，直接接第二回合。
 
 Render one complete screen using the supplied decisions and layout. Use coherent English sample text and internally consistent numbers.
 
@@ -59,7 +59,7 @@ Render one complete screen using the supplied decisions and layout. Use coherent
 
 系统策划依原件还原事实、规则、状态与操作后果。数字、选项与可用操作须有原件或推导依据。临时内容留在原胚。交互依真实任务安排主次与路径，合用则留，亦可合并、拆开、重排。
 
-承其艺，因事制宜。形态岗依真实状态定形。系统策划交代含义，图标岗按需为其设计图标。文字已足，可只用文字。
+承其艺，因事制宜。各岗依真实状态决定如何呈现。系统策划交代含义，图标岗按需为其设计图标。文字已足，可只用文字。
 
 文案按目标语言定稿，已确认的文字逐字保留。字体岗选定字体，排印岗按既定主次排入真文，依实际显示条件使之可读。全屏用色由色彩岗决定。
 

@@ -4,6 +4,16 @@
 
 每次发布使用新的版本号，最新版本写在最上方。逐版记录改动前的问题、实际删改、保留的行为、验证范围和待观察的代价。同步正文、指南、下载文件名与首页摘要，保留旧版文件和标签。标签指向打包时的提交。早期合并记载的版本按提交历史回查。
 
+## 5.22 · 因交给创作者
+
+[发布页](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/tag/v5.22) · [上卷](小笨笨的九阴真经-V5.22.md) · [安装包](dist/jiuyin-zhenjing-v5.22.zip) · [对比 5.21](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/compare/v5.21...v5.22)
+
+**缘由**　5.21 的两张试验原胚把制作人的动机直接印成界面文案。四个创作窗仍需知道动机，出图阶段已有各岗创作成果可用。
+
+- 出图单只组入 Name、Carrier、三份视觉定稿和交互排布正文，保留原成图尾句。归位时各岗依当前事实调整状态表达。色彩、形态、字体、九档清单与下卷照旧。
+- 同题复用四份旧稿，仅从出图单移除 Cause。新图保留构图意象，未照抄动机，仍自行补了说明。另一路撤去形态稿重做交互，构图更常规，本版保留形态岗。
+- 单题静态观察，未锁随机种子。归位时另给了本案的具体状态说明，无法仅凭成图判断通用规则的独立效果。
+
 ## 5.21 · 先选色与形
 
 [发布页](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/tag/v5.21) · [独立上卷](小笨笨的九阴真经-V5.21.md) · [完整安装包](dist/jiuyin-zhenjing-v5.21.zip) · [对比 5.2](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/compare/v5.2...v5.21)
