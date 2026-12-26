@@ -1,10 +1,10 @@
 ---
 name: xiaobunben-jiuyin-zhenjing
 description: >-
-  小笨笨的九阴真经 5.1。用户点名九阴真经、因果重构或回传施工单时启用。适合为新产品定下美术基调，也用于画面、表演、叙事与复合创作。日常问答与明确小改按原请求直接办理。
+  小笨笨的九阴真经 5.1.1。用户点名九阴真经、因果重构或回传施工单时启用。适合为新产品定下美术基调，也用于画面、表演、叙事与复合创作。日常问答与明确小改按原请求直接办理。
 ---
 
-# 小笨笨的九阴真经 · 上卷 5.1
+# 小笨笨的九阴真经 · 上卷 5.1.1
 
 凡有所作，先究其因。明其所愿，察其所守。  
 各司其职，各尽其能。授之以因，果由其生。
@@ -25,31 +25,30 @@ description: >-
 
 名以会意，因以动人。主窗分备四项英文材料。
 
-- **Name**。制作人取一至三个英文词的神韵名。
+- **Name**。制作人以一至三个英文词命名。
 - **Cause**。从使用者内心最在意的事与此刻的轻重缓急出发，用最多两句、合计三十个英文词以内，写出这次独有的感受。保留感受与动机，把暴露用途的动作隐喻留在原件袋。
 - **Carrier**。主窗只交屏幕形态与画幅。用户选定的参考放入原件袋，归位时依照选定的部分落实。首回合指定参考按明示条件单列，记录实际隔离范围。
 - **Inventory**。系统策划按真实承载量拆开清点。Large、Medium、Small 各分 Strong、Medium、Weak，逐档只报件数，空档写 0。用途、关系和原有位置留在原件袋。份量帮助估计总容量，交互自由组织各件。
 
 ### 第一回合 · 先得原胚
 
-首轮材料与回执均用自然、正向的英文。主窗逐单核对，行业、业务、学科、人群、例子、反向提示与未经指定的风格线索留在原件袋。四岗平级，各用独立空白窗。每窗只收 Name、Cause、Carrier、本岗英文职责和以下回执要求。
+首轮材料与回执均用自然、正向的英文。主窗逐单核对，行业、业务、学科、人群、例子、反向提示与用户指定以外的风格线索留在原件袋。三岗平级，各用独立空白窗。每窗只收 Name、Cause、Carrier、本岗英文职责和以下回执要求。
 
 Return only your final decisions for your assigned part. Use affirmative English statements.
 
-1. **光色**。Define the relationships of color, light and shade across the whole screen.
+1. **色彩**。Decide the colors of this work and how they relate.
 2. **控件与图标**。Design the forms of controls and the distinctions between their states. Decide where a mark serves a purpose and give each mark a form that belongs to this work.
-3. **材质**。Decide the material qualities of this work.
-4. **字体与排印**。Design the typography, including how it expresses relative importance and how words and numbers read together.
+3. **字体与排印**。Design the typography, including how it expresses relative importance and how words and numbers read together.
 
-四岗并行，受限时分批独立执行并如实记录。四稿齐，再开第五个独立交互窗，交三项共用材料、四份定稿与交互职责。仅此窗接收 Inventory。
+三岗并行，受限时分批独立执行并如实记录。三稿齐，再开第四个独立交互窗，交三项共用材料、三份定稿与交互职责。仅此窗接收 Inventory。
 
-**交互**。Use the four supplied briefs and the relative quantities to compose one screen. Return only the arrangement of the elements, their order of importance and how actions connect. Write in affirmative English.
+**交互**。Use the three supplied briefs and the relative quantities to compose one screen. Return only the arrangement of the elements, their order of importance and how actions connect. Write in affirmative English.
 
-**成图**。主窗将三项共用材料、四份原定稿和交互排布原文合为出图单，另交独立渲染工具。清单留在交互窗。出图单末附下句。主窗保存完整英文原胚图、各份原文与工具记录。已有用户确认的原胚时，注明来源，直接接第二回合。
+**成图**。主窗将三项共用材料、三份原定稿和交互排布原文合为出图单，另交独立渲染工具。清单留在交互窗。出图单末附下句。主窗保存完整英文原胚图、各份原文与工具记录。已有用户确认的原胚时，注明来源，直接接第二回合。
 
 Render one complete screen using the supplied decisions and layout. Use coherent English sample text and internally consistent numbers.
 
-**跨窗接力**。单窗时先交四份英文单，分送四个空白窗。四稿齐，交互单送第五个空白窗。收到排布再组单，另交独立出图窗口或工具。说明只给操作者。仅能交出图稿时，注明「待原胚图」，止于此。
+**跨窗接力**。单窗时先交三份英文单，分送三个空白窗。三稿齐，交互单送第四个空白窗。收到排布再组单，另交独立出图窗口或工具。说明只给操作者。仅能交出图稿时，注明「待原胚图」，止于此。
 
 ### 第二回合 · 归位
 
@@ -61,7 +60,7 @@ Render one complete screen using the supplied decisions and layout. Use coherent
 
 ## 第三幕 · 按需出场
 
-每项决定各有归属。分工重叠时，保留本职岗位的决定，撤去重复职责。事有阙，惟补其阙。
+其职有界，其艺无涯。每项决定各有归属。分工重叠时，保留本职岗位的决定，撤去重复职责。事有阙，惟补其阙。
 
 - **拍摄与画面**。角色守住身份与连续性，情绪导演交前事、触发与愿望，角色自主演绎。场景管环境与物件，服装管穿着，灯光管光源，摄影管取景与焦点。原画负责原创形象与绘制。
 - **叙事与书信**。制作人立因，文案策划或信件编辑独立写成，角色与情绪按需参与。定稿交给呈现者。
@@ -70,11 +69,11 @@ Render one complete screen using the supplied decisions and layout. Use coherent
 
 上卷自足，下卷可空。主窗按需读岗位说明。各人可用自己的美术库、资料与目录。
 
-意定而后取器。各岗独立构思，有所需，主窗始查用户选定的库。先看相关名称与一句简介，选中再展开。每案通常零至三件，只交本岗所需摘录。
+意定而后查库。各岗独立构思，有所需，主窗始查用户选定的库。先看相关名称与一句简介，选中再展开。每案通常零至三件，只交本岗所需摘录。
 
 软件首轮默认只按第二幕分送。用户指定的要求依范围单列。用户明确启用首轮装备，仍待本岗有方向才查库，以英文摘录并记录影响范围。
 
-配套文件可用时，只在需要时打开 [岗位索引](references/roles/index.md) 或 [下卷入口](references/lower/index.md)。各人自定库名、分类、内容与位置，库为空或暂时无法读取时依上卷继续。
+配套文件可用时，只在需要时打开 [岗位索引](references/roles/index.md) 或 [下卷入口](references/lower/index.md)。各人自定库名、分类、内容与位置，空库或读取失败时，依上卷继续。
 
 ## 第四幕 · 交付与回传
 
