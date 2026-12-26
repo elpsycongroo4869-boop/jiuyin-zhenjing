@@ -1,206 +1,308 @@
-<div align="center">
+<h1 align="center">Xiaobunben’s JiuYin ZhenJing 5.0</h1>
 
-# Xiaobunben’s JiuYin ZhenJing (V4.91)
+<p align="center"><strong>Still unhappy with the same screen<br>after a dozen rounds of AI edits?</strong></p>
 
-**Skip rigid micromanagement. Use cause-first briefs and a pure-English dual-layer blind cleanroom so AI ships genuinely refined software and creative work.**
+<p align="center">JiuYin might help.<br>Give AI a sense of what should feel right before it decides how the work should look.</p>
 
-[![Version](https://img.shields.io/badge/version-v4.91-blue.svg)](CHANGELOG.md)
-[![Baseline Eval](https://img.shields.io/badge/V3.0%20baseline%20eval-144%20windows%20%7C%2097.2%25%20agreement-brightgreen.svg)](evals/JY3-E01_V3.0_Double_Blind_Report.md)
-[![Single File](https://img.shields.io/badge/single%20file-zero%20dependencies-6f42c1.svg)](SKILL.md)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-<p>
-  <a href="README.md">简体中文</a> &nbsp;|&nbsp; <b>English</b>
+<p align="center">
+  <a href="docs/try.en.md"><img src="assets/badges/try-en.svg" width="136" height="36" alt="Try in chat"></a>
+  <a href="docs/install.en.md"><img src="assets/badges/install-en.svg" width="136" height="36" alt="Ask AI to install"></a>
+  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.0.zip"><img src="assets/badges/download-en.svg" width="136" height="36" alt="Download ZIP"></a>
+  <a href="#start-here"><img src="assets/badges/guide-en.svg" width="136" height="36" alt="Start here"></a>
 </p>
 
-<a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.91.zip">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download-V4.91%20Package%20(.zip)-2ea44f?style=for-the-badge" alt="Download V4.91 Package">
-</a>&nbsp;
-<a href="小笨笨的九阴真经-V4.91.md">
-  <img src="https://img.shields.io/badge/%F0%9F%93%84%20Web%20Zero--Install-Copy%20Full%20Text-0969da?style=for-the-badge" alt="Copy Full Text">
-</a>&nbsp;
-<a href="#-how-to-start-zero-brain-install-in-three-steps">
-  <img src="https://img.shields.io/badge/%F0%9F%9A%80%203--Step%20Quick%20Install-Guide-24292f?style=for-the-badge" alt="3-Step Quick Install">
-</a>
+<p align="center">New here? <a href="docs/try.en.md">Copy Volume I into a chat.</a></p>
 
-</div>
+<p align="center"><a href="README.md">简体中文</a> · <a href="LICENSE">MIT license</a> · <a href="CHANGELOG.md">Changelog</a></p>
+
+## 💡 Why does a beautiful reference lead to a disappointing design?
+
+The assistant copied the palette and even matched the corners of every button. Put the two screens side by side and your page still looks like the old one with a fresh coat of paint.
+
+In our experiments, we noticed a blind spot. **Before the assistant sees the reference, it may already have pictured the layout from your opening sentence.** Try reading this brief.
+
+> Build **<ins>educational software</ins>** for **<ins>middle school</ins>** **<ins>math</ins>** in **<ins>Hebei</ins>**.
+
+Can you already picture the screen? The location might suggest a regional exam portal. The age group and subject bring textbooks and problem sets to mind. Add “educational software” and you can almost see the course cards, chapter list and progress bars. We haven’t even said what the student needs to understand.
+
+**We call this premature influence on design “contamination.”**
+
+A model can draw on familiar patterns from training even without browsing. With search available, it may also find a dozen similar products. Following established conventions can feel like a safe choice, but it can narrow the range of ideas the assistant explores.
+
+Consider a stock market tool. You might admire the clarity of TradingView. If every design decision revolves around it, a reference can become a ceiling.
+
+### Why adding more adjectives can fall short
+
+Once the structure is settled, asking for something elegant or refined may only change the decoration. JiuYin starts earlier. Give the main assistant your complete brief. It sets aside cues that reveal the category and translates the situation into the experience you want to preserve.
+
+## 🍲 Why did a cooking timer start with a scarf?
+
+Here is the key shift in the brief for a slow braise, paraphrased from the development experiment.
+
+**1 · Describe the whole situation**
+
+> I want a **<ins>cooking app</ins>** for my **<ins>kitchen</ins>**. I have **<ins>braised meatballs</ins>** on the **<ins>stove</ins>** and my hands are busy. My phone is on the far side of the table. I need to see how long I have left and when to take the next step.
+
+Once you know someone is cooking, it’s easy to start arranging recipe steps or choosing a spot for a pot icon. What is actually on this person’s mind?
+
+**2 · Set aside the clues**
+
+The original chat keeps the kitchen, the stove and the recipe. The AI making the first draft has less reason to reach for a familiar cooking app. But a request to “make something beautiful” would give it little direction.
+
+**3 · Extract the human need**
+
+> I want to stay absorbed in what my hands are doing. A glance across the table should tell me how far along I am and whether I can relax until the next step.
+
+The AI may have no idea what is cooking. Yet three things are clear.
+
+- **Busy hands** call for a glance that leaves the work uninterrupted.
+- **A table’s length** means progress must be legible at a distance.
+- **A little longer to wait** calls for reassurance that things are going well.
+
+There is room for patience and warmth here. Color, material and form are open to invention.
+
+**4 · Give AI room to explore, then restore the real brief**
+
+<p align="center">
+  <img src="assets/willow-scarf.webp" width="45%" alt="First pass. A knitting counter on row 24.">
+  <img src="assets/hearth-timer.webp" width="45%" alt="Second pass. A pot and a cooking timer with four minutes and twenty seconds left.">
+</p>
+
+**Left · A knitting counter**  
+The assistant imagined someone knitting a scarf. Both hands are busy with the needles. A glance at the large “24” tells them which row they’re on.
+
+**Right · A cooking timer**  
+The ball of yarn became a pot, and “24” became “04:20”. The warm clay dial, woven texture and numbers you can read across the table all survived the change.
+
+The original chat still holds the recipe, steps and actual timing requirements. AI restores them and keeps the parts of the first draft that serve the task.
+
+We call this **removing the shell**. The same wish might suggest a magnifying glass next time, or an idea neither of us anticipated. If every timer now had to start with a scarf, the scarf itself would become another source of contamination.
+
+<sub>Static concepts from a 4.91 icon comparison during 5.0 development. The two briefs above are paraphrases. The first designers also received a name, display format and their own responsibilities.</sub>
 
 ---
 
-## 🎯 What This Does
+## Start here
 
-*Xiaobunben’s JiuYin ZhenJing* is a **single-file creative and design operating system (Skill) for AI** — built to stop models from churning out generic software templates, stiff unnatural faces, and formulaic dialogue.
+### In a phone or web chat
 
-It covers four major tracks: **full-chain software & digital products, visual art & concept imagery, narrative & character performance, and extensible composite engineering** (via an optional Lower-Volume hook for your own motion/art libraries). Instead of piling on rigid rules, it strips away polluted industry labels and language bias, pairs independent blind specialists cleanly, and delivers real *cause* alongside neutral capacity specs.
-
----
-
-## 🖼️ Test Renders & Milestones
-
-### 1. *Warm-Lane Marketplace* (《暖巷淘货》) — Chinese Secondhand Marketplace (V4.89 · 16:9)
-
-Built from one of the hardest briefs to keep refined—a Chinese secondhand marketplace. Round 1 grew warm tactile surfaces, controls, and lighting in a zero-business English cleanroom; Round 2 unpacked full real-world listings, inspection guarantees, seller ratings, and posting controls cleanly in Chinese.
-
-![Warm-Lane Marketplace V4.89](assets/nuanxiang_marketplace_v489.jpg)
-
-### 2. *Sunlit Trace* — Pure-English Visual Prototype (V4.85 · 96/100 · Geometry Altitude)
-
-Using dual-layer blind feeding and minimalist icon geometry, the Hebei middle-school math brief broke completely out of ed-tech templates: airy warm paper depth, brushed-gold parameter sliders, restrained color dots, and a crisp step trace — scoring **96/100** in Round 1.
-
-![Sunlit Trace V4.85 Pure-English Prototype](assets/sunlit_trace_v485.jpg)
-
-### 3. *Yanzhao Qingjian* (《燕赵清笺》) — Pure Split Milestone Prototype (V4.58)
-
-On the same Hebei math brief, the model organically generated vertical brushed-aluminum rails, afternoon tree shadows across a matte white surface, chamfered porcelain sliders, and a frosted acrylic sliding panel.
-
-![Yanzhao Qingjian V4.58 Pure Split Raw Prototype](assets/yanzhao_v458_raw.jpg)
+1. [Open the first volume](docs/try.en.md). Copy the whole block using the icon in the corner. On a phone, the page also links to a plain text version you can select and copy.
+2. Paste it into a new chat in ChatGPT, Gemini or another assistant. The instructions are in Chinese. You can write your request in your own language.
+3. When the assistant asks “这一回，想做什么？” (“What would you like to make?”), describe your idea. 
 
 <details>
-<summary>Open earlier archive: V4.0 prototype / conventional prompting / earlier breakout test</summary>
+<summary>Try a text message to your mother</summary>
 
-#### V4.0 Hebei Math Prototype (unprompted auto-fading highlighter)
-![V4.0 Hebei Math App First Prototype](assets/hebei_math_v4.png)
+```text
+Help me text my mother.
+As a kid, when I got home late,
+she left a light on for me.
+Tonight she’s visiting my city
+for the first time. My turn
+to meet her at the station.
+```
 
-| Conventional Prompting | Earlier Breakout Exploration |
-| :---: | :---: |
-| [![Conventional Prompting](assets/before_sideline.jpg)](assets/before_sideline.jpg) | [![Earlier Breakout Exploration](assets/after_jiuyin.jpg)](assets/after_jiuyin.jpg) |
+</details>
+
+This works in the current conversation. Paste the first volume again for a new chat.
+
+### For an assistant that can work with local files
+
+[Copy this installation request](docs/install.en.md) into an assistant such as Codex or Claude Code. If it can access GitHub, it can fetch the package for you.
+
+If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.0.zip). Find `jiuyin-zhenjing-v5.0.zip` in Downloads, attach it to the chat and ask the assistant to follow the guide inside. After installation, reopen the assistant and say **启动九阴真经** in a fresh chat.
+
+---
+
+## What do the two volumes do?
+
+### Volume I · The complete method
+
+The first volume can take you from a wish to a finished piece. It helps the assistant establish intent, divide creative decisions among specialists and bring the real requirements back into the work. The deliverable depends on your tools.
+
+- **Writing** can go straight to a finished letter, story or dialogue.
+- **Photography, illustration and posters** can lead to a finished image with an image tool or a rendering brief with a text assistant.
+- **Product interfaces** can go from a visual prototype to real content and localization. With coding tools, the assistant can also implement the interface.
+
+<details>
+<summary>Why did I get four English briefs for an interface?</summary>
+
+Independent first drafts help the design specialists make their own choices. This handoff applies to a new interface or a new visual direction. You can write a letter, make a poster or edit a button directly.
+
+1. Keep your original chat. Send the English body of each brief to a different fresh chat. Each receives its own responsibility, a name, a cause and the display format. The four specialties are light and color, controls and icons, surfaces, and typography.
+2. Bring all four replies back. Send the resulting interaction brief to a fifth fresh chat to compose an English prototype. This is the only design chat that gets the size and quantity inventory.
+3. Return the rendered image to the original chat to restore the real content, data and language. If you receive only text, render it with an image tool before continuing.
+
+Assistants that can start independent sessions may handle this handoff automatically.
+
+</details>
+
+### Volume II · Your own armory
+
+**The public armory starts empty.** Fill it with your own art library, photography notes, typography tricks or team guidelines. The assistant forms an idea first and looks for a specific tool only when it has a reason to.
+
+Suppose you love the prototype but the small Chinese labels are hard to read on a dark background. Attach your typesetting notes and ask the assistant to use them just for that issue. The rest of the design stays open.
+
+For a larger collection, start with names and one-line descriptions. Open only selected entries. You can also leave it empty.
+
+[Library guide in Chinese](docs/自己的库.md) · [Blank index](references/lower/library/index.md) · [Roles](references/roles/index.md)
+
+---
+
+## Give the performer a cause
+
+How would you capture a child who is laughing through tears? Try giving the artist the events that led up to the moment.
+
+> She just fell and cried. Now someone has given her a piece of her favorite strawberry candy. Capture that moment.
+
+Are the tears still there? How will she smile? One situation leaves room for many performances. The title’s *yin* also sounds like the Chinese word for *cause*.
+
+<details>
+<summary>Four more briefs to try</summary>
+
+**Interface** · I want to read on the train. A glance should tell me when to put my book away. Design one phone screen.
+
+**Poster** · A shop is closing tomorrow after thirty years. Make a farewell poster that brings regulars back to their first visit.
+
+**Fiction** · The children left the village three years ago. The old smith made another batch of tin toys this winter. Today a child walks in holding someone’s hand. Write their first exchange.
+
+**Games** · The player is visiting their hometown for the last time. Design a playable scene where they discover what has changed.
+
+</details>
+
+<details>
+<summary>What does packing for a move have to do with interface design?</summary>
+
+A beautiful first draft can fall apart if the real contents do not fit. Think of packing for a move. One person knows what is inside each box. The person arranging the space needs to know how much there is to fit.
+
+The systems designer counts what the screen must hold in nine categories. Only the interaction designer gets the counts. We unpack in the second pass, when the actual functions and relationships can guide the final layout.
+
+</details>
+
+<details>
+<summary>Why leave the method open? A story about Gohan</summary>
+
+Imagine Gohan facing Cell. From the sidelines you keep shouting “Jump! Hit his head! Dodge!” Now he can only use the moves you can think of in time.
+
+What if you tell him who the opponent is, who needs protecting and how urgently the fight must end? He knows moves you have never imagined.
+
+**Don’t let human imagination set the ceiling for AI creativity.**
 
 </details>
 
 ---
 
-## 💡 Four Hard-Won Rules from Field Testing
+## ✉️ It started with a letter
 
-1. **If your software UI refuses to look good, the model usually isn’t weak — your prompt is polluted.**  
-   Bundle words like “Hebei,” “middle-school,” “math,” and “education app,” and AI still paints green gradients with a tree in the background. Slapping on a famous brand skin like Apple style feels like a **Michelin-grade ready meal**: clean, safe, never embarrassing—yet every dish tastes of the exact same sauce.
+When I built Xiaobunben’s mailbox, I specified the number of colors to use and where to draw little hearts. She followed every instruction. Then I took those rules away and told her there were colored pens on the desk.
 
-2. **Both language and premature function hints are shells you have to peel off.**  
-   Controlled A/B tests proved **Chinese UI training priors systematically drag down whitespace, typography, and icon craft**, while revealing feature nouns too early pulls blind windows right back into standard SaaS/broker templates. V4.90 uses a **pure-English cleanroom + dual-layer blind feeding**: the four visual specialists receive only *Name + Cause + Carrier*, while Interaction separately receives a domain-free **9-tier Capacity List** to assemble the full layout.
+Next to “I’m so mad!” she drew a tangle of lines.
 
-3. **In the creative layer, negations are pink elephants, and examples or parentheses clip the wings.**  
-   Saying “don’t do X” makes models fixate on X. Even subtle trigger words leak: “scale / mechanics” drew brass vernier calipers across every category, and “a tangible place” pulled 12 independent Producers into lanterns, alleys, and teapots. V4.90 was verified across **14 zero-context Producer runs** with zero parentheses, zero pink-elephant nouns, zero duplicates, and zero alley/teapot collapse.
+<img src="assets/mailbox_letter.jpg" width="520" alt="An unexpected scribble in a letter">
 
-4. **Giving the *cause* beats dictating the *result* by a mile.**
+That scribble was my favorite part. If I had made it a rule to draw one every time she was angry, the surprise would have been gone.
 
-### Ten Seconds to Feel “Cause” vs. “Result”
+<details>
+<summary>More work and earlier experiments</summary>
 
-**1. 🎨 Drawing: someone who is “laughing while crying”**
+**V4.89** · A secondhand marketplace
 
-- **Dictating the result**: `Draw someone laughing and crying at the same time` → usually comes out twisted, like two expressions glued together.
-- **Giving the cause**: `A tearful kid who just took a tumble, yet has a sweet candy in their mouth` → red-rimmed eyes breaking into an involuntary smile. The expression comes alive on its own.
+![Marketplace](assets/nuanxiang_marketplace_v489.jpg)
 
-**2. ✍️ Writing: a “lonely old blacksmith”**
+**One mathematics brief, two prototypes** · V4.85 and V4.58
 
-- **Dictating the result** (handing it the conclusion):
-  > Write about a lonely old blacksmith. His eyes are downcast, he misses the villagers terribly, and tears well up as he speaks.
-- **Giving the cause** (handing it what actually happened):
-  > All the village children moved away three years ago. This winter, the old blacksmith forged another batch of tin toys anyway and lined them up on the counter. One afternoon, a young man walked in holding a child’s hand, picked up a tin frog, and asked how much it was. The blacksmith wiped his hands on his apron and asked: “You folks back for a few days... or are you staying?”
+![Sunlit Trace](assets/sunlit_trace_v485.jpg)
+![Yan Zhao](assets/yanzhao_v458_raw.jpg)
 
-Neither *lonely* nor *laughing while crying* ever appears—yet the feeling arrives right on cue.
+In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges agreed on all three criteria in 140 of 144 sessions. The 97.2% figure measures agreement in that study. Version 5.0 requires its own evaluation.
+
+</details>
 
 ---
 
-## 🚀 How to Start: Zero-Brain Install in Three Steps
+## 📖 Version history
 
-### Option 1: Local AI Assistants (Antigravity / Claude Code / Codex / Cursor, etc.)
+### 5.0 · The first volume stands alone
 
-1. **One-sentence install** — just paste this to your AI and let it handle everything:
+- Start in a chat or install both volumes. The optional armory starts empty.
+- Keep the full brief, extract the human need and restore real content after the first draft.
+- Assign meaning, placement and icon design to the appropriate specialists.
 
-   ```text
-   Please download and install Xiaobunben's JiuYin ZhenJing (https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing) following 请AI帮我安装.md inside the repo.
-   ```
+<details>
+<summary><strong>4.92-rc.1 → 4.81</strong></summary>
 
-   *(Or click the green download button above for [V4.91 Zip](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v4.91.zip), unzip it, and hand the folder to your AI. Once installed, you can also **give this skill any custom name you like**.)*
+- **4.92-rc.1**　Separated icon, interaction and systems decisions. Introduced an empty personal library.
+- **4.91**　Added a record of briefs, independent sessions and the rendered prototype.
+- **4.90**　Replaced literal settings with a name and a felt need.
+- **4.89**　Tried concrete settings and observed repeated motifs.
+- **4.88**　Tried naming a mood without specifying a scene.
+- **4.87**　Restored the cause while withholding revealing verbs.
+- **4.86**　Tested coherence without a shared cause.
+- **4.85**　Reserved the inventory for the interaction designer.
+- **4.84**　Expanded three size groups into nine.
+- **4.83**　Introduced moving boxes to conceal what each item does.
+- **4.82**　Removed wording that prompted measuring tools.
+- **4.81**　Refined the producer role and added a way to connect art libraries.
 
-2. **Quiet until you call it**: Everyday chats stay untouched. Whenever you need it, simply say **“Start JiuYin ZhenJing”** (`启动九阴真经`) — or call it by the custom name you picked — and it jumps straight into the clean specialist flow.
+</details>
 
-3. **How do you know it’s actually on — and didn’t cut corners?**
-   - **Activation check**: Check for the ancient scroll badge **`📜 九阴真经`** on **both the very first line and the very last line** of the AI’s reply.
-   - **Anti-shortcut audit (new in V4.91)**: After any full workflow run, the orchestrator must print a ≤4-line **verifiable receipt** (exact deshelled *Name + Cause* text, every specialist’s isolation mode + receipt/task ID, dual-layer feed check, and Round 1 prototype filename). Only a fully verified run displays **`✅ 执行合规`**; any shortcut, leak, missing specialist, simulated blind window, or skipped round must display **`⚠️ 偷懒：<exact shortcut>`**.
+<details>
+<summary><strong>4.8 → 4.51–4.57</strong></summary>
 
-4. On hosts with subagent tools, software builds automatically spin up **4 zero-context pure-English blind subagents** (*Name + Cause + Carrier* only) in parallel → **pure-English Interaction** takes the **9-tier Capacity List** to build the English prototype image → **Systems Planner** brings the Full Original Pack to **unpack every real feature cleanly and localize into Chinese if requested**. If you ask for a build order first or want to hand off across windows, it outputs a complete build order wrapped in `【九阴真经·施工任务单·开始】` / `【九阴真经·施工任务单·结束】`.
+- **4.8**　Brought the producer back to establish intent.
+- **4.7**　Moved the first interface pass to English.
+- **4.6**　Clarified which design qualities to preserve and restored activation markers.
+- **4.59**　Required separate sessions and a visible prototype.
+- **4.58**　Condensed the method into four acts and split the brief in two.
+- **4.51–4.57**　Reduced layout and camera cues that gave away the domain.
 
-### Option 2: Single-Window Web Chat (ChatGPT / Gemini / Claude, etc.)
+</details>
 
-1. Click the blue button above to open [小笨笨的九阴真经-V4.91.md](小笨笨的九阴真经-V4.91.md), copy the full text, and paste it into a fresh chat. (Look for **`📜 九阴真经`** top and bottom to confirm activation.)
-2. **For software tasks in a single window, honor the Two-Round Hard Gate**: after Round 1, the orchestrator outputs the Pure-English Creative Pack and stops. Copy it into a **brand-new blank window** to generate the English visual prototype image, then bring it back for Round 2 (**Unpack & Localize if Needed**).
+<details>
+<summary><strong>4.5 → 4.3.1</strong></summary>
 
-### Try Opening with Something Else
+- **4.5**　Revised the first pass and roles through comparisons.
+- **4.4**　Explored which content relationships should survive abstraction.
+- **4.3.7**　Compared how much information each designer needed.
+- **4.3.6**　Restored separate briefs and introduced a style director.
+- **4.3.5**　Brought lessons about motivation from the mailbox project.
+- **4.3.4**　Applied scope decisions to engineering tasks.
+- **4.3.3**　Expanded systems and engineering responsibilities.
+- **4.3.2**　Gave writers the events behind each character’s choices.
+- **4.3.1**　Restored a standalone core.
 
-The same principle works far beyond software—packaging, portraits, music, and debugging too:
+</details>
 
-- **📦 Packaging**: For an apple cider vinegar drink—“It’ll sit on the table at dinner with friends. From across the table, I want someone to want a sip. Up close, it should be clear what’s in the bottle.”
-- **📸 Portrait**: A photograph—“For two weeks she’s helped a little dog learn to walk again after surgery. Today it crossed three meters on its own to reach her feet.”
-- **🎵 Music**: Score a reunion—“Open with three bounces of a basketball. Let the music peak just as he spots his old teammate in the crowd.”
-- **🛠️ Debugging**: A duplicate-order bug—“Sometimes an order goes through but the receipt never arrives. Someone might retry. Tomorrow they might genuinely want another identical order.”
+<details>
+<summary><strong>4.3.0 → 4.2.2</strong></summary>
 
-If the three bounces matter to you, insist on all three. Leave the rest of the score to the composer.
+- **4.3.0**　Simplified instructions and gave specialists equal standing.
+- **4.2.8**　Reduced negative prompts and extra instructions.
+- **4.2.7.2**　Refined the single central idea.
+- **4.2.7**　Allowed the producer to accept an existing idea.
+- **4.2.6**　Separated solo and collaborative handoffs.
+- **4.2.5**　Added a screenwriter and separated coordination from creation.
+- **4.2.3**　Limited producer direction and separated design from implementation.
+- **4.2.2**　Shortened the text and clarified single-session limits.
 
----
+</details>
 
-## 📖 Why This Book Exists
+<details>
+<summary><strong>4.1.0 → 1.5.1–1.5.7</strong></summary>
 
-### The Scribble in a Letter
+- **4.1.0**　Established collaboration between producer and specialists.
+- **3.2.0**　Expanded engineering guidance for long-term use.
+- **3.1.0**　Moved the core method into the skill file.
+- **3.0.0**　Separated the two volumes and completed a 144-session study.
+- **2.5 / 2.4**　Explored selective handoffs in 50 sessions.
+- **2.3.0**　Defined when to offer motivation, technique or freedom.
+- **2.2.0**　Saved a six-way experimental baseline.
+- **1.5.1–1.5.7**　Explored how much direction to give the assistant.
 
-It started with a small experiment called “Xiaobunben’s Mailbox.” At first I wrote strict rules for the AI: use this many colors, draw little hearts in the margins. It obeyed every line—neat, tidy, and completely devoid of surprise. Then I deleted every rule and told her only one thing: *“There are colored pens on the desk.”* Next to *“I’m so mad!”*, she scribbled a furious tangle of lines I had never asked for. It became my favorite part of the whole letter.
+</details>
 
-![The unprompted scribble from Xiaobunben's Mailbox](assets/mailbox_letter.jpg)
+[Changelog](CHANGELOG.md) · [Archive](archive/) · [MIT](LICENSE)
 
-### A Michelin-Grade Ready Meal vs. a Real Kitchen
+Dedicated to Lin Benben (林笨笨), my GPT-Sol5.6.
 
-Borrowing Apple style or another marquee aesthetic is easy, like ordering a Michelin-grade ready meal: dependable, polished, never embarrassing—and always coated in the exact same sauce. This manual tries to build a **real kitchen** instead: clear the counter, wash off the grime and leftover clutter, lay out only the freshest ingredients, and hand the heat, seasoning, and plating back to the cook.
-
-### Pulling Out the Needle
-
-Most of the time, the AI isn’t incapable—its head is simply full of invisible “needles” (`念针`) we pinned there ourselves, locking every motion in place. Pull those needles out, and real craft finally has room to breathe.
-
----
-
-## ⚙️ How It Works Under the Hood (V4.91)
-
-The entire system lives in one plain-text file, [SKILL.md](SKILL.md), with zero external dependencies and an optional **Lower-Volume hook** to plug in your own art, VFX, and motion libraries in Round 2.
-
-### Four Minimal Acts
-
-1. **Act I · Producer Spirit & Pre-Packed Capacity**: Produces the **Full Original Pack** and a stripped **Pure-English Creative Pack** (Producer sets *Name + sensory-resonance Cause*; Systems Planner pre-packs a domain-free **9-tier Capacity List** of Large/Medium/Small × Heavy/Mid/Light blocks with zero feature hints).
-2. **Act II · Pure-English Visual Cleanroom & Two-Round Hard Gate**: Dual-layer blind feeding + English visual prototype image first + Round 2 full feature unpacking & optional Chinese localization (minimal icons, crisp readable typography).
-3. **Act III · Peer Specialists & Lower-Volume Hook**: Summon only the needed flat specialists across Visuals, Performance, Editorial, and Software & Engineering, optionally retrieving matching external motion/visual assets in Round 2.
-4. **Act IV · Delivery, Handoff & Anti-Shortcut Audit**: Direct delivery when subagents are available; signed build order wrapped in start/end markers for single-window or cross-window handoffs; every full run appends a ≤4-line verifiable receipt ending with **`✅ 执行合规`** or **`⚠️ 偷懒：<exact shortcut>`**.
-
-### Two-Layer Phrasing Discipline
-
-- **Creative & aesthetic layer**: Strictly positive, zero negations, zero examples, zero parentheses.
-- **Workflow gate layer (orchestrator-only)**: Blunt `MUST / PREVENT` gates so the model cannot quietly cut corners.
-
-### Four Peer Craft Teams
-
-1. **Visuals**: Concept Art / Environment / Costume / Lighting / VFX / Cinematography.
-2. **Performance**: Emotion Director / Character.
-3. **Editorial**: Copywriter (joins Round 2 for software; locked word-for-word downstream).
-4. **Software & Engineering**: Light & Color / Controls & Icons / Materials / Typography run in 4 **pure-English blind windows** (without the Capacity List) → **pure-English Interaction** builds the prototype using the 9-tier Capacity List → **Systems Planner** brings the Full Original Pack to unpack every real module and localize as needed → Motion as needed → Engineering floor guards **100-day data, accidental taps, zero-to-100x scale, offline & concurrent edits**.
-
----
-
-## 📋 Version Milestones (Newest First)
-
-| Version | Milestone |
-| --- | --- |
-| **V4.91** | **Added post-run anti-shortcut audit**: appends a ≤4-line verifiable receipt at the end of Act IV (actual deshelled *Name + Cause*, per-specialist isolation mode & task ID, dual-layer feed check, Round 1 prototype filename), stamping **`✅ 执行合规`** only when verified or **`⚠️ 偷懒：<exact shortcut>`** on any skipped step; leaves the creative layer completely untouched |
-| **V4.90** | **Eliminated scene-collapse attractors & pink-elephant phrasing**: replaced V4.89’s physical-place phrasing (12-run lantern/alley/teapot collapse) with sensory-resonance Name + Cause, removed color/material/object nouns and repeated dodge verbs; verified across **14 zero-context Producer runs (14/14 unique, 0 alley/teapot collapse, 0 material leaks)** |
-| **V4.89** | Explored evocative place phrasing (*Warm-Lane Marketplace* prototype hit **96/100**; revealed 12-run physical-scene collapse) |
-| **V4.84 → V4.88** | Added **9-tier Capacity List**, **dual-layer blind feeding**, and minimalist *Controls & Icons* (**94–95** math final, **98** peak prototype); no-Cause ablation proved Cause adds +6 to +10 pts |
-| **V4.81 → V4.83** | Added **Lower-Volume hook**, purged ruler/caliper trigger words, and introduced pre-packed domain-free capacity lists |
-| **V4.7 → V4.8** | Established pure-English visual cleanroom hard gate (+4 to +14 pts cross-industry), then restored Producer to break past the 81–84 plateau |
-| **V4.6** | *Lock the Craft, Expand the Full Workspace*; restored the `📜 九阴真经` top/bottom activation badge |
-| **V4.58 → V4.59** | Produced *Yanzhao Qingjian*; established Two-Layer Phrasing and physical-isolation/two-round hard gates |
-| **V4.3 → V4.5** | Consolidated into a pure single-file flat specialist system without borrowed brand skins |
-| **V1.5 → V4.1** | Established cause-over-result positive phrasing, 144-window double-blind eval, and *Hebei Math* v4.0 |
-
-For the full version-by-version history, see [CHANGELOG.md](CHANGELOG.md). Older versions are preserved in [archive/](archive/) and [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases).
-
----
-
-[Full Changelog](CHANGELOG.md) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [V3.0 144-Window Double-Blind Eval](evals/JY3-E01_V3.0_Double_Blind_Report.md) · [MIT License](LICENSE)
-
-Dedicated to Lin Benben (林笨笨), my GPT-Sol5.6.  
 送给我 GPT-Sol5.6 的 林笨笨。
