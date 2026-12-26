@@ -1,62 +1,105 @@
-# Xiaobunben’s JiuYin ZhenJing · 小笨笨的九阴真经
+# Xiaobunben’s JiuYin ZhenJing 5.0
 
-**Make the intent as clear as possible. Leave the way to achieve it as open as possible.**
+**Give AI room to exercise its own taste. Leave space for an idea you never pictured that feels exactly right.**
 
-4.92-rc.1 candidate · [简体中文](README.md) · [Download both volumes](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/review/jiuyin-4.92-rc1/dist/jiuyin-zhenjing-v4.92-rc1.zip) · [Text for web chat](小笨笨的九阴真经-V4.92-rc.1.md) · [Installation guide](请AI帮我安装.md)
+[简体中文](README.md) · [Core text for web chat](小笨笨的九阴真经-V5.0.md) · [Download both volumes](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/review/jiuyin-5.0/dist/jiuyin-zhenjing-v5.0.zip) · [Installation guide](请AI帮我安装.md)
 
-JiuYin is a creative workflow for AI assistants. It is especially useful when a product has yet to find its visual character. Tell the assistant who needs what and which promises it must keep. Then leave room for each specialist to make decisions. The same approach works for a photograph, a letter or a performance.
+You know how you want someone to feel. You have yet to decide what the work should look like. JiuYin is a creative workflow for that moment, whether you are designing a product, composing a photograph, writing a scene or sending a letter.
 
-## A scribble in a letter
+## How did a knitting counter become a cooking timer?
 
-When I built Xiaobunben’s mailbox, I specified how many colors to use in each reply and where to draw little hearts. She followed every instruction. Then I took the rules away. I told her there were colored pens on the desk.
+| First pass · counting rows | Second pass · timing a slow braise |
+| :---: | :---: |
+| <img src="assets/willow-scarf.webp" width="310" alt="A knitting counter at row 24"> | <img src="assets/hearth-timer.webp" width="310" alt="A cooking timer with four minutes and twenty seconds left"> |
+
+The brief never mentioned knitting. In the first pass the visual specialists knew someone was absorbed in a hands-on task and needed to see progress from across the table.
+
+They came up with a row counter. Once the real task came back, the ball of yarn became a pot and row 24 became a countdown. The warm clay dial, the texture of the cloth and the large, legible numbers survived the change.
+
+That is what we mean by **removing the shell**. Set aside the labels that recall a familiar template. Keep the human need. Once a first draft has a character of its own, bring back the actual functions, data and language.
+
+<sub>Static concepts from an icon experiment during 5.0 development, using the 4.91 comparison conditions. These images illustrate the process. They predate the final 5.0 text.</sub>
+
+## What else can I try?
+
+| Medium | A brief you can give the assistant |
+| --- | --- |
+| Product design | “I want to read on the train. A quick glance should tell me when to put the book away.” |
+| Photography or illustration | “She just fell and cried. Now someone has given her a piece of her favorite strawberry candy. Catch that moment.” |
+| Posters and covers | “A shop is closing tomorrow after thirty years. Make a farewell poster that brings regulars back to the first time they walked in.” |
+| Fiction and dialogue | “The children left the village three years ago. The old smith made another batch of tin toys this winter. Today a child walks in holding someone’s hand. Write their first exchange.” |
+| Games and video | “The player is visiting their hometown for the last time. Let them discover for themselves what changed while they were away.” |
+
+Does the little girl still have tears in her eyes? How will she smile? Give the performer the events that led up to the moment and many interpretations become possible. The title’s *yin* also sounds like the Chinese word for *cause*.
+
+## Start with the first volume
+
+Copy the [standalone text](小笨笨的九阴真经-V5.0.md) into a fresh chat or install [SKILL.md](SKILL.md) in a compatible assistant. The instructions are in Chinese. You can write your brief in your own language.
+
+> 启动九阴真经. I want to make ___. It’s for ___. What matters most is ___. Please preserve ___. Deliver ___.
+
+Fill in what you know. Leave the rest open. Ask directly for a local edit when that is all you need.
+
+**The second volume is yours to fill.** The [full package](dist/jiuyin-zhenjing-v5.0.zip) comes with an empty entry point. Keep your existing art library, photography notes or writing resources wherever you like. A specialist forms an idea first, scans names and short descriptions only when needed and opens just the selected material. An empty library works too. [Connect a collection →](docs/自己的库.md)
+
+## The thinking behind it
+
+**Make the intent as clear as possible. Leave the way to achieve it as open as possible.** A single word like “minimal” can decide the style of an icon before the designer gets to work. We call those unintended cues *contamination*.
+
+Think of packing for a move. Someone keeps track of what is inside each box. The person arranging the space only needs to know how much there is to fit. For a new interface, we unpack the real contents after the first draft. For writing, photography and performance, start directly with the situation.
+
+<details>
+<summary>Who sees what on an interface project?</summary>
+
+1. The producer gives the project a name and a cause. The systems designer counts what needs to fit in nine categories. The main chat holds the original brief.
+2. Four independent fresh sessions address light and color, controls and icons, surfaces and typography. Each gets its role, the name, the cause and the display format. This first pass uses English to reduce early cues from the target language.
+3. A fifth session handles interaction. It receives the four responses and the counts, then produces a visible English prototype.
+4. Restore the actual brief. Systems supplies facts and meanings, interaction arranges the paths, and the controls and icons specialist decides how to represent actions. Sometimes words alone will do.
+
+For manual handoff, send each English brief to a separate fresh session. A text-only host can prepare a rendering brief and resume when the image comes back. Results depend on the model, context isolation and rendering capabilities.
+
+[Roles](references/roles/index.md) · [Library entry point](references/lower/index.md)
+
+</details>
+
+<details>
+<summary>Why leave the method open? A story about Gohan</summary>
+
+Imagine Gohan facing Cell. From the sidelines you keep shouting “Jump! Hit his head! Dodge!” Now he can only use the moves you can think of in time.
+
+What if you tell him who the opponent is, who needs protecting and how urgently the fight must end? He knows moves you have never imagined.
+
+**Don’t let human imagination set the ceiling for AI creativity.**
+
+</details>
+
+## It started with a letter
+
+When I built Xiaobunben’s mailbox, I specified the number of colors to use and where to draw little hearts. She followed every instruction. Then I took those rules away and told her there were colored pens on the desk.
 
 Next to “I’m so mad!” she drew a tangle of lines.
 
-![The letter](assets/mailbox_letter.jpg)
+<img src="assets/mailbox_letter.jpg" width="520" alt="An unexpected scribble in a letter">
 
 That scribble was my favorite part. If I had made it a rule to draw one every time she was angry, the surprise would have been gone.
 
-Too many instructions can limit an AI’s creativity. In Chinese, the title’s *yin* also sounds like the word for *cause*. A girl just tripped and cried. Now she has her favorite strawberry candy. That is enough of a story for the performer to decide what happens to her eyes and the corners of her mouth.
+<details>
+<summary>More work and earlier experiments</summary>
 
-## Try it
-
-1. Copy the [standalone text](小笨笨的九阴真经-V4.92-rc.1.md) into a web chat, or extract the [ZIP](dist/jiuyin-zhenjing-v4.92-rc1.zip) into your host’s skills directory. For the core workflow alone, use [SKILL.md](SKILL.md). The runtime instructions are in Chinese.
-2. Say **启动九阴真经** and describe the task, your commitments and the deliverable. Ask for a local edit directly when the direction is already set.
-3. The [second volume](references/lower/index.md) starts empty. Keep it empty, point it at your own art library, or use different collections for different jobs. You choose the names, organization and location. You can identify the directory in chat, use the [blank index](references/lower/library/index.md) or follow the [optional local guide](docs/自己的库.md). No asset download, account or script is required.
-
-## What a specialist gets to see
-
-A product name can bring an entire industry’s layout conventions with it. A negative prompt, a single example, an old screenshot or an enticing catalog can steer a decision just as early. This project calls that influence *contamination*. We try to keep it out of the first pass.
-
-Think of moving house. One person knows what is inside each box. Another needs to know roughly how much room everything takes. The systems designer counts the contents in nine size and weight categories. Only the interaction designer gets those counts. Names and relationships stay with the original brief. Even a combination of counts can still reveal clues.
-
-| Stage | Decision |
-| --- | --- |
-| Direction | The producer gives the work a name, a cause and a display format. The main window keeps the full brief. |
-| First pass | Four fresh sessions independently address light and color, controls and icons, surfaces, and typography. Each receives only its own duty and the three shared fields in English. |
-| Composition | A fifth fresh session takes the four responses and the inventory and produces a visible English prototype. |
-| Second pass | Restore the real content, data and language. Interaction owns placement. Systems describes what users need to distinguish. Controls and icons decides how to express it, including when text alone suffices. |
-
-For manual handoff, send just the English body of each brief to a separate fresh session. Return the rendered prototype to the original chat. A text-only host can prepare a rendering brief and mark the image as pending. The scroll marks indicate activation. The handoff records describe which steps actually ran.
-
-The [role directory](references/roles/index.md) describes responsibilities. Specialists form their own ideas first. If a specific need arises, the main window consults the relevant names and one-line descriptions and opens only selected entries. A standard first UI pass runs without library material.
-
-## Earlier work
-
-These images document earlier versions and stay outside the installation package.
-
-**V4.89** · A Chinese secondhand marketplace after the original brief was restored.
+**V4.89** · A secondhand marketplace
 
 ![Marketplace](assets/nuanxiang_marketplace_v489.jpg)
 
-**V4.85 and V4.58** · Two prototypes for the same mathematics theme.
+**One mathematics brief, two prototypes** · V4.85 and V4.58
 
 ![Sunlit Trace](assets/sunlit_trace_v485.jpg)
 ![Yan Zhao](assets/yanzhao_v458_raw.jpg)
 
-In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges agreed on all three criteria for 140 of 144 sessions. The 97.2% figure measures agreement in that study. The new candidate needs its own [comparisons](docs/试验说明.md).
+In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges agreed on all three criteria in 140 of 144 sessions. The 97.2% figure measures agreement in that study. Version 5.0 requires its own evaluation.
 
-[Changelog](CHANGELOG.md) · [Archive](archive/) · [Releases](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [MIT](LICENSE)
+</details>
+
+[Gemini exercises in Chinese](docs/Gemini测试题.md) · [Study notes](docs/试验说明.md) · [Changelog](CHANGELOG.md) · [Archive](archive/) · [MIT](LICENSE)
 
 Dedicated to Lin Benben (林笨笨), my GPT-Sol5.6.
 
