@@ -131,8 +131,9 @@ If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4
 Independent first drafts help the design specialists make their own choices. This handoff applies to a new interface or a new visual direction. You can make a poster or edit a button directly.
 
 1. Keep your original chat. Send the English body of each brief to a different fresh chat. Each receives its own responsibility, a name, a cause and the display format. The four specialties are light and color, controls and icons, surfaces, and typography.
-2. Bring all four replies back. Send the resulting interaction brief to a fifth fresh chat to compose an English prototype. This is the only design chat that gets the size and quantity inventory.
-3. Return the rendered image to the original chat to restore the real content, data and language. If you receive only text, render it with an image tool before continuing.
+2. Bring all four replies back. Send the resulting interaction brief to a fifth fresh chat for placement, priorities and action sequences only. Only this chat receives the inventory.
+3. Bring the fifth reply back. The original chat combines the five contributions into a rendering brief. If needed, send just the English brief to a fresh image generation chat to produce the English prototype.
+4. Return the rendered image to the original chat to restore the real content, data and language. If you receive only text, render it with an image tool before continuing.
 
 Assistants that can start independent sessions may handle this handoff automatically.
 
@@ -221,6 +222,7 @@ In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges ag
 
 ### 5.0 · The first volume stands alone
 
+- The producer supplies only the name and cause. Specialists carry their own decisions into the second pass and consult the armory only once they have a direction.
 - Start in a chat or install both volumes. The optional armory starts empty.
 - Keep the full brief, extract the human need and restore real content after the first draft.
 - Assign meaning, placement and icon design to the appropriate specialists.
