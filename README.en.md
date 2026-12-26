@@ -1,64 +1,130 @@
-# Xiaobunben’s JiuYin ZhenJing 5.0
+<h1 align="center">Xiaobunben’s JiuYin ZhenJing 5.0</h1>
 
-**Give AI room to exercise its own taste. Leave space for an idea you never pictured that feels exactly right.**
+<p align="center"><strong>Give AI room to surprise you with an idea that feels exactly right.</strong></p>
 
-[简体中文](README.md) · [Core text for web chat](小笨笨的九阴真经-V5.0.md) · [Download both volumes](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/review/jiuyin-5.0/dist/jiuyin-zhenjing-v5.0.zip) · [Installation guide](请AI帮我安装.md)
+<p align="center">
+  <a href="docs/try.en.md"><img src="assets/badges/try-en.svg" width="136" height="36" alt="Try in chat"></a>
+  <a href="docs/install.en.md"><img src="assets/badges/install-en.svg" width="136" height="36" alt="Ask AI to install"></a>
+  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/review/jiuyin-5.0/dist/jiuyin-zhenjing-v5.0.zip"><img src="assets/badges/download-en.svg" width="136" height="36" alt="Download ZIP"></a>
+  <a href="#start-here"><img src="assets/badges/guide-en.svg" width="136" height="36" alt="Start here"></a>
+</p>
 
-You know how you want someone to feel. You have yet to decide what the work should look like. JiuYin is a creative workflow for that moment, whether you are designing a product, composing a photograph, writing a scene or sending a letter.
+<p align="center">New here? <a href="docs/try.en.md">Copy Volume I into a chat.</a></p>
 
-## How did a knitting counter become a cooking timer?
+<p align="center"><a href="README.md">简体中文</a> · <a href="LICENSE">MIT license</a> · <a href="CHANGELOG.md">Changelog</a></p>
 
-| First pass · counting rows | Second pass · timing a slow braise |
-| :---: | :---: |
-| <img src="assets/willow-scarf.webp" width="310" alt="A knitting counter at row 24"> | <img src="assets/hearth-timer.webp" width="310" alt="A cooking timer with four minutes and twenty seconds left"> |
+JiuYin is a creative method you can paste into an AI assistant. Use it when you know how a piece should feel but haven’t decided what it should look like. Try it with a new product, a photograph, a poster, a story or a game.
 
-The brief never mentioned knitting. In the first pass the visual specialists knew someone was absorbed in a hands-on task and needed to see progress from across the table.
+## Why does “make it feel more polished” change so little?
 
-They came up with a row counter. Once the real task came back, the ball of yarn became a pot and row 24 became a countdown. The warm clay dial, the texture of the cloth and the large, legible numbers survived the change.
+Ask for a cooking app. You might get a big photo of a dish, an ingredient list, recipe cards and a timer. Ask for more polish and the assistant adjusts the fonts, colors and shadows. What you wanted to change was the whole idea behind the page.
 
-That is what we mean by **removing the shell**. Set aside the labels that recall a familiar template. Keep the human need. Once a first draft has a character of its own, bring back the actual functions, data and language.
+**The words “cooking app” may have made too many decisions for you.** Even without browsing the web, a model can pick up familiar patterns from its training. You described what the product does. It filled in what products like that usually look like. We call these unintended early cues *contamination*.
 
-<sub>Static concepts from an icon experiment during 5.0 development, using the 4.91 comparison conditions. These images illustrate the process. They predate the final 5.0 text.</sub>
+Give the main assistant the full brief. For the people shaping the first draft, keep the human need in view and set the product category and old layout aside. Restore the real task once the work has a character of its own.
 
-## What else can I try?
+### How did a knitting counter become a cooking timer?
 
-| Medium | A brief you can give the assistant |
-| --- | --- |
-| Product design | “I want to read on the train. A quick glance should tell me when to put the book away.” |
-| Photography or illustration | “She just fell and cried. Now someone has given her a piece of her favorite strawberry candy. Catch that moment.” |
-| Posters and covers | “A shop is closing tomorrow after thirty years. Make a farewell poster that brings regulars back to the first time they walked in.” |
-| Fiction and dialogue | “The children left the village three years ago. The old smith made another batch of tin toys this winter. Today a child walks in holding someone’s hand. Write their first exchange.” |
-| Games and video | “The player is visiting their hometown for the last time. Let them discover for themselves what changed while they were away.” |
+We wanted a timer for a slow braise. For the first pass, we set aside the recipe and kept this wish.
 
-Does the little girl still have tears in her eyes? How will she smile? Give the performer the events that led up to the moment and many interpretations become possible. The title’s *yin* also sounds like the Chinese word for *cause*.
+> I want to stay absorbed in what my hands are doing. A glance across the table should tell me how far along I am and whether I can relax for a little longer.
 
-## Start with the first volume
+<p align="center">
+  <img src="assets/willow-scarf.webp" width="45%" alt="First pass. A knitting counter on row 24.">
+  <img src="assets/hearth-timer.webp" width="45%" alt="Second pass. A pot and a cooking timer with four minutes and twenty seconds left.">
+</p>
 
-Copy the [standalone text](小笨笨的九阴真经-V5.0.md) into a fresh chat or install [SKILL.md](SKILL.md) in a compatible assistant. The instructions are in Chinese. You can write your brief in your own language.
+**First pass.** The assistant imagined someone knitting a scarf. A large “24” told them which row they were on. Nobody had mentioned knitting.
 
-> 启动九阴真经. I want to make ___. It’s for ___. What matters most is ___. Please preserve ___. Deliver ___.
+**Back in the kitchen.** The ball of yarn became a pot. Row 24 became a countdown. The warm clay dial, woven texture and numbers you can read from across the table survived the change.
 
-Fill in what you know. Leave the rest open. Ask directly for a local edit when that is all you need.
+<sub>Static concepts from an icon experiment during 5.0 development, using the 4.91 comparison conditions. The wish above paraphrases the original brief.</sub>
 
-**The second volume is yours to fill.** The [full package](dist/jiuyin-zhenjing-v5.0.zip) comes with an empty entry point. Keep your existing art library, photography notes or writing resources wherever you like. A specialist forms an idea first, scans names and short descriptions only when needed and opens just the selected material. An empty library works too. [Connect a collection →](docs/自己的库.md)
+## Start here
 
-## The thinking behind it
+### In a phone or web chat
 
-**Make the intent as clear as possible. Leave the way to achieve it as open as possible.** A single word like “minimal” can decide the style of an icon before the designer gets to work. We call those unintended cues *contamination*.
+1. [Open the first volume](docs/try.en.md). Copy the whole block using the icon in the corner. On a phone, the page also links to a plain text version you can select and copy.
+2. Paste it into a new chat in ChatGPT, Gemini or another assistant. The instructions are in Chinese. You can write your request in your own language.
+3. When the assistant asks “这一回，想做什么？” (“What would you like to make?”), describe your idea. Here is a first exercise.
 
-Think of packing for a move. Someone keeps track of what is inside each box. The person arranging the space only needs to know how much there is to fit. For a new interface, we unpack the real contents after the first draft. For writing, photography and performance, start directly with the situation.
+```text
+Help me text my mother.
+As a kid, when I got home late,
+she left a light on for me.
+Tonight she’s visiting my city
+for the first time. My turn
+to meet her at the station.
+```
+
+This works in the current conversation. Paste the first volume again for a new chat.
+
+### For an assistant that can work with local files
+
+[Copy this installation request](docs/install.en.md) into an assistant such as Codex or Claude Code. If it can access GitHub, it can fetch the package for you.
+
+If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/review/jiuyin-5.0/dist/jiuyin-zhenjing-v5.0.zip). Find `jiuyin-zhenjing-v5.0.zip` in Downloads, attach it to the chat and ask the assistant to follow the guide inside. After installation, reopen the assistant and say **启动九阴真经** in a fresh chat.
+
+## What do the two volumes do?
+
+### Volume I · The complete method
+
+The first volume can take you from a wish to a finished piece. It helps the assistant establish intent, divide creative decisions among specialists and bring the real requirements back into the work. The deliverable depends on your tools.
+
+- **Writing** can go straight to a finished letter, story or dialogue.
+- **Photography, illustration and posters** can lead to a finished image with an image tool or a rendering brief with a text assistant.
+- **Product interfaces** can go from a visual prototype to real content and localization. With coding tools, the assistant can also implement the interface.
 
 <details>
-<summary>Who sees what on an interface project?</summary>
+<summary>Why did I get four English briefs for an interface?</summary>
 
-1. The producer gives the project a name and a cause. The systems designer counts what needs to fit in nine categories. The main chat holds the original brief.
-2. Four independent fresh sessions address light and color, controls and icons, surfaces and typography. Each gets its role, the name, the cause and the display format. This first pass uses English to reduce early cues from the target language.
-3. A fifth session handles interaction. It receives the four responses and the counts, then produces a visible English prototype.
-4. Restore the actual brief. Systems supplies facts and meanings, interaction arranges the paths, and the controls and icons specialist decides how to represent actions. Sometimes words alone will do.
+Independent first drafts help the design specialists make their own choices. This handoff applies to a new interface or a new visual direction. You can write a letter, make a poster or edit a button directly.
 
-For manual handoff, send each English brief to a separate fresh session. A text-only host can prepare a rendering brief and resume when the image comes back. Results depend on the model, context isolation and rendering capabilities.
+1. Keep your original chat. Send the English body of each brief to a different fresh chat. Each receives its own responsibility, a name, a cause and the display format. The four specialties are light and color, controls and icons, surfaces, and typography.
+2. Bring all four replies back. Send the resulting interaction brief to a fifth fresh chat to compose an English prototype. This is the only design chat that gets the size and quantity inventory.
+3. Return the rendered image to the original chat to restore the real content, data and language. If you receive only text, render it with an image tool before continuing.
 
-[Roles](references/roles/index.md) · [Library entry point](references/lower/index.md)
+Assistants that can start independent sessions may handle this handoff automatically.
+
+</details>
+
+### Volume II · Your own armory
+
+**The public armory starts empty.** Fill it with your own art library, photography notes, typography tricks or team guidelines. The assistant forms an idea first and looks for a specific tool only when it has a reason to.
+
+Suppose you love the prototype but the small Chinese labels are hard to read on a dark background. Attach your typesetting notes and ask the assistant to use them just for that issue. The rest of the design stays open.
+
+For a larger collection, start with names and one-line descriptions. Open only selected entries. You can also leave it empty.
+
+[Library guide in Chinese](docs/自己的库.md) · [Blank index](references/lower/library/index.md) · [Roles](references/roles/index.md)
+
+## Give the performer a cause
+
+How would you capture a child who is laughing through tears? Try giving the artist the events that led up to the moment.
+
+> She just fell and cried. Now someone has given her a piece of her favorite strawberry candy. Capture that moment.
+
+Are the tears still there? How will she smile? One situation leaves room for many performances. The title’s *yin* also sounds like the Chinese word for *cause*.
+
+<details>
+<summary>Four more briefs to try</summary>
+
+**Interface** · I want to read on the train. A glance should tell me when to put my book away. Design one phone screen.
+
+**Poster** · A shop is closing tomorrow after thirty years. Make a farewell poster that brings regulars back to their first visit.
+
+**Fiction** · The children left the village three years ago. The old smith made another batch of tin toys this winter. Today a child walks in holding someone’s hand. Write their first exchange.
+
+**Games** · The player is visiting their hometown for the last time. Design a playable scene where they discover what has changed.
+
+</details>
+
+<details>
+<summary>What does packing for a move have to do with interface design?</summary>
+
+A beautiful first draft can fall apart if the real contents do not fit. Think of packing for a move. One person knows what is inside each box. The person arranging the space needs to know how much there is to fit.
+
+The systems designer counts what the screen must hold in nine categories. Only the interaction designer gets the counts. We unpack in the second pass, when the actual functions and relationships can guide the final layout.
 
 </details>
 
