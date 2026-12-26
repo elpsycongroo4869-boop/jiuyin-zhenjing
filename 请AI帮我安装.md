@@ -4,7 +4,7 @@
 
 ## 复制这段话给助手
 
-点下方灰框右上角的复制图标。把整段话发给能操作电脑文件的助手，例如 Codex 或 Claude Code。
+点下方灰框右上角的复制图标。把整段话发给能操作电脑文件的助手，例如 Google Antigravity、Codex 或 Claude Code。
 
 ```text
 请从 GitHub 安装九阴真经 5.0。
@@ -37,6 +37,7 @@
 
 | 使用范围 | 放置位置 |
 | --- | --- |
+| Google Antigravity / Gemini CLI | 个人主目录下的 `.gemini/config/skills/` |
 | Codex 当前项目 | 项目里的 `.agents/skills/` |
 | Codex 当前用户 | 个人主目录下的 `.agents/skills/` |
 | Claude Code 当前项目 | 项目里的 `.claude/skills/` |

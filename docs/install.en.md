@@ -4,7 +4,7 @@
 
 ## If your assistant can manage files
 
-Copy this message into a local assistant such as Codex or Claude Code.
+Copy this message into a local assistant such as Google Antigravity, Codex, or Claude Code.
 
 ```text
 Install JiuYin 5.0 from GitHub.
@@ -29,7 +29,7 @@ Reopen the assistant. In a fresh chat, send **启动九阴真经**. You should s
 
 ## If you prefer to install manually
 
-Copy the folder named `xiaobunben-jiuyin-zhenjing` directly into the skills directory. For a single project, use the project’s `.agents/skills/` for Codex or `.claude/skills/` for Claude Code. To use the skill across projects, use the corresponding directory under your home folder. Check the documentation for other assistants.
+Copy the folder named `xiaobunben-jiuyin-zhenjing` directly into the skills directory. For a single project, use the project’s `.agents/skills/` for Codex or `.claude/skills/` for Claude Code. To use the skill across projects, use the corresponding directory under your home folder, or `.gemini/config/skills/` under your home folder for Google Antigravity / Gemini CLI. Check the documentation for other assistants.
 
 Open the copied folder. [SKILL.md](../SKILL.md) should be immediately inside, with version 5.0 at the top. Preserve older versions and personal collections outside the active skill directory before switching. Restart the assistant, open the right project and try the activation phrase above.
 
