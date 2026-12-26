@@ -1,4 +1,4 @@
-<h1 align="center">Xiaobunben’s JiuYin ZhenJing 5.0</h1>
+<h1 align="center">Xiaobunben’s JiuYin ZhenJing 5.1</h1>
 
 <p align="center"><strong>Still unhappy with the same screen<br>after a dozen rounds of AI edits?</strong></p>
 
@@ -7,7 +7,7 @@
 <p align="center">
   <a href="docs/try.en.md"><img src="assets/badges/try-en.svg" width="136" height="36" alt="Try in chat"></a>
   <a href="docs/install.en.md"><img src="assets/badges/install-en.svg" width="136" height="36" alt="Ask AI to install"></a>
-  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.0.zip"><img src="assets/badges/download-en.svg" width="136" height="36" alt="Download ZIP"></a>
+  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.1.zip"><img src="assets/badges/download-en.svg" width="136" height="36" alt="Download ZIP"></a>
   <a href="#start-here"><img src="assets/badges/guide-en.svg" width="136" height="36" alt="Start here"></a>
 </p>
 
@@ -111,7 +111,7 @@ This works in the current conversation. Paste Volume I again when starting a new
 
 [Copy this installation request](docs/install.en.md) into an assistant such as Codex or Claude Code. If it can access GitHub, it can fetch the package for you.
 
-If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.0.zip). Find `jiuyin-zhenjing-v5.0.zip` in Downloads, attach it to the chat and ask the assistant to follow the guide inside. After installation, reopen the assistant and say **启动九阴真经** in a fresh chat.
+If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.1.zip). Find `jiuyin-zhenjing-v5.1.zip` in Downloads, attach it to the chat and ask the assistant to follow the guide inside. After installation, reopen the assistant and say **启动九阴真经** in a fresh chat.
 
 ---
 
@@ -212,13 +212,18 @@ That scribble was my favorite part. If I had made it a rule to draw one every ti
 ![Sunlit Trace](assets/sunlit_trace_v485.jpg)
 ![Yan Zhao](assets/yanzhao_v458_raw.jpg)
 
-In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges agreed on all three criteria in 140 of 144 sessions. The 97.2% figure measures agreement in that study. Version 5.0 requires its own evaluation.
+In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges agreed on all three criteria in 140 of 144 sessions. The 97.2% figure measures agreement in that study. Version 5.1 requires its own evaluation.
 
 </details>
 
 ---
 
 ## 📖 Version history
+
+### 5.1 · A shorter Chinese brief
+
+- 授之以因，果由其生。 Give the AI a reason to care and let the result grow from it.
+- Classical Chinese conveys intent. Plain language spells out responsibilities and handoffs. The English design briefs are unchanged.
 
 ### 5.0 · The first volume stands alone
 

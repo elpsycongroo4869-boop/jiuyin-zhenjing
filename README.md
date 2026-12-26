@@ -7,13 +7,13 @@
 <p align="center">
   <a href="docs/上卷一键复制.md"><img src="assets/badges/try-zh.svg" alt="免安装试用" width="136" height="36"></a>
   <a href="请AI帮我安装.md"><img src="assets/badges/install-zh.svg" alt="请 AI 帮我安装" width="136" height="36"></a>
-  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.0.zip"><img src="assets/badges/download-zh.svg" alt="一键下载 ZIP" width="136" height="36"></a>
+  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.1.zip"><img src="assets/badges/download-zh.svg" alt="一键下载 ZIP" width="136" height="36"></a>
   <a href="#新手指南"><img src="assets/badges/guide-zh.svg" alt="新手指南" width="136" height="36"></a>
 </p>
 
 <p align="center">第一次用？<a href="docs/上卷一键复制.md">复制上卷发给 AI</a> 就能开始。</p>
 
-<p align="center"><a href="CHANGELOG.md">版本 5.0</a> · <a href="LICENSE">MIT 开源</a> · <a href="README.en.md">English</a></p>
+<p align="center"><a href="CHANGELOG.md">版本 5.1</a> · <a href="LICENSE">MIT 开源</a> · <a href="README.en.md">English</a></p>
 
 ## 💡 为什么 AI 用不好参考图？
 
@@ -84,6 +84,10 @@ AI 很难从这句话猜到你在炖菜，却能读出三件事。
 
 第一轮，AI 有机会想出一只计行器。第二轮，最初的对话里还保存着菜名、步骤和真实的计时要求。AI 用它们重新安排内容，只继承第一稿里真正合用的手艺。
 
+> **授之以因，果由其生。**
+>
+> 让 AI 知道你为什么在意这一眼。至于怎样让你一眼就安心，留给它去想。
+
 **这就是脱壳。留住的是人想要的感觉，放开的是实现它的方式。**
 
 同样的烧菜软件，同一句愿望，再做一次，AI 也许会想到一把放大镜。只要人还能安心忙手上的事，抬眼就知道该不该动手，方向就没有丢。
@@ -100,7 +104,7 @@ AI 很难从这句话猜到你在炖菜，却能读出三件事。
 
 ### ① 在聊天里直接用
 
-1. 打开 **[上卷一键复制页](docs/上卷一键复制.md)**，点灰框右上角的复制图标。手机上也可以[打开纯文字版](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.0.md)，长按文字，选「全选」再「复制」。
+1. 打开 **[上卷一键复制页](docs/上卷一键复制.md)**，点灰框右上角的复制图标。手机上也可以[打开纯文字版](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.1.md)，长按文字，选「全选」再「复制」。
 2. 打开 ChatGPT、Gemini 或你常用的 AI，新建对话，粘贴并发送。
 3. 看到「这一回，想做什么？」就说出你的想法。
 
@@ -123,7 +127,7 @@ AI 很难从这句话猜到你在炖菜，却能读出三件事。
 如果你用的是能操作电脑文件的 AI 助手，**复制下面整段话发给它**。助手能访问 GitHub 时，你连下载按钮都不用找。
 
 ```text
-请从 GitHub 安装九阴真经 5.0。
+请从 GitHub 安装九阴真经 5.1。
 作者 elpsycongroo4869-boop
 仓库 jiuyin-zhenjing
 分支 main
@@ -134,7 +138,7 @@ AI 很难从这句话猜到你在炖菜，却能读出三件事。
 如果装不了，教我直接用上卷。
 ```
 
-如果助手打不开 GitHub，点 **[一键下载 ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.0.zip)**。在「下载」文件夹里找到 `jiuyin-zhenjing-v5.0.zip`，把文件交给助手，告诉它「请按包里的说明帮我安装」。
+如果助手打不开 GitHub，点 **[一键下载 ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.1.zip)**。在「下载」文件夹里找到 `jiuyin-zhenjing-v5.1.zip`，把文件交给助手，告诉它「请按包里的说明帮我安装」。
 
 安装后新开对话，说「启动九阴真经」。[查看安装步骤、手动安装和常见问题 →](请AI帮我安装.md)
 
@@ -245,13 +249,18 @@ AI 很难从这句话猜到你在炖菜，却能读出三件事。
 
 [更早的初稿](assets/hebei_math_v4.png) · [常规写法](assets/before_sideline.jpg) · [早期脱壳探索](assets/after_jiuyin.jpg)
 
-[V3.0 历史报告](evals/JY3-E01_V3.0_Double_Blind_Report.md)里的 97.2% 指两位评委在 144 个窗口中有 140 个窗口的三项判断完全一致。5.0 的效果需要单独实测。
+[V3.0 历史报告](evals/JY3-E01_V3.0_Double_Blind_Report.md)里的 97.2% 指两位评委在 144 个窗口中有 140 个窗口的三项判断完全一致。5.1 的效果需要单独实测。
 
 </details>
 
 ---
 
 ## 📖 版本日志
+
+### 5.1 · 文白合写
+
+- 心法用短句传意，数量、分工与接力步骤用白话写清。首轮英文职责保持原文。
+- [查看版本记录与两份 5.0 的区别](CHANGELOG.md)
 
 ### 5.0 · 上卷独立创作，下卷自备兵器
 
