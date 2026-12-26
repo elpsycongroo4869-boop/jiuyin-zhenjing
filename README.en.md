@@ -90,21 +90,22 @@ We call this **removing the shell**. The same wish might suggest a magnifying gl
 2. Paste it into a new chat in ChatGPT, Gemini or another assistant. The instructions are in Chinese. You can write your request in your own language.
 3. When the assistant asks “这一回，想做什么？” (“What would you like to make?”), describe your idea. 
 
-<details>
-<summary>Try a text message to your mother</summary>
+**Try a phone interface first.** This is the kind of work we’ve tested most.
 
 ```text
-Help me text my mother.
-As a kid, when I got home late,
-she left a light on for me.
-Tonight she’s visiting my city
-for the first time. My turn
-to meet her at the station.
+Design a phone screen for a
+subway stop alert. I want to
+read without missing my stop.
+Library is 3 stops away,
+about 8 minutes from now.
+Alert me one stop early.
+One glance should tell me
+when to put my book away.
 ```
 
-</details>
+If you receive four English briefs, keep the original chat open. The handoff instructions below explain what to do next.
 
-This works in the current conversation. Paste the first volume again for a new chat.
+This works in the current conversation. Paste Volume I again when starting a new project. Each handoff chat receives only its own English brief.
 
 ### For an assistant that can work with local files
 
@@ -118,16 +119,16 @@ If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4
 
 ### Volume I · The complete method
 
-The first volume can take you from a wish to a finished piece. It helps the assistant establish intent, divide creative decisions among specialists and bring the real requirements back into the work. The deliverable depends on your tools.
+**Start with an interface.** Volume I takes you from a visual draft to a screen with real content and the right language. Image generation and implementation depend on the tools available. You can also try illustration and posters.
 
-- **Writing** can go straight to a finished letter, story or dialogue.
-- **Photography, illustration and posters** can lead to a finished image with an image tool or a rendering brief with a text assistant.
-- **Product interfaces** can go from a visual prototype to real content and localization. With coding tools, the assistant can also implement the interface.
+**Where are the specialists?** The text you paste names the roles and summarizes their responsibilities. The full download includes [19 role descriptions](references/roles/index.md), separate from the optional armory. They describe how to work. Your assistant determines whether it can run separate sessions.
+
+**Writing is exploratory.** Volume I names a writer and a letter editor. The full [letter editor brief](references/roles/letter.md) adds questions about the sender, recipient and shared history. We have much less evidence about writing quality than about interface design.
 
 <details>
 <summary>Why did I get four English briefs for an interface?</summary>
 
-Independent first drafts help the design specialists make their own choices. This handoff applies to a new interface or a new visual direction. You can write a letter, make a poster or edit a button directly.
+Independent first drafts help the design specialists make their own choices. This handoff applies to a new interface or a new visual direction. You can make a poster or edit a button directly.
 
 1. Keep your original chat. Send the English body of each brief to a different fresh chat. Each receives its own responsibility, a name, a cause and the display format. The four specialties are light and color, controls and icons, surfaces, and typography.
 2. Bring all four replies back. Send the resulting interaction brief to a fifth fresh chat to compose an English prototype. This is the only design chat that gets the size and quantity inventory.
@@ -158,15 +159,11 @@ How would you capture a child who is laughing through tears? Try giving the arti
 Are the tears still there? How will she smile? One situation leaves room for many performances. The title’s *yin* also sounds like the Chinese word for *cause*.
 
 <details>
-<summary>Four more briefs to try</summary>
+<summary>Two more briefs for illustration and posters</summary>
 
-**Interface** · I want to read on the train. A glance should tell me when to put my book away. Design one phone screen.
+**Illustration** · A child has been measuring her height on the doorframe all year. Today she can reach the latch by herself. Draw the moment she realizes it.
 
 **Poster** · A shop is closing tomorrow after thirty years. Make a farewell poster that brings regulars back to their first visit.
-
-**Fiction** · The children left the village three years ago. The old smith made another batch of tin toys this winter. Today a child walks in holding someone’s hand. Write their first exchange.
-
-**Games** · The player is visiting their hometown for the last time. Design a playable scene where they discover what has changed.
 
 </details>
 

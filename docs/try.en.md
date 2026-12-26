@@ -2,7 +2,7 @@
 
 1. Hover over the box and click the copy icon in its top right corner. On a phone, open [plain text](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.0.md), long-press the text, then select all and copy.
 2. Paste the full text into a fresh chat in ChatGPT, Gemini or another assistant and send it. The instructions are in Chinese.
-3. When the assistant asks “这一回，想做什么？” (“What would you like to make?”), describe your idea in your own language.
+3. When the assistant asks “这一回，想做什么？” (“What would you like to make?”), try “Design a subway alert screen. I want to read and know at a glance when to put my book away.”
 
 This works in the current conversation. For a lasting installation, [ask an assistant with access to your files](install.en.md).
 
