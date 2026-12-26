@@ -1,13 +1,13 @@
-# Try JiuYin 5.1.1 in a chat
+# Try JiuYin 5.2 in a chat
 
-1. Hover over the box and click the copy icon in its top right corner. On a phone, open [plain text](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.1.1.md), long-press the text, then select all and copy.
+1. Hover over the box and click the copy icon in its top right corner. On a phone, open [plain text](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.2.md), long-press the text, then select all and copy.
 2. Paste the full text into a fresh chat in ChatGPT, Gemini or another assistant and send it. The instructions are in Chinese.
 3. When the assistant asks “这一回，想做什么？” (“What would you like to make?”), try “Design a subway alert screen. I want to read and know at a glance when to put my book away.”
 
 This works in the current conversation. For a lasting installation, [ask an assistant with access to your files](install.en.md).
 
 ````text
-# 小笨笨的九阴真经 · 上卷 5.1.1
+# 小笨笨的九阴真经 · 上卷 5.2
 
 凡有所作，先究其因。明其所愿，察其所守。  
 各司其职，各尽其能。授之以因，果由其生。
@@ -28,20 +28,20 @@ This works in the current conversation. For a lasting installation, [ask an assi
 
 名以会意，因以动人。主窗分备四项英文材料。
 
-- **Name**。制作人以一至三个英文词命名。
-- **Cause**。从使用者内心最在意的事与此刻的轻重缓急出发，用最多两句、合计三十个英文词以内，写出这次独有的感受。保留感受与动机，把暴露用途的动作隐喻留在原件袋。
+- **Name**。以一至三个英文词命名。名可寄意，亦容他解。
+- **Cause**。察其此刻所愿，何以如此，何事为重。以英文述之，至多两句，合计三十词以内。名与因合读，所愿可知，用途仍有多解。
 - **Carrier**。主窗只交屏幕形态与画幅。用户选定的参考放入原件袋，归位时依照选定的部分落实。首回合指定参考按明示条件单列，记录实际隔离范围。
 - **Inventory**。系统策划按真实承载量拆开清点。Large、Medium、Small 各分 Strong、Medium、Weak，逐档只报件数，空档写 0。用途、关系和原有位置留在原件袋。份量帮助估计总容量，交互自由组织各件。
 
 ### 第一回合 · 先得原胚
 
-首轮材料与回执均用自然、正向的英文。主窗逐单核对，行业、业务、学科、人群、例子、反向提示与用户指定以外的风格线索留在原件袋。三岗平级，各用独立空白窗。每窗只收 Name、Cause、Carrier、本岗英文职责和以下回执要求。
+首轮材料与回执均用自然、正向的英文。主窗逐单核对，足以辨明具体用途的线索、例子、反向提示与用户指定以外的风格线索留在原件袋。三岗平级，各用独立空白窗。每窗只收 Name、Cause、Carrier、本岗英文职责和以下回执要求。
 
 Return only your final decisions for your assigned part. Use affirmative English statements.
 
 1. **色彩**。Decide the colors of this work and how they relate.
-2. **控件与图标**。Design the forms of controls and the distinctions between their states. Decide where a mark serves a purpose and give each mark a form that belongs to this work.
-3. **字体与排印**。Design the typography, including how it expresses relative importance and how words and numbers read together.
+2. **形态**。Decide how shape distinguishes one state from another.
+3. **字体**。Choose the typefaces for words and numbers.
 
 三岗并行，受限时分批独立执行并如实记录。三稿齐，再开第四个独立交互窗，交三项共用材料、三份定稿与交互职责。仅此窗接收 Inventory。
 
@@ -59,7 +59,9 @@ Render one complete screen using the supplied decisions and layout. Use coherent
 
 系统策划依原件还原事实、规则、状态与操作后果。数字、选项与可用操作须有原件或推导依据。临时内容留在原胚。交互依真实任务安排主次与路径，合用则留，亦可合并、拆开、重排。
 
-承其艺，因事制宜。系统策划说清用户要分辨的含义。控件与图标岗逐处判断是否需要图形，再依实际含义决定其形。文字已充分表达时可直接用文字。文案策划按目标语言定稿。排印岗在实际显示条件下排入真内容，保证关键信息可读，尤其留意暗底小字、数字和长文本。已确认的文字逐字保留。
+承其艺，因事制宜。形态岗依真实状态定形。系统策划交代含义，图标岗按需为其设计图标。文字已足，可只用文字。
+
+文案按目标语言定稿，已确认的文字逐字保留。字体岗选定字体，排印岗按既定主次排入真文，依实际显示条件使之可读。全屏用色由色彩岗决定。
 
 ## 第三幕 · 按需出场
 
