@@ -1,28 +1,48 @@
 # 更新日志 · Changelog
 
+[首页更新摘要](README.md) · [全部正式发布](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases) · [提交历史](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/commits/main/)
+
+每次发布使用新的版本号，最新版本写在最上方。逐版记录改动前的问题、实际删改、保留的行为、验证范围和待观察的代价。同步正文、指南、下载文件名与首页摘要，保留旧版文件和标签。标签指向打包时的提交。早期合并记载的版本按提交历史回查。
+
 ## 5.2 · 名可寄意，亦容他解
+
+[发布页](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/tag/v5.2) · [上卷原文](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/blob/v5.2/SKILL.md) · [对比 5.1.1](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/compare/v5.1.1...v5.2)
+
+**缘由**　旧稿中，控件岗在不知道真实用途时就列出了具体操作和位置，字体岗也指定了文字颜色。直接缩小首轮任务，把需要真实含义的决定留到归位。
 
 - 名与因合读仍可对应多种用途。保留原有词数与制作人权限。
 - 撤去控件与图标合并岗。形态岗只管怎样以形辨状态。字体岗只选字体。色彩岗决定全屏用色。图标与排印待真实含义和文案归位再按需出场。
 - 首轮仍为三岗与第四交互窗。独立成图、九档清单和下卷取用顺序照旧。升级请保留旧版与个人资料，将新版装入干净目录。
 - [独立上卷](小笨笨的九阴真经-V5.2.md) · [完整安装包](dist/jiuyin-zhenjing-v5.2.zip)
 
+**验证范围**　已核对安装包、上卷副本和 20 份岗位说明的索引。空库、访问边界、按需读取、使用记录四项程序测试通过。仍需观察形态岗能否减少虚构操作，图标后移后能否延续首轮风格。
+
 ## 5.1.1 · 其职有界，其艺无涯
+
+[发布页](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/tag/v5.1.1) · [上卷原文](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/blob/v5.1.1/SKILL.md) · [对比 5.1](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/compare/v5.1...v5.1.1)
+
+**缘由**　旧稿里，光色和材质两岗都开始安排光源、阴影和空间层次。将首轮从四个视觉窗加交互窗改为三个视觉窗加交互窗，减少重复决定。保留拍摄用的灯光岗。
 
 - 撤去独立材质岗。岗位本身可能引出跨岗决定，先移除这一重叠来源，保留创作自由。若实测发现必要工作落空，再按具体缺口考虑新职责。
 - 色彩岗只决定色彩与相互关系。三份视觉定稿交第四窗排布，九档只交该窗。成图、归位、制作人输出上限与字体职责沿用 5.1。
 - 同步 [独立上卷](小笨笨的九阴真经-V5.1.1.md)、[完整安装包](dist/jiuyin-zhenjing-v5.1.1.zip)、岗位索引与中英文指南。升级请使用干净的新版文件夹。
 
+**待观察**　色彩措辞和岗位数量同时变化。仅凭前后成图，难以判断哪个改动起了作用。尤其要留意需要细致材质表现时是否有损失。
+
 ## 5.1 · 授之以因，果由其生
+
+[发布页](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/tag/v5.1) · [上卷原文](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/blob/v5.1/SKILL.md) · [对比 5.0 后续修订](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/compare/dd48cb14902bcb10ff2c816ef62217e4667a3e01...v5.1)
+
+**缘由**　希望减少解释文字，同时保留操作规则的准确性。文言用于传意，需精确执行的地方保留白话。正文字符数减少约 6%，尚未据此验证分词消耗或审美表现。
 
 - 上卷逐句取文言或白话。保留制作人输出上限、九档清单、独立窗口、归位和按需取库的规则。英文岗位职责原样保留。
 - 同步中英文首页、安装指南、复制页、[单文件上卷](小笨笨的九阴真经-V5.1.md)与[完整安装包](dist/jiuyin-zhenjing-v5.1.zip)。
 
-### 版本约定
-
-每次发布新修订都用未使用过的版本号，按改动递增次版本或补丁号。同步正文、安装说明、下载文件名与更新日志，保留旧版文件及标签。发布标签指向打包时的提交。版本相同的旧记录按提交号回查。
-
 ## 5.0 · 上卷独立使用，下卷按需接入
+
+[首发上卷](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/blob/v5.0/SKILL.md) · [后续修订上卷](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/blob/dd48cb14902bcb10ff2c816ef62217e4667a3e01/SKILL.md) · [对比两份 5.0](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/compare/v5.0...dd48cb14902bcb10ff2c816ef62217e4667a3e01)
+
+**同号说明**　首发对应标签 v5.0。后续修订沿用原号，查旧实验时可用交互职责辨别。首发让交互承担整屏描述，后续修订改为主窗汇集专岗原稿独立成图，以减少转述时丢掉的细节。
 
 - [5.0 后续修订 · dd48cb1](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/tree/dd48cb14902bcb10ff2c816ef62217e4667a3e01) 沿用了 5.0 号。[当时的安装包](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/raw/dd48cb14902bcb10ff2c816ef62217e4667a3e01/dist/jiuyin-zhenjing-v5.0.zip)。分工修订。制作人只交名字与因，保留原词数与九档。交互只交排布、主次和操作衔接，独立成图。材质不预设差异。归位承接本岗定稿，先有方向再查库。心法采用文白合写，首轮英文分喂。
 - [5.0 首发 · v5.0](https://github.com/elpsycongroo4869-boop/jiuyin-zhenjing/releases/tag/v5.0) 以 main 为安装入口。首页增加历代更新摘要，讲清去污、提炼意图和恢复真实内容三个步骤。
