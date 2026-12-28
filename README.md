@@ -13,6 +13,8 @@
 
 <p align="center">第一次用？<a href="docs/上卷一键复制.md">复制上卷发给 AI</a> 就能开始。</p>
 
+<p align="center">给 AI 主窗阅读：<a href="AI_GUIDE.md">AI 专用理解指南（English）</a> · 理解原理、执行边界与案例。</p>
+
 <p align="center"><a href="CHANGELOG.md">版本 5.22</a> · <a href="LICENSE">MIT 开源</a> · <a href="README.en.md">English</a></p>
 
 ## 💡 为什么 AI 用不好参考图？
