@@ -1,4 +1,4 @@
-<h1 align="center">Xiaobunben’s JiuYin ZhenJing 5.23</h1>
+<h1 align="center">Xiaobunben’s JiuYin ZhenJing 5.28</h1>
 
 <p align="center"><strong>Still unhappy with the same screen<br>after a dozen rounds of AI edits?</strong></p>
 
@@ -7,7 +7,7 @@
 <p align="center">
   <a href="docs/try.en.md"><img src="assets/badges/try-en.svg" width="136" height="36" alt="Try in chat"></a>
   <a href="docs/install.en.md"><img src="assets/badges/install-en.svg" width="136" height="36" alt="Ask AI to install"></a>
-  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.23.zip"><img src="assets/badges/download-en.svg" width="136" height="36" alt="Download ZIP"></a>
+  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.28.zip"><img src="assets/badges/download-en.svg" width="136" height="36" alt="Download ZIP"></a>
   <a href="#start-here"><img src="assets/badges/guide-en.svg" width="136" height="36" alt="Start here"></a>
 </p>
 
@@ -111,7 +111,7 @@ This works in the current conversation. Paste Volume I again when starting a new
 
 [Copy this installation request](docs/install.en.md) into an assistant such as Codex or Claude Code. If it can access GitHub, it can fetch the package for you.
 
-If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.23.zip). Find `jiuyin-zhenjing-v5.23.zip` in Downloads, attach it to the chat and ask the assistant to follow the guide inside. After installation, reopen the assistant and say **启动九阴真经** in a fresh chat.
+If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.28.zip). Find `jiuyin-zhenjing-v5.28.zip` in Downloads, attach it to the chat and ask the assistant to follow the guide inside. After installation, reopen the assistant and say **启动九阴真经** in a fresh chat.
 
 ---
 
@@ -123,7 +123,11 @@ If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4
 
 **Where are the specialists?** The text you paste names the roles and summarizes their responsibilities. The full download includes [20 role descriptions](references/roles/index.md), separate from the optional armory. They describe how to work. Your assistant determines whether it can run separate sessions.
 
-**Articles now use three steps.** The producer establishes a name and cause; the [seeker](references/roles/seeker.md) chooses a fitting writer; the [copywriter](references/roles/copy.md) independently writes the article. Keep the handoffs separate and supply source facts to the writer as needed. Dialogue and letters retain their original workflow. The author reports multiple trials, but generalization across genres remains to be established.
+[Both volumes in one file](九阴真经-上下卷-V5.28.md)
+
+**Choose the writer to fit the task.** The producer defines the name, cause, nature of the communication, purpose, genre and intended outcome. The [seeker](references/roles/seeker.md) selects the best fit. The [writer](references/roles/copy.md) adopts that professional perspective and voice and independently composes the piece. Use three clean windows. The coordinator gives the writer the complete brief, selection, sources, facts and constraints. Preserve the approved text. Dialogue and letters keep their own routes.
+
+Both interface rounds aim for a hundredfold increase in artistic impact. Interaction alone also targets ease and clarity at that scale. Neither study met its adoption threshold. The author chose to retain these experimental goals. Verify functionality, readability and usability. No hundredfold gain has been demonstrated.
 
 <details>
 <summary>Why did I get three English briefs for an interface?</summary>
@@ -212,13 +216,17 @@ That scribble was my favorite part. If I had made it a rule to draw one every ti
 ![Sunlit Trace](assets/sunlit_trace_v485.jpg)
 ![Yan Zhao](assets/yanzhao_v458_raw.jpg)
 
-In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges agreed on all three criteria in 140 of 144 sessions. The 97.2% figure measures agreement in that study. Version 5.23 requires its own evaluation.
+In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges agreed on all three criteria in 140 of 144 sessions. The 97.2% figure measures agreement in that study. Version 5.28 requires its own evaluation.
 
 </details>
 
 ---
 
 ## 📖 Version history
+
+### 5.28 · Writing briefs and two-round goals
+
+Both interface rounds aim for a hundredfold increase in artistic impact. Interaction alone also targets ease and clarity at that scale. Neither study met its adoption threshold. The author chose to retain these experimental goals. Verify functionality, readability and usability. No hundredfold gain has been demonstrated.
 
 ### 5.23 · Find the writer, then write
 

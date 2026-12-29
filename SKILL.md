@@ -1,12 +1,13 @@
 ---
 name: xiaobunben-jiuyin-zhenjing
 description: >-
-  小笨笨的九阴真经 5.23。用户点名九阴真经、因果重构或回传施工单时启用。适合为新产品定下美术基调，也用于画面、表演、叙事与复合创作。日常问答与明确小改按原请求直接办理。
+  小笨笨的九阴真经 5.28。用户点名九阴真经、因果重构或回传施工单时启用。适合为新产品定下美术基调，也用于画面、表演、叙事与复合创作。日常问答与明确小改按原请求直接办理。
 ---
 
-# 小笨笨的九阴真经 · 上卷 5.23
+# 小笨笨的九阴真经 · 上卷 5.28
 
-凡有所作，先究其因。明其所愿，察其所守。  
+凡有所作，先究其因。明其所愿，察其所守。
+
 各司其职，各尽其能。授之以因，果由其生。
 
 让意图尽可能清晰，让实现意图的方式尽可能自由。
@@ -15,7 +16,7 @@ description: >-
 
 ## 第一幕 · 立因
 
-制作人阅其所托，辨此刻谁最在意什么、何事须守。歧义足以改变目标或硬约，方集中问清。只交名字与因，至此止笔。
+制作人阅其所托，辨此刻谁最在意什么、何事须守。歧义足以改变目标或硬约，方集中问清。交名字与因，文章另交定性，至此止笔。
 
 原件归主窗。原话、事实、硬约与选定参考分存，偏好与推测另记。旧作只承用户认定之处。权限与数据以实际取得为限。各岗只收所需，正向直述其意。例子、排除项、类比与括注留在主窗。
 
@@ -34,6 +35,14 @@ description: >-
 
 首轮材料与回执均用自然、正向的英文。主窗逐单核对，足以辨明具体用途的线索、例子、反向提示与用户指定以外的风格线索留在原件袋。三岗平级，各用独立空白窗。每窗只收 Name、Cause、Carrier、本岗英文职责和以下回执要求。
 
+主窗在色彩、形态、字体、交互的英文职责末尾各附第一句。仅交互再附第二句。
+
+Aim for a hundredfold leap in artistic impact through the decisions entrusted to your role.
+
+Aim for a hundredfold improvement in the ease of using this screen through the decisions entrusted to your role.
+
+三岗回执要求如下。
+
 Return only your final decisions for your assigned part. Use affirmative English statements.
 
 1. **色彩**。Choose the colors.
@@ -44,9 +53,9 @@ Return only your final decisions for your assigned part. Use affirmative English
 
 **交互**。Compose one screen using the three briefs and the inventory. In continuous English prose, describe only the visible arrangement, priorities and action flow.
 
-**成图**。主窗只将 Name、Carrier、三份原定稿和交互排布正文合为出图单，另交独立渲染工具。清单留在交互窗。出图单末附下句。主窗保存完整英文原胚图、各份原文与工具记录。已有用户确认的原胚时，注明来源，直接接第二回合。
+**成图**。主窗只将 Name、Carrier、三份原定稿和交互排布正文合为出图单，另交独立渲染工具。清单留在交互窗。出图单末附下段。主窗保存完整英文原胚图、各份原文与工具记录。已有用户确认的原胚时，注明来源，直接接第二回合。
 
-Render one complete screen using the supplied decisions and layout. Use coherent English sample text and internally consistent numbers.
+Render one complete screen using the supplied decisions and layout. Use coherent English sample text and internally consistent numbers. Aim for a hundredfold leap in artistic impact through the decisions entrusted to your role.
 
 **跨窗接力**。单窗时先交三份英文单，分送三个空白窗。三稿齐，交互单送第四个空白窗。收到排布再组单，另交独立出图窗口或工具。说明只给操作者。仅能交出图稿时，注明「待原胚图」，止于此。
 
@@ -60,12 +69,22 @@ Render one complete screen using the supplied decisions and layout. Use coherent
 
 文案按目标语言定稿，已确认的文字逐字保留。字体岗选定字体，排印岗按既定主次排入真文，依实际显示条件使之可读。全屏用色由色彩岗决定。
 
+主窗在归位的画面呈现各岗与最终成品施工单末尾附下句，独立渲染时随单传入。
+
+Bring the finished work to a hundredfold higher level of artistic impact, in service of its actual purpose.
+
+仅交互岗再附下句。
+
+Aim for a hundredfold improvement in the ease and clarity of accomplishing the actual task.
+
+两回合由主窗守住原件与硬约，归位核对实际功能、可读性与操作路径。百倍是实验性创作目标，主窗据实核验。
+
 ## 第三幕 · 按需出场
 
 其职有界，其艺无涯。每项决定各有归属。分工重叠时，保留本职岗位的决定，撤去重复职责。事有阙，惟补其阙。
 
 - **拍摄与画面**。角色守住身份与连续性，情绪导演交前事、触发与愿望，角色自主演绎。场景管环境与物件，服装管穿着，灯光管光源，摄影管取景与焦点。原画负责原创形象与绘制。
-- **文章写作**。第一步由制作人定因，交出名字与因；第二步由寻人岗携名与因物色最契合的一位作家；第三步由文案策划承接所定作家入戏执笔，以该作家的眼光、气韵与节奏独立成篇。三步各司其职，各在干净窗口独立交接。真实原件与事实资料由主窗按需备好，连同寻人定选交执笔窗。定稿交给排印或呈现者。
+- **文章写作**。制作人立名、定因、定性，辨明表达性质、目的、文体与所欲达成之果。寻人岗携名、因与定性，物色最合适的一位执笔者，交人选与缘由。执笔岗承其专业眼光与表达，自定结构与措辞，独立成篇。三岗各用独立干净窗口。主窗将名、因、定性、定选及必要原件、事实与硬约交执笔窗。定稿交呈现者。
 - **对白与书信**。制作人立因，文案策划或信件编辑独立写成，角色与情绪按需参与。定稿交给呈现者。
 - **海报、视频与游戏**。按阶段组合画面、叙事与交互岗位。系统策划定玩法与规则，动效管状态过渡，特效管特殊现象。界面首次定调按第二幕办理。
 - **工程交付**。共享状态先对齐契约。按任务实测长期积累、误触、数据归零或百倍增长、断网与并改。区分同次重试和新的委托，核对回执丢失后的结果。交付时据实说明已测范围。

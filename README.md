@@ -7,7 +7,7 @@
 <p align="center">
   <a href="docs/上卷一键复制.md"><img src="assets/badges/try-zh.svg" alt="免安装试用" width="136" height="36"></a>
   <a href="请AI帮我安装.md"><img src="assets/badges/install-zh.svg" alt="请 AI 帮我安装" width="136" height="36"></a>
-  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.23.zip"><img src="assets/badges/download-zh.svg" alt="一键下载 ZIP" width="136" height="36"></a>
+  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.28.zip"><img src="assets/badges/download-zh.svg" alt="一键下载 ZIP" width="136" height="36"></a>
   <a href="#新手指南"><img src="assets/badges/guide-zh.svg" alt="新手指南" width="136" height="36"></a>
 </p>
 
@@ -15,7 +15,7 @@
 
 <p align="center">给 AI 主窗阅读：<a href="AI_GUIDE.md">AI 专用理解指南（English）</a> · 理解原理、执行边界与案例。</p>
 
-<p align="center"><a href="CHANGELOG.md">版本 5.23</a> · <a href="LICENSE">MIT 开源</a> · <a href="README.en.md">English</a></p>
+<p align="center"><a href="CHANGELOG.md">版本 5.28</a> · <a href="LICENSE">MIT 开源</a> · <a href="README.en.md">English</a></p>
 
 ## 💡 为什么 AI 用不好参考图？
 
@@ -106,7 +106,7 @@ AI 很难从这句话猜到你在炖菜，却能读出三件事。
 
 ### ① 在聊天里直接用
 
-1. 打开 **[上卷一键复制页](docs/上卷一键复制.md)**，点灰框右上角的复制图标。手机上也可以[打开纯文字版](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.23.md)，长按文字，选「全选」再「复制」。
+1. 打开 **[上卷一键复制页](docs/上卷一键复制.md)**，点灰框右上角的复制图标。手机上也可以[打开纯文字版](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.28.md)，长按文字，选「全选」再「复制」。
 2. 打开 ChatGPT、Gemini 或你常用的 AI，新建对话，粘贴并发送。
 3. 看到「这一回，想做什么？」就说出你的想法。
 
@@ -129,7 +129,7 @@ AI 很难从这句话猜到你在炖菜，却能读出三件事。
 如果你用的是能操作电脑文件的 AI 助手，**复制下面整段话发给它**。助手能访问 GitHub 时，你连下载按钮都不用找。
 
 ```text
-请从 GitHub 安装九阴真经 5.23。
+请从 GitHub 安装九阴真经 5.28。
 作者 elpsycongroo4869-boop
 仓库 jiuyin-zhenjing
 分支 main
@@ -140,7 +140,7 @@ AI 很难从这句话猜到你在炖菜，却能读出三件事。
 如果装不了，教我直接用上卷。
 ```
 
-如果助手打不开 GitHub，点 **[一键下载 ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.23.zip)**。在「下载」文件夹里找到 `jiuyin-zhenjing-v5.23.zip`，把文件交给助手，告诉它「请按包里的说明帮我安装」。
+如果助手打不开 GitHub，点 **[一键下载 ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.28.zip)**。在「下载」文件夹里找到 `jiuyin-zhenjing-v5.28.zip`，把文件交给助手，告诉它「请按包里的说明帮我安装」。
 
 安装后新开对话，说「启动九阴真经」。[查看安装步骤、手动安装和常见问题 →](请AI帮我安装.md)
 
@@ -154,7 +154,11 @@ AI 很难从这句话猜到你在炖菜，却能读出三件事。
 
 **只复制上卷，AI 知道该找谁吗？** 上卷写了岗位名称和分工。完整安装包还附有 [20 份岗位说明](references/roles/index.md)，和下卷的兵器库分开存放。即使兵器库是空的，岗位说明也在。能否让各岗独立开工，要看你使用的 AI 是否支持独立会话。
 
-**文章写作从5.23起采用三步。** 制作人立名与因，[寻人](references/roles/seeker.md)只凭名与因物色契合作家，[文案策划](references/roles/copy.md)独立完成正文。不同步骤独立交接，事实原件按需交执笔。对白与书信仍走原有路径。已有作者多轮试写反馈，跨题材稳定性仍有待验证。
+[上下卷合订本](九阴真经-上下卷-V5.28.md)
+
+**文章先定性，再寻人。** 制作人交名字、因与定性，说明表达性质、目的、文体与预期结果。[寻人](references/roles/seeker.md)据此选最合适的执笔者，[执笔](references/roles/copy.md)承其专业眼光与表达，独立成篇。三个窗口分别交接，原件与事实由主窗直交执笔。对白与书信沿用原流程。
+
+界面两回合都追求百倍美术表现，交互岗另追求百倍易用与清晰。两项探索均未达到预设采用门槛。作者主动采纳为实验性目标，实际功能、可读性与操作仍须核验，未证实百倍增益。
 
 <details>
 <summary><strong>做界面时，为什么 AI 给了我三张英文任务单？</strong></summary>
@@ -251,13 +255,17 @@ AI 很难从这句话猜到你在炖菜，却能读出三件事。
 
 [更早的初稿](assets/hebei_math_v4.png) · [常规写法](assets/before_sideline.jpg) · [早期脱壳探索](assets/after_jiuyin.jpg)
 
-[V3.0 历史报告](evals/JY3-E01_V3.0_Double_Blind_Report.md)里的 97.2% 指两位评委在 144 个窗口中有 140 个窗口的三项判断完全一致。5.23 的效果需要单独实测。
+[V3.0 历史报告](evals/JY3-E01_V3.0_Double_Blind_Report.md)里的 97.2% 指两位评委在 144 个窗口中有 140 个窗口的三项判断完全一致。5.28 的效果需要单独实测。
 
 </details>
 
 ---
 
 ## 📖 版本日志
+
+### 5.28 · 定性、寻人与两回合目标
+
+界面两回合都追求百倍美术表现，交互岗另追求百倍易用与清晰。两项探索均未达到预设采用门槛。作者主动采纳为实验性目标，实际功能、可读性与操作仍须核验，未证实百倍增益。
 
 ### 5.23 · 先寻人，再落笔
 
