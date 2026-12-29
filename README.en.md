@@ -1,4 +1,4 @@
-<h1 align="center">Xiaobunben’s JiuYin ZhenJing 5.22</h1>
+<h1 align="center">Xiaobunben’s JiuYin ZhenJing 5.23</h1>
 
 <p align="center"><strong>Still unhappy with the same screen<br>after a dozen rounds of AI edits?</strong></p>
 
@@ -7,7 +7,7 @@
 <p align="center">
   <a href="docs/try.en.md"><img src="assets/badges/try-en.svg" width="136" height="36" alt="Try in chat"></a>
   <a href="docs/install.en.md"><img src="assets/badges/install-en.svg" width="136" height="36" alt="Ask AI to install"></a>
-  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.22.zip"><img src="assets/badges/download-en.svg" width="136" height="36" alt="Download ZIP"></a>
+  <a href="https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.23.zip"><img src="assets/badges/download-en.svg" width="136" height="36" alt="Download ZIP"></a>
   <a href="#start-here"><img src="assets/badges/guide-en.svg" width="136" height="36" alt="Start here"></a>
 </p>
 
@@ -111,7 +111,7 @@ This works in the current conversation. Paste Volume I again when starting a new
 
 [Copy this installation request](docs/install.en.md) into an assistant such as Codex or Claude Code. If it can access GitHub, it can fetch the package for you.
 
-If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.22.zip). Find `jiuyin-zhenjing-v5.22.zip` in Downloads, attach it to the chat and ask the assistant to follow the guide inside. After installation, reopen the assistant and say **启动九阴真经** in a fresh chat.
+If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/dist/jiuyin-zhenjing-v5.23.zip). Find `jiuyin-zhenjing-v5.23.zip` in Downloads, attach it to the chat and ask the assistant to follow the guide inside. After installation, reopen the assistant and say **启动九阴真经** in a fresh chat.
 
 ---
 
@@ -123,7 +123,7 @@ If it cannot, [download the ZIP](https://raw.githubusercontent.com/elpsycongroo4
 
 **Where are the specialists?** The text you paste names the roles and summarizes their responsibilities. The full download includes [20 role descriptions](references/roles/index.md), separate from the optional armory. They describe how to work. Your assistant determines whether it can run separate sessions.
 
-**Writing is exploratory.** Volume I names a writer and a letter editor. The full [letter editor brief](references/roles/letter.md) adds questions about the sender, recipient and shared history. We have much less evidence about writing quality than about interface design.
+**Articles now use three steps.** The producer establishes a name and cause; the [seeker](references/roles/seeker.md) chooses a fitting writer; the [copywriter](references/roles/copy.md) independently writes the article. Keep the handoffs separate and supply source facts to the writer as needed. Dialogue and letters retain their original workflow. The author reports multiple trials, but generalization across genres remains to be established.
 
 <details>
 <summary>Why did I get three English briefs for an interface?</summary>
@@ -212,13 +212,17 @@ That scribble was my favorite part. If I had made it a rule to draw one every ti
 ![Sunlit Trace](assets/sunlit_trace_v485.jpg)
 ![Yan Zhao](assets/yanzhao_v458_raw.jpg)
 
-In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges agreed on all three criteria in 140 of 144 sessions. The 97.2% figure measures agreement in that study. Version 5.22 requires its own evaluation.
+In the [V3.0 study](evals/JY3-E01_V3.0_Double_Blind_Report.md), paired judges agreed on all three criteria in 140 of 144 sessions. The 97.2% figure measures agreement in that study. Version 5.23 requires its own evaluation.
 
 </details>
 
 ---
 
 ## 📖 Version history
+
+### 5.23 · Find the writer, then write
+
+- Articles use three independent handoffs: the producer establishes the name and cause, a seeker selects a fitting writer, and the copywriter writes the piece independently. Source facts go to the writing window when needed. Interface and letter workflows remain unchanged.
 
 ### 5.22 · The cause stays with the designers
 

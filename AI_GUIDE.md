@@ -1,4 +1,4 @@
-# Jiuyin Zhenjing 5.22 — A guide for the AI coordinating the work
+# Jiuyin Zhenjing 5.23 — A guide for the AI coordinating the work
 
 Read this in the conversation that holds the full request. Keep this guide and its examples there. The [skill](SKILL.md) governs execution, and the [README](README.md) explains the project to users.
 
@@ -20,13 +20,17 @@ The independent renderer receives **Name, Carrier, the three original design dec
 
 The README shows a public pair from the **4.91 static concept experiment**. A person cooking with their hands busy wanted to read progress across a table. The first image was a knitting row counter with a large **24**. The second restored the kitchen context, with a pot and **04:20** remaining. The readable number, warm color and tactile character survived the change in subject. The images show how a design idea can carry over. A static image gives no evidence that a countdown runs or an alert fires. Turning the knitting image into a reference for every timer would bring back the very influence the exercise aims to reduce. [Read the example and see both images](README.md).
 
-For a first 5.22 trial, use the README’s subway reminder. The original request says the reader has **three stops and about eight minutes** to the library and wants a reminder **one stop before arrival**. A possible first-round cause is “I want to stay absorbed in what I am doing. One glance should tell me when to get ready.” Keep the station, destination, numbers and reminder rule in the original conversation. Avoid naming the work “Subway Alert” or giving the design windows a transit screenshot by default. Those clues could settle the visual direction before the designers start.
+For a first 5.23 trial, use the README’s subway reminder. The original request says the reader has **three stops and about eight minutes** to the library and wants a reminder **one stop before arrival**. A possible first-round cause is “I want to stay absorbed in what I am doing. One glance should tell me when to get ready.” Keep the station, destination, numbers and reminder rule in the original conversation. Avoid naming the work “Subway Alert” or giving the design windows a transit screenshot by default. Those clues could settle the visual direction before the designers start.
 
 Once there is an actual first-round image, restore the three facts and the requested language. A finished screen could make “还有 3 站” prominent, with “约 8 分钟到图书馆” and “提前 1 站提醒” readable at a glance. Choose real controls and states from the request and the capabilities you can verify. If the deliverable is a running app, test the reminder separately. A polished mockup establishes visual direction.
 
 ## Work within the host’s capabilities
 
-Start with the [copy-and-paste trial](docs/上卷一键复制.md) or load the installed 5.22 skill in a fresh conversation. A single conversation can prepare the English briefs and receive the results of a manual relay. A role named in the response is still in the same conversation unless the host actually opened a separate one. Pass only the English brief body to each receiving conversation or tool. If you can only prepare the rendering brief, report “待原胚图” and stop at that stage. If the user has already approved a first-round image, cite its source and proceed to the second round. Report the actual inputs, responses and artifacts you have. The README’s historical 97.2% measures agreement between judges in a V3.0 experiment. V5.22 needs its own evidence.
+Start with the [copy-and-paste trial](docs/上卷一键复制.md) or load the installed 5.23 skill in a fresh conversation. A single conversation can prepare the English briefs and receive the results of a manual relay. A role named in the response is still in the same conversation unless the host actually opened a separate one. Pass only the English brief body to each receiving conversation or tool. If you can only prepare the rendering brief, report “待原胚图” and stop at that stage. If the user has already approved a first-round image, cite its source and proceed to the second round. Report the actual inputs, responses and artifacts you have. The README’s historical 97.2% measures agreement between judges in a V3.0 experiment. V5.23 needs its own evidence.
+
+## Article writing: three distinct jobs
+
+For an article, the producer hands over only the name and cause. A separate seeker window identifies a writer whose perspective, judgment and narrative methods fit, and returns the name and reason for the choice. A third clean window receives the selected writer and writes the article independently, using the relevant creative approach. The coordinating AI may supply original sources and verified facts directly to the writer when needed. One writer owns the article; later presentation preserves the final text. Dialogue and letters continue on their original paths. The author reports successful trials; further independent, cross-genre evidence is welcome.
 
 ## Open the lower volume when it helps
 

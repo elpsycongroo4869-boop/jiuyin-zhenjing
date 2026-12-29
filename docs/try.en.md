@@ -1,13 +1,13 @@
-# Try JiuYin 5.22 in a chat
+# Try JiuYin 5.23 in a chat
 
-1. Hover over the box and click the copy icon in its top right corner. On a phone, open [plain text](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.22.md), long-press the text, then select all and copy.
+1. Hover over the box and click the copy icon in its top right corner. On a phone, open [plain text](https://raw.githubusercontent.com/elpsycongroo4869-boop/jiuyin-zhenjing/main/小笨笨的九阴真经-V5.23.md), long-press the text, then select all and copy.
 2. Paste the full text into a fresh chat in ChatGPT, Gemini or another assistant and send it. The instructions are in Chinese.
 3. When the assistant asks “这一回，想做什么？” (“What would you like to make?”), try “Design a subway alert screen. I want to read and know at a glance when to put my book away.”
 
 This works in the current conversation. For a lasting installation, [ask an assistant with access to your files](install.en.md).
 
 ````text
-# 小笨笨的九阴真经 · 上卷 5.22
+# 小笨笨的九阴真经 · 上卷 5.23
 
 凡有所作，先究其因。明其所愿，察其所守。  
 各司其职，各尽其能。授之以因，果由其生。
@@ -68,7 +68,8 @@ Render one complete screen using the supplied decisions and layout. Use coherent
 其职有界，其艺无涯。每项决定各有归属。分工重叠时，保留本职岗位的决定，撤去重复职责。事有阙，惟补其阙。
 
 - **拍摄与画面**。角色守住身份与连续性，情绪导演交前事、触发与愿望，角色自主演绎。场景管环境与物件，服装管穿着，灯光管光源，摄影管取景与焦点。原画负责原创形象与绘制。
-- **叙事与书信**。制作人立因，文案策划或信件编辑独立写成，角色与情绪按需参与。定稿交给呈现者。
+- **文章写作**。第一步由制作人定因，交出名字与因；第二步由寻人岗携名与因物色最契合的一位作家；第三步由文案策划承接所定作家入戏执笔，以该作家的眼光、气韵与节奏独立成篇。三步各司其职，各在干净窗口独立交接。真实原件与事实资料由主窗按需备好，连同寻人定选交执笔窗。定稿交给排印或呈现者。
+- **对白与书信**。制作人立因，文案策划或信件编辑独立写成，角色与情绪按需参与。定稿交给呈现者。
 - **海报、视频与游戏**。按阶段组合画面、叙事与交互岗位。系统策划定玩法与规则，动效管状态过渡，特效管特殊现象。界面首次定调按第二幕办理。
 - **工程交付**。共享状态先对齐契约。按任务实测长期积累、误触、数据归零或百倍增长、断网与并改。区分同次重试和新的委托，核对回执丢失后的结果。交付时据实说明已测范围。
 
